@@ -11,7 +11,7 @@ source_url: https://www.iq.harvard.edu/rapidpeer
 <div class="live-page">
 <img class="page-logo" src="../../images/live/2026-08/rapidpeer-logo-1920.png" alt="rapidPeer">
 <h2>Free, independent pre-journal peer review: double-blind expert feedback on papers, grants, and pre-registration plans in under 30 days.</h2>
-<p class="button-row"><a class="button" href="https://rapidpeer.iq.harvard.edu/">Get started</a></p>
+<p class="button-row button-row--center"><a class="button button--lg button--rapidpeer" href="https://rapidpeer.iq.harvard.edu/">Get started</a></p>
 
 <h2>Why rapidPeer?</h2>
 <div class="card-grid">
@@ -33,7 +33,7 @@ source_url: https://www.iq.harvard.edu/rapidpeer
 </div>
 
 <h2>How does it work?</h2>
-<div class="card-grid card-grid--dark">
+<div class="card-grid card-grid--dark card-grid--four">
 <div class="card">
 <img src="../../images/live/2025-05/how_does_it_work_white_no_text1.png" alt="pencil icon">
 <h3>Submit your research</h3>
@@ -53,19 +53,20 @@ source_url: https://www.iq.harvard.edu/rapidpeer
 </div>
 
 <h2>rapidPeer success stories</h2>
-{{< quote-card name="Yuhua Wang" attribution="Harvard University" image="images/live/harvard-iqss/files/wang_yuhua018r.jpg" alt="wang" link="https://scholar.harvard.edu/yuhuawang/home" link_text="Yuhua Wang's website" >}}
+{{< quote-card layered="true" link_button="true" name="Yuhua Wang" attribution="Harvard University" image="images/live/harvard-iqss/files/wang_yuhua018r.jpg" alt="wang" link="https://scholar.harvard.edu/yuhuawang/home" link_text="Yuhua Wang's website" >}}
 <p>Reviews "were helpful, detailed, and provided friendly, deeply constructive feedback. I am sure that the paper would have been rejected out of hand if I hadn’t [used rapidPeer]”.</p>
 {{< /quote-card >}}
-{{< quote-card name="Kosuke Imai" attribution="Harvard University" image="images/live/harvard-iqss/files/imaiwhiteboard.jpg" alt="imai" link="https://www.gov.harvard.edu/directory/kosuke-imai/" link_text="Kosuke Imai's website" >}}
+{{< quote-card layered="true" link_button="true" flip="true" name="Kosuke Imai" attribution="Harvard University" image="images/live/harvard-iqss/files/imaiwhiteboard.jpg" alt="imai" link="https://www.gov.harvard.edu/directory/kosuke-imai/" link_text="Kosuke Imai's website" >}}
 <p>"The mutual anonymity [makes] it possible for [reviewers] to feel comfortable criticizing the work, and I [get] timely feedback—within a month."</p>
 {{< /quote-card >}}
-{{< quote-card name="Andrew Reeves" attribution="Washington University" image="images/live/harvard-iqss/files/polisci_reeves_a.jpg" alt="reeves" link="https://andrewreeves.org/" link_text="Andrew Reeves's website" >}}
+{{< quote-card layered="true" link_button="true" name="Andrew Reeves" attribution="Washington University" image="images/live/harvard-iqss/files/polisci_reeves_a.jpg" alt="reeves" link="https://andrewreeves.org/" link_text="Andrew Reeves's website" >}}
 <p>rapidPeer "improves efficiency and productivity by giving researchers access to valuable feedback along the way rather than waiting until their manuscript is complete".</p>
 {{< /quote-card >}}
-{{< quote-card name="Stephen Chaudoin" attribution="Harvard University" image="images/live/harvard-iqss/files/chaudoin2.jpg" alt="chaudoin" link="https://www.gov.harvard.edu/directory/stephen-chaudoin/" link_text="Stephen Chaudoin's website" >}}
+{{< quote-card layered="true" link_button="true" flip="true" name="Stephen Chaudoin" attribution="Harvard University" image="images/live/harvard-iqss/files/chaudoin2.jpg" alt="chaudoin" link="https://www.gov.harvard.edu/directory/stephen-chaudoin/" link_text="Stephen Chaudoin's website" >}}
 <p>"You only get so many bites of the apple with journals", rapidPeer is "a way to get well-positioned to be published".</p>
 {{< /quote-card >}}
 
+<div class="band band--rapidpeer">
 <h2>Fast-tracked research showcase</h2>
 <div class="card-grid">
 <div class="card">
@@ -84,9 +85,10 @@ source_url: https://www.iq.harvard.edu/rapidpeer
 <p>How are near-space views represented in the brain's visual cortex?</p>
 </div>
 </div>
+</div>
 
 <h2>The editorial team</h2>
-<div class="card-grid">
+<div class="card-grid team-cards">
 <div class="card">
 <a href="{{< relref "people/steven-worthington" >}}" tabindex="-1" aria-hidden="true"><img src="../../images/steven-worthington-720.png" alt="Steve Worthington"></a>
 <h3><a href="{{< relref "people/steven-worthington" >}}">Dr. Steven Worthington</a></h3>
@@ -106,9 +108,22 @@ source_url: https://www.iq.harvard.edu/rapidpeer
 
 <h2>Get in touch</h2>
 <p>Questions before you submit? Write to us — we're happy to talk it through first.</p>
-<p class="button-row"><a class="button" href="mailto:rapidpeer@iq.harvard.edu">Email rapidPeer</a></p>
+<p class="button-row"><a class="button-outline" href="mailto:rapidpeer@iq.harvard.edu"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M0 2.75a1.5 1.5 0 0 1 1.5 -1.5h11a1.5 1.5 0 0 1 1.5 1.5v0.342L7.383 7.504A0.72 0.72 0 0 1 7 7.607a0.72 0.72 0 0 1 -0.383 -0.103L0 3.092V2.75Zm0 1.844v6.656a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5 -1.5V4.594L8.073 8.546l-0.005 0.004A1.966 1.966 0 0 1 7 8.857c-0.375 0 -0.753 -0.102 -1.068 -0.307l-0.005 -0.004L0 4.594Z"/></svg>Email rapidPeer</a></p>
 <p>Made possible by a generous gift from Alexander &amp; Diviya Magaro</p>
 
 <h2>Related IQSS services</h2>
-<p class="button-row"><a class="button" href="{{< relref "research-resources/data-science-services" >}}">Data Science Services</a> <a class="button" href="{{< relref "research-resources/ecee" >}}">Extraordinary Claims, Extraordinary Evidence</a> <a class="button" href="https://dataverse.org">Dataverse</a></p>
+<div class="card-grid logo-cards">
+<div class="card">
+<a href="{{< relref "research-resources/data-science-services" >}}" tabindex="-1" aria-hidden="true"><img src="../../images/dss-logo-2880.png" alt=""></a>
+<h3><a href="{{< relref "research-resources/data-science-services" >}}">Data Science Services</a></h3>
+</div>
+<div class="card">
+<a href="{{< relref "research-resources/ecee" >}}" tabindex="-1" aria-hidden="true"><img src="../../images/ecee-logo-2880.png" alt=""></a>
+<h3><a href="{{< relref "research-resources/ecee" >}}">Extraordinary Claims, Extraordinary Evidence</a></h3>
+</div>
+<div class="card">
+<a href="https://dataverse.org" tabindex="-1" aria-hidden="true"><img src="../../images/live/harvard-iqss/files/dataverse_project_logo-hp_01.png" alt=""></a>
+<h3><a href="https://dataverse.org">Dataverse</a></h3>
+</div>
+</div>
 </div>

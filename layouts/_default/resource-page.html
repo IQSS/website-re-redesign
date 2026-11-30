@@ -734,6 +734,229 @@
     }
 }
 
+/* Layered quote cards (layered="true"): the portrait rises 64px above a
+   shorter band, as live draws them. Flipped cards (flip="true") put the
+   portrait on the right. */
+.rp-content .quote-card--layered {
+    align-items: start;
+    margin-top: 96px;
+    padding-top: 32px;
+}
+
+.rp-content .quote-card--layered .quote-card__image {
+    margin-top: -96px;
+}
+
+.rp-content .quote-card--flip {
+    grid-template-columns: 1fr minmax(160px, 240px);
+}
+
+.rp-content .quote-card--flip .quote-card__image {
+    order: 2;
+}
+
+@media (max-width: 640px) {
+    .rp-content .quote-card--flip {
+        grid-template-columns: 1fr;
+    }
+
+    .rp-content .quote-card--flip .quote-card__image {
+        order: 0;
+    }
+}
+
+/* ── rapidPeer page (Liz, 2026-11-30) ── */
+.rp-content .button-row--center {
+    justify-content: center;
+}
+
+/* 1.5x the standard button, in the rapidPeer logo's blue (#0b73da). */
+.rp-content a.button.button--lg {
+    font-size: 1.5em;
+    padding: 15px 30px;
+}
+
+.rp-content a.button.button--rapidpeer {
+    background: #0b73da;
+}
+
+/* Four step cards that stay on one row down to mid-size windows. */
+.rp-content .live-page .card-grid--four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.rp-content .live-page .card-grid--four .card {
+    padding: 18px 14px;
+}
+
+.rp-content .live-page .card-grid--four .card h3 {
+    font-size: 16px;
+}
+
+@media (max-width: 640px) {
+    .rp-content .live-page .card-grid--four {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* A full-width colour band (the box-shadow and clip-path widen it to the
+   window edges without a horizontal scrollbar). band--rapidpeer is the
+   site's navy (--accent-dark-vibrant, Liz 2026-11-30); content on it is
+   white. */
+.rp-content .band {
+    position: relative;
+    margin: 48px 0;
+    padding: 40px 0 44px;
+    clip-path: inset(0 -100vmax);
+}
+
+.rp-content .band--rapidpeer {
+    background: var(--accent-dark-vibrant);
+    box-shadow: 0 0 0 100vmax var(--accent-dark-vibrant);
+    color: #fff;
+}
+
+.rp-content .band--rapidpeer h2,
+.rp-content .band--rapidpeer h3,
+.rp-content .band--rapidpeer p,
+.rp-content .band--rapidpeer a {
+    color: #fff;
+}
+
+.rp-content .band--rapidpeer h2 {
+    margin-top: 0;
+    border-bottom-color: rgba(255, 255, 255, 0.35);
+}
+
+.rp-content .band--rapidpeer .card {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+}
+
+.rp-content .band--rapidpeer .card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.rp-content .band--rapidpeer .card h3 a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Team cards with a size cap: upright up to mid widths, then horizontal
+   directory cards (portrait left, text right) as on Data Science
+   Services. */
+.rp-content .live-page .card-grid.team-cards {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 360px));
+    justify-content: center;
+}
+
+.rp-content .live-page .team-cards .card {
+    text-align: left;
+}
+
+.rp-content .live-page .team-cards .card img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+}
+
+@media (min-width: 900px) {
+    .rp-content .live-page .card-grid.team-cards {
+        grid-template-columns: repeat(2, minmax(0, 460px));
+    }
+
+    .rp-content .live-page .team-cards .card {
+        display: grid;
+        grid-template-columns: 150px minmax(0, 1fr);
+        gap: 22px;
+        align-items: start;
+        padding: 22px;
+    }
+
+    .rp-content .live-page .team-cards .card > a:first-child {
+        grid-row: 1 / span 4;
+    }
+
+    .rp-content .live-page .team-cards .card img {
+        margin: 0;
+    }
+
+    .rp-content .live-page .team-cards .card h3,
+    .rp-content .live-page .team-cards .card p {
+        grid-column: 2;
+    }
+}
+
+/* White button with an orange outline and the mail-send icon, as on a
+   directory profile (profile-links). */
+.rp-content a.button-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 18px;
+    border: 1px solid var(--orange-brand);
+    border-radius: 5px;
+    background: #fff;
+    color: var(--font-dark-text);
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.rp-content a.button-outline svg {
+    width: 18px;
+    height: 18px;
+    fill: var(--orange-brand);
+    transition: fill 0.2s ease;
+}
+
+.rp-content a.button-outline:hover {
+    background: var(--orange-brand);
+    color: #fff;
+    text-decoration: none;
+}
+
+.rp-content a.button-outline:hover svg {
+    fill: #fff;
+}
+
+/* The profile page's website-button size (profile-links__btn). */
+.rp-content a.button-outline.button-outline--small {
+    padding: 9px 12px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.rp-content a.button-outline.button-outline--small svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* In a quote card, keep the button's own layout over the plain link's. */
+.rp-content .quote-card a.button-outline {
+    display: inline-flex;
+    margin-top: 16px;
+}
+
+/* Cards led by a programme's logo, contained on white (Related IQSS
+   services). */
+.rp-content .live-page .card-grid.logo-cards .card img {
+    height: 90px;
+    width: 100%;
+    object-fit: contain;
+    margin: 0 0 14px;
+    border-radius: 0;
+}
+
+.rp-content .live-page .logo-cards .card h3 {
+    font-size: 16px;
+}
+
 
 /* ── Profile portrait on a phone ────────────────────────────────────────
    Curated profiles write their portrait straight into the page as a small

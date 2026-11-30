@@ -3,6 +3,14 @@
   optional portrait on the left, then a quotation mark, the quote, the
   speaker's name, their title, and an optional link.
 
+  STANDARD TEMPLATE (Liz, 2026-11-30): the rapidPeer success-story cards
+  are the site-wide standard for quote cards. A new quote card with a
+  portrait uses layered="true" link_button="true", a 3:4 vertical photo,
+  and the quote copied exactly as the source writes it (brackets, quote
+  marks and all, wrapped in <p> so Markdown leaves the punctuation
+  alone). flip="true" alternates the photo side when cards are stacked.
+  See content/research-resources/rapidpeer.md for the reference.
+
       {{< quote-card name="Richard McNally"
                      attribution="Professor of Psychology, Harvard University"
                      image="images/richard-mcnally-960x1280_0.jpg"
@@ -12,6 +20,12 @@
 
   Optional: link="https://..." link_text="Read the story". Without image=
   the card runs full width with the text alone, as live's no-image variant.
+
+  layered="true": the portrait rises above a shorter band, as live draws
+  its quote cards (rapidPeer). flip="true": portrait on the right, text on
+  the left (Liz, rapidPeer, 2026-11-30). link_button="true": the link
+  becomes an outlined button sized like a profile's website button, with
+  no icon.
 
   The quote body is Markdown. Styles live in _default/resource-page.html
   (search "Quote cards"), not here: a once-per-page guard on .Page.Store
@@ -24,7 +38,7 @@
 {{- $alt := .Get "alt" | default $name -}}
 {{- $link := .Get "link" -}}
 {{- $linkText := .Get "link_text" | default $link -}}
-<figure class="quote-card{{ if $img }} quote-card--has-image{{ else }} quote-card--no-image{{ end }}">
+<figure class="quote-card{{ if $img }} quote-card--has-image{{ else }} quote-card--no-image{{ end }}{{ if eq (.Get "layered") "true" }} quote-card--layered{{ end }}{{ if eq (.Get "flip") "true" }} quote-card--flip{{ end }}">
     {{- with $img }}
     <div class="quote-card__image"><img src="{{ . | absURL }}" alt="{{ $alt }}" /></div>
     {{- end }}
@@ -38,7 +52,11 @@
         </figcaption>
         {{- end }}
         {{- with $link }}
+        {{- if eq ($.Get "link_button") "true" }}
+        <a class="quote-card__link button-outline button-outline--small" href="{{ . }}">{{ $linkText }}</a>
+        {{- else }}
         <a class="quote-card__link" href="{{ . }}">{{ $linkText }}</a>
+        {{- end }}
         {{- end }}
     </div>
 </figure>

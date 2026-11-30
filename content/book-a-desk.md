@@ -21,13 +21,11 @@ source_url: https://www.iq.harvard.edu/book-a-desk
 
 <h2>Logging in to Robin</h2>
 
-<p>You should log in using your <strong>g.harvard.edu email address </strong>(non-Harvard affiliates should email <a href="mailto:robinhelp@iq.harvard.edu">robinhelp@iq.harvard.edu</a> to be manually added).</p>
-
-<ul><li>Navigate to <a href="https://dashboard.robinpowered.com/iqss/login">the IQSS Robin login page</a>.</li><li>Click “Continue with Google” and log in using your g.harvard.edu credentials.</li></ul>
+<ul><li>At the <a href="https://dashboard.robinpowered.com/iqss/login">IQSS Robin login page</a>, select “Continue with Google” and log in using your g.harvard.edu credentials.</li><li>Non-Harvard IQSS affiliates should email <a href="mailto:robinhelp@iq.harvard.edu">robinhelp@iq.harvard.edu</a> for help with access.</li></ul>
 
 <h2>Making a Reservation</h2>
 
-<p>Once you have set up your account, you can follow these <a href="https://support.robinpowered.com/hc/en-us/articles/360000403406-Get-to-know-Robin-Desks">instructions for booking a desk</a>.</p>
+<p>Once you have set up your account, you can follow these <a href="https://support.robinpowered.com/hc/en-us/articles/360047558251-Book-a-desk-in-the-web-dashboard">instructions for booking a desk</a>.</p>
 
 <ul><li>Please only reserve desks for the time you will be using it.</li><li>Users can book up to 90 days in advance.</li></ul>
 

@@ -14,7 +14,7 @@ photo: "images/people-dan-yuan.jpg"
 role: ["Staff"]
 ---
 
-<img src="../../images/live/harvard-iqss/files/dan-yuan_2023.jpg" alt="Dan Yuan" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
+<img src="../../images/live/2026-07/dan-yuan_2023.jpg" alt="Dan Yuan" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Dan Yuan
 

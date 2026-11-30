@@ -80,34 +80,13 @@
             <aside class="pd-filters" id="pd-filters" aria-label="Filters" hidden>
                 <h2 class="pd-filters__title">Filters</h2>
 
-                {{- with $programs }}
-                <details class="pd-facet" open>
-                    <summary>Program</summary>
-                    <fieldset>
-                        <legend class="sr-only">Program</legend>
-                        <ul>
-                        {{- range . }}
-                        {{- $v := . | lower | replaceRE `[^a-z0-9]+` "-" | replaceRE `^-+|-+$` "" }}
-                            <li><label><input type="checkbox" name="program" value="{{ $v }}"> {{ . }} <span class="pd-count" data-for="program:{{ $v }}"></span></label></li>
-                        {{- end }}
-                        </ul>
-                    </fieldset>
-                </details>
-                {{- end }}
-
-                {{- with $years }}
-                <details class="pd-facet" open>
-                    <summary>Alumni Only: Most Recent Year with IQSS</summary>
-                    <fieldset>
-                        <legend class="sr-only">Alumni Only: Most Recent Year with IQSS</legend>
-                        <ul>
-                        {{- range . }}
-                            <li><label><input type="checkbox" name="year" value="{{ . }}"> {{ . }} <span class="pd-count" data-for="year:{{ . }}"></span></label></li>
-                        {{- end }}
-                        </ul>
-                    </fieldset>
-                </details>
-                {{- end }}
+                {{- /* Alumni outnumber everyone else and have no page of their own, so
+                       the directory opens without them. Ticking this brings them in and
+                       reveals the two facets that only concern them. A ?role=alumni link
+                       turns it on by itself, so "View All Alumni" still works. */}}
+                <div class="pd-toggle">
+                    <label><input type="checkbox" id="pd-alumni"> Include Alumni</label>
+                </div>
 
                 <details class="pd-facet" open>
                     <summary>Role</summary>
@@ -117,7 +96,7 @@
                         {{- range $roleOrder }}
                         {{- if in $rolesPresent . }}
                         {{- $v := . | lower | replaceRE `[^a-z0-9]+` "-" | replaceRE `^-+|-+$` "" }}
-                            <li><label><input type="checkbox" name="role" value="{{ $v }}"> {{ . }} <span class="pd-count" data-for="role:{{ $v }}"></span></label>
+                            <li{{ if eq . "Alumni" }} class="pd-alumni-only"{{ end }}><label><input type="checkbox" name="role" value="{{ $v }}"> {{ . }} <span class="pd-count" data-for="role:{{ $v }}"></span></label>
                             {{- if eq . "Staff" }}
                                 <ul class="pd-facet__sub">
                                 {{- range $staffSubs }}
@@ -134,6 +113,34 @@
                         </ul>
                     </fieldset>
                 </details>
+                {{- with $programs }}
+                <details class="pd-facet" open>
+                    <summary>Program</summary>
+                    <fieldset>
+                        <legend class="sr-only">Program</legend>
+                        <ul>
+                        {{- range . }}
+                        {{- $v := . | lower | replaceRE `[^a-z0-9]+` "-" | replaceRE `^-+|-+$` "" }}
+                            <li><label><input type="checkbox" name="program" value="{{ $v }}"> {{ . }} <span class="pd-count" data-for="program:{{ $v }}"></span></label></li>
+                        {{- end }}
+                        </ul>
+                    </fieldset>
+                </details>
+                {{- end }}
+
+                {{- with $years }}
+                <details class="pd-facet pd-facet--alumni-only" open>
+                    <summary>Alumni Only: Most Recent Year with IQSS</summary>
+                    <fieldset>
+                        <legend class="sr-only">Alumni Only: Most Recent Year with IQSS</legend>
+                        <ul>
+                        {{- range . }}
+                            <li><label><input type="checkbox" name="year" value="{{ . }}"> {{ . }} <span class="pd-count" data-for="year:{{ . }}"></span></label></li>
+                        {{- end }}
+                        </ul>
+                    </fieldset>
+                </details>
+                {{- end }}
             </aside>
 
             <div class="pd-main">
@@ -212,6 +219,10 @@
 /* ── Directory layout: filters left, results right ── */
 .pd { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 40px; align-items: start; }
 .pd-filters__title { font-size: 22px; font-weight: 400; margin: 0 0 12px; color: #333; }
+.pd-toggle { border-top: 1px solid #ddd; padding: 12px 0; }
+.pd-toggle label { display: flex; gap: 8px; align-items: center; cursor: pointer; font-weight: 600; font-size: 15px; color: #333; }
+.pd-toggle input { flex: none; accent-color: var(--orange-brand); }
+.pd-hidden { display: none; }
 .pd-facet { border-top: 1px solid #ddd; padding: 12px 0; }
 .pd-facet summary { cursor: pointer; font-weight: 600; font-size: 15px; color: #333; padding: 4px 0; }
 .pd-facet fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
@@ -347,8 +358,12 @@
     var empty = root.querySelector('.pd-empty');
     var pager = root.querySelector('.pd-pager');
     var viewBtns = root.querySelectorAll('.pd-view button');
-    var boxes = Array.prototype.slice.call(filters.querySelectorAll('input[type=checkbox]'));
     var FACETS = ['program', 'year', 'role'];
+    // The Include Alumni toggle sits in the same panel but is not a facet.
+    var boxes = Array.prototype.slice.call(filters.querySelectorAll('input[type=checkbox]'))
+        .filter(function (b) { return FACETS.indexOf(b.name) !== -1; });
+    var alumniBox = document.getElementById('pd-alumni');
+    var alumniOnly = Array.prototype.slice.call(filters.querySelectorAll('.pd-alumni-only, .pd-facet--alumni-only'));
 
     function fold(s) {
         return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -369,7 +384,8 @@
             text: fold(el.textContent.replace(/\s+/g, ' ')),
             program: el.dataset.program ? el.dataset.program.split(' ') : [],
             year: el.dataset.year ? [el.dataset.year] : [],
-            role: el.dataset.role ? el.dataset.role.split(' ') : []
+            role: el.dataset.role ? el.dataset.role.split(' ') : [],
+            isAlumni: (el.dataset.role || '').split(' ').indexOf('alumni') !== -1
         };
     });
 
@@ -378,12 +394,14 @@
     boxes.forEach(function (b) { offered[b.name][b.value] = true; });
 
     // ── State, kept in the query string ──
-    var state = { program: [], year: [], role: [], q: '', sort: 'az', view: 'list', page: 1 };
+    var state = { program: [], year: [], role: [], alumni: false, q: '', sort: 'az', view: 'list', page: 1 };
     function readURL() {
         var p = new URLSearchParams(location.search);
         FACETS.forEach(function (f) {
             state[f] = p.getAll(f).filter(function (v) { return offered[f][v]; });
         });
+        // A link straight to the alumni role implies including them.
+        state.alumni = p.get('alumni') === '1' || state.role.indexOf('alumni') !== -1;
         state.q = p.get('q') || '';
         state.sort = p.get('sort') === 'za' ? 'za' : 'az';
         state.view = p.get('view') === 'grid' ? 'grid' : 'list';
@@ -392,6 +410,7 @@
     function writeURL(push) {
         var p = new URLSearchParams();
         FACETS.forEach(function (f) { state[f].forEach(function (v) { p.append(f, v); }); });
+        if (state.alumni) p.set('alumni', '1');
         if (state.q) p.set('q', state.q);
         if (state.sort !== 'az') p.set('sort', state.sort);
         if (state.view !== 'list') p.set('view', state.view);
@@ -402,6 +421,8 @@
     }
     function syncControls() {
         boxes.forEach(function (b) { b.checked = state[b.name].indexOf(b.value) !== -1; });
+        alumniBox.checked = state.alumni;
+        alumniOnly.forEach(function (el) { el.classList.toggle('pd-hidden', !state.alumni); });
         q.value = state.q;
         sortSel.value = state.sort;
         viewBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === state.view)); });
@@ -410,6 +431,7 @@
 
     // Within a filter, any ticked option matches; across filters, all must.
     function matches(person, skip) {
+        if (!state.alumni && person.isAlumni) return false;
         for (var i = 0; i < FACETS.length; i++) {
             var f = FACETS[i];
             if (f === skip || !state[f].length) continue;
@@ -503,10 +525,19 @@
     boxes.forEach(function (b) {
         b.addEventListener('change', function () {
             state[b.name] = boxes.filter(function (x) { return x.name === b.name && x.checked; }).map(function (x) { return x.value; });
-            state.page = 1; writeURL(false); render(false);
+            // Asking for alumni by role implies including them.
+            if (b.name === 'role' && b.value === 'alumni' && b.checked) state.alumni = true;
+            state.page = 1; writeURL(false); syncControls(); render(false);
         });
     });
     var timer;
+    alumniBox.addEventListener('change', function () {
+        state.alumni = alumniBox.checked;
+        // Turning them off again drops the role tick that would contradict it.
+        if (!state.alumni) state.role = state.role.filter(function (v) { return v !== 'alumni'; });
+        state.page = 1; writeURL(false); syncControls(); render(false);
+    });
+
     q.addEventListener('input', function () {
         clearTimeout(timer);
         timer = setTimeout(function () { state.q = q.value.trim(); state.page = 1; writeURL(false); render(false); }, 250);

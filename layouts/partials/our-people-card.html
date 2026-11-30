@@ -19,7 +19,7 @@
                card would otherwise be announced and tabbed through twice. */ -}}
         <a class="op-card__photo-link" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . }}" alt="" loading="lazy" /></a>
     {{- else }}
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2.25c-3 0-9 1.5-9 4.5V21h18v-2.25c0-3-6-4.5-9-4.5z" fill="currentColor"/></svg>
+        <span class="op-card__mark" aria-hidden="true"></span>
     {{- end }}
     </div>
     {{- end }}

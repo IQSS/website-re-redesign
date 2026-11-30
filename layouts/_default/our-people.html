@@ -162,7 +162,21 @@
 .op-card__photo { aspect-ratio: 4 / 5; overflow: hidden; /* without it, a taller photo stretches the frame past 4:5 */ background: #e9ecef; color: #9aa5b1; display: flex; align-items: center; justify-content: center; }
 .op-card__photo-link { display: block; width: 100%; height: 100%; }
 .op-card__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
-.op-card__photo svg { width: 64px; height: 64px; }
+/* No headshot: the IQSS rings stand in for a face, matching the People
+   Directory. The real mark from icon-192.png is used as a mask and filled
+   flat with the slot's own grey, so the shape is exact rather than
+   redrawn. Guarded, because without mask support the background colour
+   alone would paint a solid grey block. Alumni cards render no photo slot
+   at all, so the alumni tab is untouched by this. */
+.op-card__photo .op-card__mark { display: block; width: 64px; height: 64px; }
+
+@supports ((-webkit-mask-image: url("i.png")) or (mask-image: url("i.png"))) {
+    .op-card__photo .op-card__mark {
+        background-color: currentColor;
+        -webkit-mask: url("{{ "icon-192.png" | absURL }}") center / contain no-repeat;
+        mask: url("{{ "icon-192.png" | absURL }}") center / contain no-repeat;
+    }
+}
 .op-card__text { padding: 14px 16px 16px; min-width: 0; }
 .op-card__name { font-size: 17px; font-weight: 600; margin: 0 0 6px; line-height: 1.3; }
 .op-card__name a { color: var(--font-dark-link, #1a3a5c); text-decoration: none; }

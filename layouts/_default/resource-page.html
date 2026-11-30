@@ -780,6 +780,11 @@
     background: #0b73da;
 }
 
+/* The ECEE logo's blue, which is the theme's mid blue. */
+.rp-content a.button.button--ecee {
+    background: var(--bg-dark-alternative);
+}
+
 /* Four step cards that stay on one row down to mid-size windows. */
 .rp-content .live-page .card-grid--four {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -801,7 +806,7 @@
 }
 
 /* A full-width colour band (the box-shadow and clip-path widen it to the
-   window edges without a horizontal scrollbar). band--rapidpeer is the
+   window edges without a horizontal scrollbar). band--navy (alias band--rapidpeer) is the
    site's navy (--accent-dark-vibrant, Liz 2026-11-30); content on it is
    white. */
 .rp-content .band {
@@ -811,24 +816,31 @@
     clip-path: inset(0 -100vmax);
 }
 
+.rp-content .band--navy ,
 .rp-content .band--rapidpeer {
     background: var(--accent-dark-vibrant);
     box-shadow: 0 0 0 100vmax var(--accent-dark-vibrant);
     color: #fff;
 }
 
+.rp-content .band--navy h2,
 .rp-content .band--rapidpeer h2,
+.rp-content .band--navy h3,
 .rp-content .band--rapidpeer h3,
+.rp-content .band--navy p,
 .rp-content .band--rapidpeer p,
+.rp-content .band--navy a ,
 .rp-content .band--rapidpeer a {
     color: #fff;
 }
 
+.rp-content .band--navy h2 ,
 .rp-content .band--rapidpeer h2 {
     margin-top: 0;
     border-bottom-color: rgba(255, 255, 255, 0.35);
 }
 
+.rp-content .band--navy .card ,
 .rp-content .band--rapidpeer .card {
     background: transparent;
     border: 0;
@@ -836,11 +848,13 @@
     padding: 0;
 }
 
+.rp-content .band--navy .card:hover ,
 .rp-content .band--rapidpeer .card:hover {
     transform: none;
     box-shadow: none;
 }
 
+.rp-content .band--navy .card h3 a ,
 .rp-content .band--rapidpeer .card h3 a {
     text-decoration: underline;
     text-underline-offset: 3px;

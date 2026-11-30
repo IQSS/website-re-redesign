@@ -1,102 +1,114 @@
 ---
 title: "rapidPeer"
 date: 2026-05-28
+lastmod: 2026-11-30
 draft: false
 layout: "resource-page"
-hero_image: "images/rapidpeer-hero.png"
-subtitle: "A free service offering double-blind peer reviews of research papers, grants, or preregistration plans in 30 days by field-specific experts."
+hide_header: true
+source_url: https://www.iq.harvard.edu/rapidpeer
 ---
 
-## Why rapidPeer?
+<div class="live-page">
+<img class="page-logo" src="../../images/live/2026-08/rapidpeer-logo-1920.png" alt="rapidPeer">
+<h2>Free, independent pre-journal peer review: double-blind expert feedback on papers, grants, and pre-registration plans in under 30 days.</h2>
+<p class="button-row"><a class="button" href="https://rapidpeer.iq.harvard.edu/">Get started</a></p>
 
+<h2>Why rapidPeer?</h2>
 <div class="card-grid">
 <div class="card">
-<h3>Boost Your Publication Odds</h3>
+<img src="../../images/live/2026-08/why-1-boost-odds-720.png" alt="Boost your publication odds">
+<h3>Boost your publication odds</h3>
 <p>Get a professional-quality review without using a journal submission.</p>
 </div>
 <div class="card">
-<h3>Accelerate Your Publishing Timeline</h3>
+<img src="../../images/live/2026-08/why-2-accelerate-720.png" alt="Accelerate time to publication">
+<h3>Accelerate your publishing timeline</h3>
 <p>Catch flaws before they do; submit with peace of mind and get published faster.</p>
 </div>
 <div class="card">
-<h3>Save Time and Money</h3>
+<img src="../../images/live/2026-08/why-3-save-time-money-720.png" alt="Save time and money">
+<h3>Save time and money</h3>
 <p>Get early-stage feedback and head in the right direction from the start.</p>
 </div>
 </div>
 
-## How Does It Work?
-
-1. **Submit your research** — Upload your paper, grant, or preregistration plan
-2. **Select potential reviewers** — Choose from field-specific experts
-3. **Quality peer review delivered in 30 days** — Receive constructive, detailed feedback
-4. **Revise and submit for publication** — Strengthen your work before journal submission
-
-<a href="https://rapidpeer.iq.harvard.edu/index.php/iqss/index" class="cta-button" target="_blank">Submit Your Paper</a>
-
-## Success Stories
-
-<div class="testimonial-grid">
-<div class="testimonial-card">
-<div class="testimonial-photo">
-<img src="../../images/yuhua-wang.jpg" alt="Yuhua Wang" />
+<h2>How does it work?</h2>
+<div class="card-grid card-grid--dark">
+<div class="card">
+<img src="../../images/live/2025-05/how_does_it_work_white_no_text1.png" alt="pencil icon">
+<h3>Submit your research</h3>
 </div>
-<div class="testimonial-body">
-<p>"The reviews were helpful, detailed, and provided friendly, deeply constructive feedback. I am sure that the paper would have been rejected without these improvements."</p>
-<div class="testimonial-author"><strong>Yuhua Wang</strong></div>
-<div class="testimonial-affiliation">Harvard University</div>
+<div class="card">
+<img src="../../images/live/2025-05/how_does_it_work_white_no_text2.png" alt="world icon">
+<h3>Select potential reviewers</h3>
 </div>
+<div class="card">
+<img src="../../images/live/2025-05/how_does_it_work_white_no_text3.png" alt="magnify paper icon">
+<h3>Quality peer review delivered in 30 days</h3>
 </div>
-<div class="testimonial-card">
-<div class="testimonial-photo">
-<img src="../../images/kosuke-imai.png" alt="Kosuke Imai" style="object-position: right 25%;" />
-</div>
-<div class="testimonial-body">
-<p>"The mutual anonymity makes it possible for reviewers to feel comfortable criticizing the work, and I get timely feedback."</p>
-<div class="testimonial-author"><strong>Kosuke Imai</strong></div>
-<div class="testimonial-affiliation">Harvard University</div>
-</div>
-</div>
-<div class="testimonial-card">
-<div class="testimonial-photo">
-<img src="../../images/andrew-reeves.jpg" alt="Andrew Reeves" />
-</div>
-<div class="testimonial-body">
-<p>rapidPeer "improves efficiency and productivity by giving researchers access to valuable feedback along the way."</p>
-<div class="testimonial-author"><strong>Andrew Reeves</strong></div>
-<div class="testimonial-affiliation">Washington University</div>
-</div>
-</div>
-<div class="testimonial-card">
-<div class="testimonial-photo">
-<img src="../../images/stephen-chaudoin.jpg" alt="Stephen Chaudoin" />
-</div>
-<div class="testimonial-body">
-<p>"You only get so many bites of the apple with journals." rapidPeer is "a way to get well-positioned to be published."</p>
-<div class="testimonial-author"><strong>Stephen Chaudoin</strong></div>
-<div class="testimonial-affiliation">Harvard University</div>
-</div>
+<div class="card">
+<img src="../../images/live/2025-05/how_does_it_work_white_no_text4.png" alt="arrows paper icon">
+<h3>Revise and submit for publication</h3>
 </div>
 </div>
 
-## Fast-Tracked Research Showcase
+<h2>rapidPeer success stories</h2>
+{{< quote-card name="Yuhua Wang" attribution="Harvard University" image="images/live/harvard-iqss/files/wang_yuhua018r.jpg" alt="wang" link="https://scholar.harvard.edu/yuhuawang/home" link_text="Yuhua Wang's website" >}}
+<p>Reviews "were helpful, detailed, and provided friendly, deeply constructive feedback. I am sure that the paper would have been rejected out of hand if I hadn’t [used rapidPeer]”.</p>
+{{< /quote-card >}}
+{{< quote-card name="Kosuke Imai" attribution="Harvard University" image="images/live/harvard-iqss/files/imaiwhiteboard.jpg" alt="imai" link="https://www.gov.harvard.edu/directory/kosuke-imai/" link_text="Kosuke Imai's website" >}}
+<p>"The mutual anonymity [makes] it possible for [reviewers] to feel comfortable criticizing the work, and I [get] timely feedback—within a month."</p>
+{{< /quote-card >}}
+{{< quote-card name="Andrew Reeves" attribution="Washington University" image="images/live/harvard-iqss/files/polisci_reeves_a.jpg" alt="reeves" link="https://andrewreeves.org/" link_text="Andrew Reeves's website" >}}
+<p>rapidPeer "improves efficiency and productivity by giving researchers access to valuable feedback along the way rather than waiting until their manuscript is complete".</p>
+{{< /quote-card >}}
+{{< quote-card name="Stephen Chaudoin" attribution="Harvard University" image="images/live/harvard-iqss/files/chaudoin2.jpg" alt="chaudoin" link="https://www.gov.harvard.edu/directory/stephen-chaudoin/" link_text="Stephen Chaudoin's website" >}}
+<p>"You only get so many bites of the apple with journals", rapidPeer is "a way to get well-positioned to be published".</p>
+{{< /quote-card >}}
 
-- **Labor Economics** — [How did the political climate influence anti-Black media content in the 1890s?](https://docs.iza.org/dp15078.pdf)
-- **New Media & Society** — [Do high- and low-credibility publishers operate in distinct news ecosystems?](https://journals.sagepub.com/doi/10.1177/14614448231183617)
-- **Psychology** — [How are near-space views represented in the brain's visual cortex?](https://www.pnas.org/doi/10.1073/pnas.1912333117)
-
-## Editorial Team
-
-<div class="team-grid">
-<div class="team-member">
-<h3>Chase H. Harrison</h3>
-<div class="role">Associate Editor<br>Associate Director, Program on Survey Research, Harvard University</div>
+<h2>Fast-tracked research showcase</h2>
+<div class="card-grid">
+<div class="card">
+<a href="https://docs.iza.org/dp15078.pdf"><img src="../../images/live/harvard-iqss/files/winkler3a.png" alt="Winkler"></a>
+<h3><a href="https://docs.iza.org/dp15078.pdf">Labor Economics</a></h3>
+<p>How did the political climate influence anti-Black media content in the 1890s?</p>
 </div>
-<div class="team-member">
-<h3>Gaetano Antinolfi</h3>
-<div class="role">Associate Editor<br>Professor of Economics, Washington University in St. Louis</div>
+<div class="card">
+<a href="https://journals.sagepub.com/doi/10.1177/14614448231183617"><img src="../../images/live/harvard-iqss/files/garrett1a.png" alt="Garrett"></a>
+<h3><a href="https://journals.sagepub.com/doi/10.1177/14614448231183617">New Media &amp; Society</a></h3>
+<p>Do high- and low-credibility publishers operate in distinct news ecosystems?</p>
+</div>
+<div class="card">
+<a href="https://www.pnas.org/doi/10.1073/pnas.1912333117"><img src="../../images/live/harvard-iqss/files/josephs2a.png" alt="Josephs"></a>
+<h3><a href="https://www.pnas.org/doi/10.1073/pnas.1912333117">Psychology</a></h3>
+<p>How are near-space views represented in the brain's visual cortex?</p>
 </div>
 </div>
 
-<div class="info-box">
-<p><em>Made possible by a generous gift from Alexander & Diviya Magaro</em></p>
+<h2>The editorial team</h2>
+<div class="card-grid">
+<div class="card">
+<a href="{{< relref "people/steven-worthington" >}}" tabindex="-1" aria-hidden="true"><img src="../../images/steven-worthington-720.png" alt="Steve Worthington"></a>
+<h3><a href="{{< relref "people/steven-worthington" >}}">Dr. Steven Worthington</a></h3>
+<p><strong>rapidPeer Director</strong></p>
+<p>Director of Data Science<br>Institute for Quantitative Social Science, Harvard University</p>
+</div>
+<div class="card">
+<a href="{{< relref "people/dan-yuan" >}}" tabindex="-1" aria-hidden="true"><img src="../../images/dan-yuan_2023.jpg" alt="Dan Yuan"></a>
+<h3><a href="{{< relref "people/dan-yuan" >}}">Dr. Dan Yuan</a></h3>
+<p><strong>rapidPeer Managing Editor</strong></p>
+<p>Data Science Project Management Specialist<br>Institute for Quantitative Social Science, Harvard University</p>
+</div>
+</div>
+
+<h2>Reviewers come from these institutions and more</h2>
+<img class="wide" src="../../images/live/2025-05/logos_new.png" alt="university logos">
+
+<h2>Get in touch</h2>
+<p>Questions before you submit? Write to us — we're happy to talk it through first.</p>
+<p class="button-row"><a class="button" href="mailto:rapidpeer@iq.harvard.edu">Email rapidPeer</a></p>
+<p>Made possible by a generous gift from Alexander &amp; Diviya Magaro</p>
+
+<h2>Related IQSS services</h2>
+<p class="button-row"><a class="button" href="{{< relref "research-resources/data-science-services" >}}">Data Science Services</a> <a class="button" href="{{< relref "research-resources/ecee" >}}">Extraordinary Claims, Extraordinary Evidence</a> <a class="button" href="https://dataverse.org">Dataverse</a></p>
 </div>

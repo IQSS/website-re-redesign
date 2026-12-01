@@ -976,6 +976,108 @@
     font-size: 16px;
 }
 
+/* Tributes as speech bubbles (Remembering Sid Verba, Liz 2026-12-01):
+   each remembrance in a rounded bubble, tinted with the site's navy,
+   whose tail points down to the speaker's name. Drawn in CSS, so a bubble
+   grows with its text. A grid of rows (two across, one on a phone) rather
+   than flowing columns, so opening a "Read more" only makes its own row
+   taller instead of reshuffling bubbles between columns. The shuffle and
+   the expanders are the script at the foot of content/verba.md. */
+.rp-content .tributes {
+    --tribute-bubble: color-mix(in srgb, var(--accent-dark-vibrant) 9%, #fff);
+    clear: both;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    gap: 32px;
+    align-items: start;
+    margin-top: 40px;
+}
+
+.rp-content .tribute {
+    margin: 0;
+}
+
+/* "Read more" is the preview's own last eight words, as an inline link;
+   "Less" closes the tribute again. */
+.rp-content .tribute__more,
+.rp-content .tribute__less {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--accent-dark-vibrant);
+    font: inherit;
+    text-align: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.rp-content .tribute__more {
+    display: inline;
+}
+
+/* A photo inside a tribute (Sherry Zaks's cake). */
+.rp-content .tribute__photo {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 4px 0;
+    border-radius: 8px;
+}
+
+.rp-content .tribute__less {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.rp-content .tribute__more:hover,
+.rp-content .tribute__more:focus-visible,
+.rp-content .tribute__less:hover,
+.rp-content .tribute__less:focus-visible {
+    color: var(--orange-brand);
+}
+
+.rp-content .tribute__full:focus {
+    outline: none;
+}
+
+.rp-content .tribute__bubble {
+    position: relative;
+    margin: 0 0 22px;
+    padding: 22px 24px;
+    background: var(--tribute-bubble);
+    border-radius: 18px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.rp-content .tribute__bubble p {
+    margin: 0;
+}
+
+.rp-content .tribute__bubble p + p {
+    margin-top: 12px;
+}
+
+/* The tail: a triangle below the bubble's lower-left corner. */
+.rp-content .tribute__bubble::after {
+    content: "";
+    position: absolute;
+    left: 36px;
+    bottom: -18px;
+    border-style: solid;
+    border-width: 18px 0 0 22px;
+    border-color: var(--tribute-bubble) transparent transparent transparent;
+}
+
+.rp-content .tribute__name {
+    margin-left: 24px;
+    font-weight: 600;
+    color: var(--accent-dark-vibrant);
+}
+
 
 /* ── Profile portrait on a phone ────────────────────────────────────────
    Curated profiles write their portrait straight into the page as a small

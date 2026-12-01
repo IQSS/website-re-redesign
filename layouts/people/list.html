@@ -197,7 +197,13 @@
                 {{- end }}
                 </ul>
 
-                <p class="pd-empty" hidden>No results match your search criteria.<br>Please try another search.</p>
+                {{- /* With alumni left out, an empty result offers to bring them in
+                       (Liz, 2026-12-01); the question is a link that ticks Include
+                       Alumni. With alumni already in, the original message. */}}
+                <div class="pd-empty" hidden>
+                    <p class="pd-empty__plain">No results match your search criteria.<br>Please try another search.</p>
+                    <p class="pd-empty__alumni" hidden>No results match your search criteria. <a href="?alumni=1" class="pd-empty__include">Include IQSS alumni?</a></p>
+                </div>
 
                 <nav class="pd-pager" aria-label="Pagination" hidden></nav>
             </div>
@@ -356,6 +362,8 @@
     var sortSel = document.getElementById('pd-sort');
     var status = document.getElementById('pd-status');
     var empty = root.querySelector('.pd-empty');
+    var emptyPlain = empty.querySelector('.pd-empty__plain');
+    var emptyAlumni = empty.querySelector('.pd-empty__alumni');
     var pager = root.querySelector('.pd-pager');
     var viewBtns = root.querySelectorAll('.pd-view button');
     var FACETS = ['program', 'year', 'role'];
@@ -483,6 +491,8 @@
 
         status.textContent = hits.length + (hits.length === 1 ? ' result' : ' results');
         empty.hidden = hits.length > 0;
+        emptyPlain.hidden = !state.alumni;
+        emptyAlumni.hidden = state.alumni;
         renderPager(pages);
         updateCounts();
         if (scroll) {
@@ -531,6 +541,13 @@
         });
     });
     var timer;
+    // "Include IQSS alumni?" under an empty result: the same as ticking the box.
+    root.querySelector('.pd-empty__include').addEventListener('click', function (e) {
+        e.preventDefault();
+        state.alumni = true;
+        state.page = 1; writeURL(false); syncControls(); render(false);
+    });
+
     alumniBox.addEventListener('change', function () {
         state.alumni = alumniBox.checked;
         // Turning them off again drops the role tick that would contradict it.

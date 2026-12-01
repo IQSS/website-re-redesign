@@ -20,6 +20,10 @@
                  at the root have the home page as their parent, so they
                  get no middle crumb at all. */}}
             {{ $parent := .Parent }}
+            {{/* A page can name its own parent with back_to, as in
+                 single.html: the roadmap pages sit at the root to match
+                 live but belong under Roadmaps. */}}
+            {{ with .Params.back_to }}{{ with site.GetPage . }}{{ $parent = . }}{{ end }}{{ end }}
             {{ if and $parent (ne $parent.RelPermalink .Site.Home.RelPermalink) }}
             <li><a href="{{ $parent.RelPermalink }}">{{ $parent.Title }}</a></li>
             <li aria-hidden="true" style="color:#999;">&rsaquo;</li>

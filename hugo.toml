@@ -53,6 +53,16 @@ summaryLength = 40
   [cascade.target]
     path = "{/research-technology/dataverse,/research-technology/gis}"
 
+# The raw scrape of live's Programs & Products page is not published (Liz,
+# 2026-12-01). Nothing linked to it; the real page, which the menu uses, is
+# /programs-products/ (content/programs-products.md and its own layout).
+[[cascade]]
+  [cascade.build]
+    render = "never"
+    list = "never"
+  [cascade.target]
+    path = "/research/programs/programs_products"
+
 # ── Menu ───────────────────────────────────────────────────────────────
 # Mirrors the information architecture of iq.harvard.edu, which was built
 # from user research: six top-level sections, each a real landing page that

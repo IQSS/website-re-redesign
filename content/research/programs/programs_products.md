@@ -242,8 +242,8 @@ title: Programs & Products
 <div class="page-card__thumb">
 <div class="hwp-media hwp-media--1-1-small-scale">
 <div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
-<source height="129" media="all and (min-width: 0)" srcset="../../../images/live/harvard-iqss/files/dataverse_project_logo-hp_01.png" type="image/png" width="360"/>
-<img alt="dataverse project logo" height="129" loading="eager" src="../../../images/live/harvard-iqss/files/dataverse_project_logo-hp_01.png" width="360"/>
+<source height="125" media="all and (min-width: 0)" srcset="../../../images/live/dataverse_project_logo_registered_wide.png" type="image/png" width="360"/>
+<img alt="dataverse project logo" height="125" loading="eager" src="../../../images/live/dataverse_project_logo_registered_wide.png" width="360"/>
 </picture>
 </div>
 </div>

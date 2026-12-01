@@ -116,35 +116,37 @@
     <div class="product-development">
         <div class="container">
             <h2>Product Development</h2>
+            {{/* Live's four Product Development items, copied verbatim
+                 (Liz, 2026-12-01). Live's internal links point at this
+                 site's own pages; Len Wisniewski's contact link goes to his
+                 profile rather than his old projects.iq site. */}}
             <div class="products-grid">
                 <div class="product-card">
-                    <h3><a href="https://dataverse.org/" target="_blank">Dataverse</a></h3>
-                    <p>An open source research data repository software to share, preserve, cite, explore, and analyze research data.</p>
+                    <div class="product-image"><a href="https://dataverse.org/" target="_blank"><img src="{{ "images/live/dataverse_project_logo_registered_wide.png" | absURL }}" alt="dataverse project logo" /></a></div>
+                    <h3><a href="https://dataverse.org/" target="_blank">The Dataverse Project</a></h3>
+                    <p>Dataverse is a software platform that enables the hosting of research data repositories. It provides a preservation and archival infrastructure, and allows researchers to share, keep control of, and get recognition for their data through an easy to access web browser interface.</p>
+                    <p class="product-links"><strong>Contact:</strong> <a href="mailto:support@dataverse.org">support@dataverse.org</a><br><strong>Website:</strong> <a href="https://dataverse.org/">The Dataverse Project</a><br><strong>Website:</strong> <a href="https://dataverse.harvard.edu/">The Harvard Dataverse</a><br><strong>Metrics:</strong> <a href="https://dataverse.org/metrics">Dataverse Metrics</a><br><strong>Roadmap:</strong> <a href="{{ "roadmap-dataverse-project/" | relURL }}">Dataverse Roadmap</a></p>
                 </div>
 
                 <div class="product-card">
-                    <h3><a href="https://zelig.iq.harvard.edu/" target="_blank">Zelig</a></h3>
-                    <p>A statistical software package that can estimate, help interpret, and present the results of a very large range of statistical models.</p>
+                    <div class="product-image"><a href="https://opendp.org/" target="_blank"><img src="{{ "images/live/harvard-iqss/files/opendp_logo_draft4_250x950.png" | absURL }}" alt="OpenDP logo and name" /></a></div>
+                    <h3><a href="https://opendp.org/" target="_blank">OpenDP</a></h3>
+                    <p>OpenDP is an effort to build a suite of open-source tools for enabling privacy-protective analysis of sensitive personal data, focused on the rapidly advancing science of differential privacy to enable institutions to safely and confidently share sensitive data to support scientifically-oriented research in the public interest.</p>
+                    <p class="product-links"><strong>Contact:</strong> <a href="https://opendp.org/contact/info@opendp.org">info@opendp.org</a><br><strong>Website:</strong> <a href="https://opendp.org/">OpenDP</a></p>
                 </div>
 
                 <div class="product-card">
-                    <h3><a href="https://iqss.github.io/RQDA/" target="_blank">RQDA</a></h3>
-                    <p>An R package for qualitative data analysis, providing a GUI for coding, categorizing, and analyzing qualitative data.</p>
+                    <div class="product-image"><img src="{{ "images/live/harvard-iqss/files/systems-dev-logo2.png" | absURL }}" alt="systems development logo" /></div>
+                    <h3>Systems Development</h3>
+                    <p>The Systems Development team innovates the next generation of systems for computational social science. Working closely with third-party cloud vendors to host technology services that have become commoditized, it develops innovative architectures that leverage the elastic and scalable infrastructure of cloud resources, enabling the further development and integration of new technologies to make computing easier and more powerful for social science researchers.</p>
+                    <p class="product-links"><strong>Contact</strong>: <a href="{{ with site.GetPage "people/len-wisniewski" }}{{ .RelPermalink }}{{ end }}">Len Wisniewski</a></p>
                 </div>
 
                 <div class="product-card">
-                    <h3><a href="https://www.openscholar.harvard.edu/" target="_blank">OpenScholar</a></h3>
-                    <p>A web-based platform that allows faculty to build and manage feature-rich websites quickly and easily.</p>
-                </div>
-
-                <div class="product-card">
-                    <h3><a href="https://worldmap.harvard.edu/" target="_blank">WorldMap</a></h3>
-                    <p>A mapping platform developed to lower barriers for scholars who wish to explore, visualize, edit, and publish geospatial information.</p>
-                </div>
-
-                <div class="product-card">
-                    <h3><a href="https://tworavens.org/" target="_blank">TwoRavens</a></h3>
-                    <p>A system for statistical analysis that provides a web-based interface for exploring data and running statistical models.</p>
+                    <div class="product-image"><img src="{{ "images/live/harvard-iqss/files/rlogo.png" | absURL }}" alt="Rlogo" /></div>
+                    <h3>R Packages</h3>
+                    <p>IQSS has led the development of <a href="https://opensource.org/definition-annotated/">Open Source</a> analytical tools, such as R packages, for researchers. These packages are freely available for anyone to use, modify, and contribute to.</p>
+                    <p>IQSS empowers researchers to disseminate their work, and others to replicate it, by providing an <a href="{{ with site.GetPage "research-resources/data-science-services" }}{{ .RelPermalink }}{{ end }}">Analytical Tool Building</a> service that will develop a state-of-the-art R package from your raw code.<br><a href="{{ with site.GetPage "r-packages" }}{{ .RelPermalink }}{{ end }}">Learn more about R packages</a></p>
                 </div>
             </div>
         </div>
@@ -358,7 +360,7 @@
 
 .products-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
     gap: 30px;
     max-width: 1200px;
     margin: 0 auto;
@@ -397,6 +399,37 @@
     color: #666;
     line-height: 1.6;
     font-size: 16px;
+}
+
+/* Each product's logo from live, contained in a fixed-height strip so
+   the four cards line up. */
+.product-image {
+    height: 90px;
+    margin-bottom: 20px;
+}
+
+.product-image img {
+    height: 100%;
+    width: 100%;
+    max-width: 280px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* Unlinked titles (Systems Development, R Packages) in the same orange. */
+.product-card h3 {
+    color: var(--orange-brand);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.product-card .product-links {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.product-card p a {
+    color: var(--font-dark-link, #2B416E);
 }
 
 /* Responsive Design */

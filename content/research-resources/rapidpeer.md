@@ -122,7 +122,7 @@ source_url: https://www.iq.harvard.edu/rapidpeer
 <h3><a href="{{< relref "research-resources/ecee" >}}">Extraordinary Claims, Extraordinary Evidence</a></h3>
 </div>
 <div class="card">
-<a href="https://dataverse.org" tabindex="-1" aria-hidden="true"><img src="../../images/live/harvard-iqss/files/dataverse_project_logo-hp_01.png" alt=""></a>
+<a href="https://dataverse.org" tabindex="-1" aria-hidden="true"><img src="../../images/live/dataverse_project_logo_registered_wide.png" alt=""></a>
 <h3><a href="https://dataverse.org">Dataverse</a></h3>
 </div>
 </div>

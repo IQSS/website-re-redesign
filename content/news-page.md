@@ -549,7 +549,7 @@ article_count: 170
 
 
 <a href="../news/beyond-100-installations-dataverses-growth-and-global-role-i/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo2_1_03.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 09, 2024</div>
 <div class="news-card-title">Beyond 100 Installations: Dataverse's Growth and Global Role in Research Data Sharing</div>
@@ -612,7 +612,7 @@ article_count: 170
 </a>
 
 <a href="../news/harvesting-data-from-the-field-to-the-cloud-the-2024-dataver/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 28, 2024</div>
 <div class="news-card-title">Harvesting Data From the Field to the Cloud: The 2024 Dataverse Community Meeting</div>
@@ -648,7 +648,7 @@ article_count: 170
 </a>
 
 <a href="../news/dataverse-61-is-here/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 20, 2023</div>
 <div class="news-card-title">Dataverse 6.1 is Here</div>
@@ -684,7 +684,7 @@ article_count: 170
 </a>
 
 <a href="../news/dataverse-60-has-arrived/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 02, 2023</div>
 <div class="news-card-title">Dataverse 6.0 has arrived!</div>
@@ -720,7 +720,7 @@ article_count: 170
 </a>
 
 <a href="../news/dataverse-software-514-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 28, 2023</div>
 <div class="news-card-title">Dataverse Software 5.14 Release</div>
@@ -846,7 +846,7 @@ article_count: 170
 </a>
 
 <a href="../news/visiting-seoul-national-university-for-dataverse/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 03, 2023</div>
 <div class="news-card-title">Visiting Seoul National University for Dataverse</div>
@@ -864,7 +864,7 @@ article_count: 170
 </a>
 
 <a href="../news/save-the-date-2023-dataverse-community-meeting/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 19, 2022</div>
 <div class="news-card-title">Save the Date: 2023 Dataverse Community Meeting</div>
@@ -891,7 +891,7 @@ article_count: 170
 </a>
 
 <a href="../news/restructuring-the-dataverse-ui/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 04, 2022</div>
 <div class="news-card-title">Restructuring the Dataverse UI</div>
@@ -909,7 +909,7 @@ article_count: 170
 </a>
 
 <a href="../news/dataverse-software-512-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 17, 2022</div>
 <div class="news-card-title">Dataverse Software 5.12 Release</div>
@@ -936,7 +936,7 @@ article_count: 170
 </a>
 
 <a href="../news/join-dataverse-for-the-grei-collaborative-webinar-series/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo2_1_03.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 29, 2022</div>
 <div class="news-card-title">Join Dataverse for the GREI Collaborative Webinar Series</div>
@@ -945,7 +945,7 @@ article_count: 170
 </a>
 
 <a href="../news/dataverse-software-5111-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo2_1_03.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 08, 2022</div>
 <div class="news-card-title">Dataverse Software 5.11.1 Release</div>
@@ -1079,7 +1079,7 @@ article_count: 170
 </a>
 
 <a href="../news/dataverse-joins-nih-in-increasing-access-to-biomedical-data/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 26, 2022</div>
 <div class="news-card-title">Dataverse Joins NIH in Increasing Access to Biomedical Data</div>
@@ -1475,7 +1475,7 @@ article_count: 170
 </a>
 
 <a href="../news/iqss-data-science-hosts-first-dataverse-community-meeting/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1_02.jpg" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 10, 2015</div>
 <div class="news-card-title">IQSS Data Science Hosts First Dataverse Community Meeting</div>

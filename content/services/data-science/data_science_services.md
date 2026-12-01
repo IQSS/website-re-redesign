@@ -254,7 +254,7 @@ title: Data Science Services
 <div class="hwp-page-list__items">
 <article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/joshua-cetron"> <h3 class="page-card__heading hwp-order-2">Joshua Cetron</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/joshua-cetron" >}}"> <h3 class="page-card__heading hwp-order-2">Joshua Cetron</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:jcetron@iq.harvard.edu">jcetron@iq.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -285,7 +285,7 @@ title: Data Science Services
 </article>
 <article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/noah-greifer"> <h3 class="page-card__heading hwp-order-2">Noah Greifer</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/noah-greifer" >}}"> <h3 class="page-card__heading hwp-order-2">Noah Greifer</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:ngreifer@iq.harvard.edu">ngreifer@iq.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -316,7 +316,7 @@ title: Data Science Services
 </article>
 <article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/jinjie-liu"> <h3 class="page-card__heading hwp-order-2">Jinjie Liu</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/jinjie-liu" >}}"> <h3 class="page-card__heading hwp-order-2">Jinjie Liu</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:jinjie_liu@fas.harvard.edu">jinjie_liu@fas.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -347,7 +347,7 @@ title: Data Science Services
 </article>
 <article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/steven-worthington"> <h3 class="page-card__heading hwp-order-2">Steven Worthington</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/steven-worthington" >}}"> <h3 class="page-card__heading hwp-order-2">Steven Worthington</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:sworthington@iq.harvard.edu">sworthington@iq.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -378,7 +378,7 @@ title: Data Science Services
 </article>
 <article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/dan-yuan"> <h3 class="page-card__heading hwp-order-2">Dan Yuan</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/dan-yuan" >}}"> <h3 class="page-card__heading hwp-order-2">Dan Yuan</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:tyuan1@fas.harvard.edu">tyuan1@fas.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">

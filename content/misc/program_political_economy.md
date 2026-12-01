@@ -71,7 +71,7 @@ title: 'Seminar Series: Alberto Alesina Seminar on Political Economy'
 <div class="hwp-page-list__items">
 <article class="page-card page-card--horizontal page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/dani-rodrik"> <h3 class="page-card__heading hwp-order-2">Dani Rodrik</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/dani-rodrik" >}}"> <h3 class="page-card__heading hwp-order-2">Dani Rodrik</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:dani_rodrik@harvard.edu">dani_rodrik@harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -102,7 +102,7 @@ title: 'Seminar Series: Alberto Alesina Seminar on Political Economy'
 </article>
 <article class="page-card page-card--horizontal page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/david-y-yang"> <h3 class="page-card__heading hwp-order-2">David Y Yang</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/david-y-yang" >}}"> <h3 class="page-card__heading hwp-order-2">David Y Yang</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:davidyang@fas.harvard.edu">davidyang@fas.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -133,7 +133,7 @@ title: 'Seminar Series: Alberto Alesina Seminar on Political Economy'
 </article>
 <article class="page-card page-card--horizontal page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/james-snyder"> <h3 class="page-card__heading hwp-order-2">James Snyder</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/james-snyder" >}}"> <h3 class="page-card__heading hwp-order-2">James Snyder</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:jsnyder@gov.harvard.edu">jsnyder@gov.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -164,7 +164,7 @@ title: 'Seminar Series: Alberto Alesina Seminar on Political Economy'
 </article>
 <article class="page-card page-card--horizontal page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/marco-tabellini"> <h3 class="page-card__heading hwp-order-2">Marco Tabellini</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/marco-tabellini" >}}"> <h3 class="page-card__heading hwp-order-2">Marco Tabellini</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:mtabellini@hbs.edu">mtabellini@hbs.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -196,7 +196,7 @@ title: 'Seminar Series: Alberto Alesina Seminar on Political Economy'
 </article>
 <article class="page-card page-card--horizontal page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/pia-raffler"> <h3 class="page-card__heading hwp-order-2">Pia Raffler</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/pia-raffler" >}}"> <h3 class="page-card__heading hwp-order-2">Pia Raffler</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:praffler@gov.harvard.edu">praffler@gov.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">
@@ -227,7 +227,7 @@ title: 'Seminar Series: Alberto Alesina Seminar on Political Economy'
 </article>
 <article class="page-card page-card--horizontal page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/vincent-pons"> <h3 class="page-card__heading hwp-order-2">Vincent Pons</h3>
+<a class="page-card__link hwp-order-2" href="{{< relref "people/vincent-pons" >}}"> <h3 class="page-card__heading hwp-order-2">Vincent Pons</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:vpons@hbs.edu">vpons@hbs.edu</a>
 <div class="page-card__subheading hwp-order-2">

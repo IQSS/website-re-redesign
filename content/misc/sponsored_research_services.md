@@ -97,32 +97,6 @@ title: Sponsored Research Services
 <div class="hwp-page-list__items">
 <article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/brooke-moore"> <h3 class="page-card__heading hwp-order-2">Brooke Moore</h3>
-</a>
-<a class="page-card__email hwp-order-3" href="mailto:bmoore@iq.harvard.edu">bmoore@iq.harvard.edu</a>
-<div class="page-card__subheading hwp-order-2">
-<div class="field field--name-field-hwp-person-prof-title field--type-string field--label-hidden">
-<div>Director of Sponsored Research Administration</div>
-</div>
-</div>
-</div>
-<div class="page-card__image page-card__image--4-5">
-<div class="page-card__thumb">
-<div class="hwp-media hwp-media--4-5-person-list-no-caption">
-<div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
-<source height="865" media="all and (min-width: 1024px)" srcset="../../images/live/harvard-iqss/files/brooke_moore-2019_0_1.jpg" type="image/jpeg" width="690"/>
-<source height="600" media="all and (min-width: 768px)" srcset="../../images/live/harvard-iqss/files/brooke_moore-2019_0_1.jpg" type="image/jpeg" width="480">
-<source height="865" media="all and (min-width: 480px)" srcset="../../images/live/harvard-iqss/files/brooke_moore-2019_0_1.jpg" type="image/jpeg" width="690"/>
-<source height="600" media="all and (min-width: 0)" srcset="../../images/live/harvard-iqss/files/brooke_moore-2019_0_1.jpg" type="image/jpeg" width="480"/>
-<img alt="Brooke Moore" height="865" loading="eager" src="../../images/live/harvard-iqss/files/brooke_moore-2019_0_1.jpg" width="690"/>
-</source></picture>
-</div>
-</div>
-</div>
-</div>
-</article>
-<article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
-<div class="page-card__text hwp-order-1">
 <a class="page-card__link hwp-order-2" href="/people/keri-lemasters"> <h3 class="page-card__heading hwp-order-2">Keri Lemasters</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:klemasters@iq.harvard.edu">klemasters@iq.harvard.edu</a>
@@ -141,32 +115,6 @@ title: Sponsored Research Services
 <source height="865" media="all and (min-width: 480px)" srcset="../../images/live/harvard-iqss/files/keri-lemasters-2cr-extb.jpg" type="image/jpeg" width="690"/>
 <source height="600" media="all and (min-width: 0)" srcset="../../images/live/harvard-iqss/files/keri-lemasters-2cr-extb.jpg" type="image/jpeg" width="480"/>
 <img alt="Keri Lemasters" height="865" loading="eager" src="../../images/live/harvard-iqss/files/keri-lemasters-2cr-extb.jpg" width="690"/>
-</picture>
-</div>
-</div>
-</div>
-</div>
-</article>
-<article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
-<div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/jorge-dasilva"> <h3 class="page-card__heading hwp-order-2">Jorge Dasilva</h3>
-</a>
-<a class="page-card__email hwp-order-3" href="mailto:jdasilva@iq.harvard.edu">jdasilva@iq.harvard.edu</a>
-<div class="page-card__subheading hwp-order-2">
-<div class="field field--name-field-hwp-person-prof-title field--type-string field--label-hidden">
-<div>Senior Sponsored Research Administrator</div>
-</div>
-</div>
-</div>
-<div class="page-card__image page-card__image--4-5">
-<div class="page-card__thumb">
-<div class="hwp-media hwp-media--4-5-person-list-no-caption">
-<div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
-<source height="865" media="all and (min-width: 1024px)" srcset="../../images/live/harvard-iqss/files/jorge-dasilva_2023_exp.jpg" type="image/jpeg" width="690"/>
-<source height="600" media="all and (min-width: 768px)" srcset="../../images/live/harvard-iqss/files/jorge-dasilva_2023_exp.jpg" type="image/jpeg" width="480"/>
-<source height="865" media="all and (min-width: 480px)" srcset="../../images/live/harvard-iqss/files/jorge-dasilva_2023_exp.jpg" type="image/jpeg" width="690"/>
-<source height="600" media="all and (min-width: 0)" srcset="../../images/live/harvard-iqss/files/jorge-dasilva_2023_exp.jpg" type="image/jpeg" width="480"/>
-<img alt="Jorge Dasilva" height="865" loading="eager" src="../../images/live/harvard-iqss/files/jorge-dasilva_2023_exp.jpg" width="690"/>
 </picture>
 </div>
 </div>

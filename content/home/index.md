@@ -346,7 +346,7 @@ title: Data Science Services
 </article>
 <article class="page-card page-card--vertical page-card--hwp-person page-card--teaser page-card-- hwp-bg-light-base" data-component-name="page-card" lang="en">
 <div class="page-card__text hwp-order-1">
-<a class="page-card__link hwp-order-2" href="/people/steven-worthington-0"> <h3 class="page-card__heading hwp-order-2">Steven Worthington</h3>
+<a class="page-card__link hwp-order-2" href="/people/steven-worthington"> <h3 class="page-card__heading hwp-order-2">Steven Worthington</h3>
 </a>
 <a class="page-card__email hwp-order-3" href="mailto:sworthington@iq.harvard.edu">sworthington@iq.harvard.edu</a>
 <div class="page-card__subheading hwp-order-2">

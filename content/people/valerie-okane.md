@@ -6,8 +6,8 @@ source_url: https://iq.harvard.edu/people/valerie-okane
 title: Valerie O'Kane
 role: ["Staff"]
 layout: "resource-page"
-job_title: "Director of Business Operations"
-subtitle: "Director of Business Operations"
+job_title: "Associate Finance Director, FAS-DOSS"
+subtitle: "Associate Finance Director, FAS-DOSS"
 photo: "images/live/2025-10/Valerie-Okane_2025.jpg"
 email: "valerie_okane@harvard.edu"
 ---
@@ -16,7 +16,7 @@ email: "valerie_okane@harvard.edu"
 
 ## Valerie O'Kane
 
-**Director of Business Operations**
+**Associate Finance Director, FAS-DOSS**
 
 {{< profile-links >}}
 

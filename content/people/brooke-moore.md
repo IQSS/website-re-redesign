@@ -7,8 +7,8 @@ title: Brooke Moore
 role: ["Administrative Support", "Staff"]
 program: ["Undergraduate Research Scholars (URS)"]
 layout: "resource-page"
-job_title: "Director of Sponsored Research Administration"
-subtitle: "Director of Sponsored Research Administration"
+job_title: "Senior Manager, Proposal Development, FAS Social Sciences + Arts & Humanities, Office for Sponsored Programs"
+subtitle: "Senior Manager, Proposal Development, FAS Social Sciences + Arts & Humanities, Office for Sponsored Programs"
 photo: "images/live/harvard-iqss/files/brooke_moore-2019_0_1.jpg"
 email: "bmoore@iq.harvard.edu"
 ---
@@ -17,7 +17,7 @@ email: "bmoore@iq.harvard.edu"
 
 ## Brooke Moore
 
-**Director of Sponsored Research Administration**
+**Senior Manager, Proposal Development, FAS Social Sciences + Arts & Humanities, Office for Sponsored Programs**
 
 {{< profile-links >}}
 

@@ -71,11 +71,17 @@
 
             <section class="op-section" aria-labelledby="op-find">
                 <h2 id="op-find">Find People</h2>
-                <ul class="op-links">
-                    <li><a href="{{ $dir }}">Find People by Program or Last Name <span aria-hidden="true">→</span></a></li>
-                    {{/* No organizational chart on this site yet: links to live's. */}}
-                    <li><a href="https://www.iq.harvard.edu/resource/iqss-organizational-chart" target="_blank" rel="noopener noreferrer">IQSS Organizational Chart <span aria-hidden="true">→</span><span class="sr-only"> (opens in new tab)</span></a></li>
-                </ul>
+                {{/* Liz, 2026-12-01: the directory link is a navy button reading
+                     "Search the IQSS directory" (live: "Find People by Program or
+                     Last Name"). The org chart link is hidden until there is an
+                     up-to-date chart; set show_org_chart: true in
+                     content/our-people.md to bring it back. It links to live's. */}}
+                <p class="op-find-row">
+                    <a class="op-button" href="{{ $dir }}">Search the IQSS directory</a>
+                    {{- if .Params.show_org_chart }}
+                    <a class="op-find-link" href="https://www.iq.harvard.edu/resource/iqss-organizational-chart" target="_blank" rel="noopener noreferrer">IQSS Organizational Chart <span aria-hidden="true">→</span><span class="sr-only"> (opens in new tab)</span></a>
+                    {{- end }}
+                </p>
             </section>
 
             <section class="op-section" aria-labelledby="op-browse">
@@ -190,6 +196,13 @@
 .op-more { margin: 20px 0 0; }
 .op-more a, .op-links a { font-weight: 600; color: var(--orange-brand); text-decoration: none; }
 .op-more a:hover, .op-links a:hover { text-decoration: underline; }
+.op-find-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 40px; margin: 0; }
+/* Sized like the big DSS and ECEE buttons (button--lg: 1.5em, 15px 30px). */
+.op-button { display: inline-block; background: var(--accent-dark-vibrant); color: #fff; padding: 15px 30px; border-radius: 6px; font-weight: 600; font-size: 24px; text-decoration: none; }
+.op-button:hover { filter: brightness(1.15); color: #fff; text-decoration: none; }
+.op-button:focus-visible { outline: 3px solid var(--orange-brand); outline-offset: 2px; }
+.op-find-link { font-weight: 600; color: var(--orange-brand); text-decoration: none; font-size: 17px; }
+.op-find-link:hover { text-decoration: underline; }
 .op-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px 40px; font-size: 17px; }
 
 /* Staff groups */

@@ -14,4 +14,4 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 
 <strong>Postdoctoral Research Fellow</strong>
 
-Dr. Joeri Smits conducts research in "applied microeconomics, econometrics, and political economy." He earned his PhD from the Swiss Federal Institute of Technology Zurich and held a postdoctoral position at Yale before joining Harvard.
+<p> Dr. Joeri Smits conducts research in the fields of applied microeconomics, econometrics, and political economy. He obtained his PhD from the Swiss Federal Institute of Technology Zurich and was a postdoc at Yale prior to moving to Harvard.</p>

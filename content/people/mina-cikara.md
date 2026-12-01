@@ -13,6 +13,4 @@ role: ["Affiliated Faculty"]
 
 **Assistant Professor, Department of Psychology**
 
-Professor Cikara studies "how the mind, brain, and behavior change when the social context shifts from 'me and you' to 'us and them.'" Her primary focus is on how group membership, competition, and prejudice disrupt empathy and the ability to see others as human. She employs diverse methodological tools including "standard laboratory experiments, implicit and explicit behavioral measures, fMRI and psychophysiology" to investigate failures of empathy, dehumanization, and intergroup misunderstanding. She is also interested in behavioral outcomes of these processes, particularly "willingness to harm out-group members."
-
-Her role is Assistant Professor in the Department of Psychology at Harvard University, and she is an Affiliated Faculty member at the Institute for Quantitative Social Science (IQSS). Her lab is the Intergroup Neuroscience Laboratory.
+Professor Cikara studies how the mind, brain, and behavior change when the social context shifts from “me and you” to “us and them.” She focuses primarily on how group membership, competition, and prejudice disrupt the processes that allow people to see others as human and to empathize with others. She uses a wide range of tools—standard laboratory experiments, implicit and explicit behavioral measures, fMRI and psychophysiology—to examine failures of empathy, dehumanization, and misunderstanding between groups. She is equally interested in the behavioral consequences of these processes: willingness to harm out-group members.

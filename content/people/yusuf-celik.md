@@ -14,4 +14,4 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 
 <strong>Postdoctoral Fellow, Islamic Law, HLS</strong>
 
-Dr. Yusuf Celik's research focuses on "philosophical hermeneutics, posthumanism, and the Digital Humanities." He has also been active in software engineering, working as an independent contractor for high-profile clients as a "lead developer, consultant, code coach, and Scrum master." He is currently building tools and platforms that enable researchers to "derive quantifiable insights from historical and legal texts."
+<p> Dr. Yusuf Celik's research is on philosophical hermeneutics, posthumanism, and the Digital Humanities. Dr. Celik has also been active for years in the field of software engineering. As an independent contractor, he has worked for different high-profile clients in the capacity of lead developer, consultant, code coach, and Scrum master. He is currently architecting and developing a variety of tools and platforms that allow researchers, including himself, to derive quantifiable insights from historical and legal texts.</p>

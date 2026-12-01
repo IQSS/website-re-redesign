@@ -13,8 +13,4 @@ role: ["Affiliated Faculty"]
 
 **George Gund Professor of Economics, Emeritus**
 
-Alvin Elliot Roth is the Craig and Susan McCaw professor of economics at Stanford University and the Gund professor of economics and business administration emeritus at Harvard University.
-
-Roth has made significant contributions to the fields of game theory, market design and experimental economics, and is known for his emphasis on applying economic theory to solutions for "real-world" problems.
-
-In 2012, he won the Nobel Memorial Prize in Economic Sciences jointly with Lloyd Shapley "for the theory of stable allocations and the practice of market design."
+<p> Alvin Elliot Roth&nbsp;is the Craig and Susan McCaw professor of economics at&nbsp;<a href="https://en.wikipedia.org/wiki/Stanford_University">Stanford University</a>&nbsp;and the&nbsp;<a href="https://en.wikipedia.org/wiki/George_Gund_(philanthropist)">Gund</a>&nbsp;professor of economics and business administration emeritus at&nbsp;<a href="https://en.wikipedia.org/wiki/Harvard_University">Harvard University</a>.<sup><a href="https://en.wikipedia.org/wiki/Alvin_E._Roth#cite_note-AlRothspage-1">[1]</a></sup></p><p> Roth has made significant contributions to the fields of&nbsp;<a href="https://en.wikipedia.org/wiki/Game_theory">game theory</a>,&nbsp;<a href="https://en.wikipedia.org/wiki/Market_design">market design</a>&nbsp;and&nbsp;<a href="https://en.wikipedia.org/wiki/Experimental_economics">experimental economics</a>, and is known for his emphasis on applying economic theory to solutions for "real-world" problems.</p><p> In 2012, he won the&nbsp;<a href="https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences">Nobel Memorial Prize in Economic Sciences</a>&nbsp;jointly with&nbsp;<a href="https://en.wikipedia.org/wiki/Lloyd_Shapley">Lloyd Shapley</a>&nbsp;"for the theory of stable allocations and the practice of market design"</p>

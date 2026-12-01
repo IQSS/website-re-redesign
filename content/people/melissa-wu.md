@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/melissa-wu
 title: Melissa Wu
-role: ["Affiliated Undergraduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 layout: "resource-page"
 job_title: "Undergraduate in Statistics and Computer Science, Harvard College"
 subtitle: "Undergraduate in Statistics and Computer Science, Harvard College"
@@ -17,4 +20,4 @@ photo: "images/live/harvard-iqss/files/melissa-wu_2024.jpg"
 
 **Undergraduate in Statistics and Computer Science, Harvard College**
 
-Melissa Wu is a student at Harvard College interested in mathematical and computational applications in the social sciences. She is working on the ALARM Project under Professor Kosuke Imai to evaluate US redistricting using statistical simulation methods.
+<p>Jan 2023 - May 2026</p>

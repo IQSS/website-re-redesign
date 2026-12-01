@@ -15,4 +15,4 @@ program: ["Human Flourishing Program"]
 
 <strong>Research Associate, Human Flourishing Program</strong>
 
-Charlotte Duffee is a historian and philosopher of medicine whose research centers on how Western conceptions of suffering have evolved and shaped American medical practice. She earned her Ph.D. in the history and philosophy of science from the University of Toronto and also holds degrees from the New School and New York University. Her scholarship has been published in journals including the American Journal of Bioethics, PAIN, Bioethics, and the History of Medicine and Allied Sciences.
+<p>Charlotte Duffee is a historian and philosopher of medicine focused on the evolution of Western ideas about suffering and their influence on American medicine. She completed her Ph.D. in the history and philosophy of science at the University of Toronto and holds additional degrees from the University of Toronto, the New School, and New York University. Her work has appeared in journals such as the American Journal of Bioethics, PAIN, Bioethics, the History of Medicine and Allied Sciences, and more.</p>

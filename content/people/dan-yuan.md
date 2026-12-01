@@ -21,5 +21,3 @@ role: ["Staff"]
 **Data Science Project Management Specialist**
 
 {{< profile-links >}}
-
-Dan Yuan serves as a Data Science Project Management Specialist at IQSS, coordinating and managing data science projects and providing technical support to researchers across the institute.

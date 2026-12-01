@@ -13,4 +13,4 @@ role: ["Affiliated Faculty"]
 
 **Assistant Professor of Public Policy, Kennedy School**
 
-Justin de Benedictis-Kessner is a political scientist and Assistant Professor of Public Policy at the Harvard Kennedy School. He researches American politics, focusing on "political behavior, public policy, local politics, elections, and experimental and quantitative methodology."
+<p> Justin de Benedictis-Kessner is a political scientist and an Assistant Professor of Public Policy at the Harvard Kennedy School. He researches American politics, with a focus on political behavior, public policy, local politics, elections, and experimental and quantitative methodology.</p>

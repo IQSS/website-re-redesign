@@ -23,4 +23,4 @@ program: ["China Biographical Database (CBDB)"]
 
 {{< profile-links >}}
 
-Areas of research: Literature in the Tang and Song Dynasties, Ancient Clans in China
+<p>Areas of research: Literature in the Tang and Song Dynasties, Ancient Clans in China</p>

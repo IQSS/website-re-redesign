@@ -13,4 +13,4 @@ role: ["Affiliated Faculty"]
 
 **Professor of Law**
 
-Jared Ellias is a Professor of Law and Affiliated Faculty at IQSS. He "studies corporate law, corporate financial distress and bankruptcy law using quantitative methods and text analysis."
+<p> Jared studies corporate law, corporate financial distress and bankruptcy law using quantitative methods and text analysis.</p>

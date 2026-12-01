@@ -14,4 +14,4 @@ role: ["Staff"]
 
 **Feature Writer**
 
-Courtney Hayes is an award-winning writer and documentary filmmaker who started her career at PBS' *Frontline*. She has written and produced documentaries for The History Channel, Discovery, and Curiosity Stream, and created digital stories for leading brands. She currently writes interview-based feature articles for IQSS.
+<p> Courtney Hayes is an award-winning writer and documentary filmmaker. Courtney began her career at <em>Frontline,</em> PBS' premier public affairs documentary series. She has since written and produced documentary films for The History Channel, Discovery, and Curiosity Stream, as well as high-performing digital stories for leading brands. Courtney is currently writing interview-based feature articles for IQSS.</p>

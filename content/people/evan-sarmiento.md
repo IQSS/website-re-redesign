@@ -14,5 +14,3 @@ program: ["Sid"]
 ## Evan Sarmiento
 
 **Front End Systems Software Developer**
-
-Evan Sarmiento is a Front End Systems Software Developer at IQSS, specializing in user interface development and front-end technologies for the institute's various research and data management platforms.

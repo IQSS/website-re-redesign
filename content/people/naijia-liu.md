@@ -13,4 +13,4 @@ role: ["Affiliated Faculty"]
 
 **Assistant Professor, Department of Government**
 
-Naijia is a political methodologist with "a broad interest on quantitative methods on social sciences." She works on projects involving missing data imputation, text analysis/NLP, and social media studies.
+<p> Naijia is a political methodologist, with a broad interest on quantitative methods on social sciences. She has been working on projects related to missing data imputation, text analysis / NLP and social media studies.</p>

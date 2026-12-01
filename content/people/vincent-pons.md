@@ -14,10 +14,4 @@ program: ["Alesina Seminar on Political Economy"]
 
 **Associate Professor, Harvard Business School**
 
-He is "an Associate Professor at Harvard Business School" and affiliated with NBER and J-PAL.
-
-His research focuses on understanding why representative democracies sometimes fail to produce leaders and policies that match citizens' preferences.
-
-His work has been published in top journals including Econometrica, the American Economic Review, the Quarterly Journal of Economics, and the American Political Science Review, with media coverage in outlets like The New York Times and The Economist.
-
-He holds a PhD in Economics from MIT, master's degrees in Economics from the Ecole Normale Supérieure in Paris (jointly with the Paris School of Economics and ENSAE), and in Political Philosophy from Université Paris 1, Panthéon-Sorbonne.
+<p> I am an Associate Professor at Harvard Business School, and I am affiliated with the National Bureau of Economic Research (NBER) and the Abdul Latif Jameel Poverty Action Lab (J-PAL). ​</p><p> Across the world, dissatisfaction with elected governments is at all-time highs. My research aims to understand why representative democracies can fail to deliver leaders, policies and outcomes aligned with people’s preferences.</p><p> My work has appeared in journals such as Econometrica, the American Economic Review, the Quarterly Journal of Economics, and the American Political Science Review. It has been covered by The New York Times, The Economist, PRI's The World, the Huffington Post, le Monde, and BFM Business among others.</p><p> I received a PhD in Economics from the Massachusetts Institute of Technology (MIT), and Master’s degrees in Economics from the Ecole Normale Supérieure in Paris (joint with the Paris School of Economics and ENSAE) and in Political Philosophy from Université Paris 1, Panthéon-Sorbonne.</p>

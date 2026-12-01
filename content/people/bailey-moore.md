@@ -14,4 +14,4 @@ role: ["Staff"]
 
 **IT Client Support Services Associate**
 
-Bailey Moore joined IQSS in 2024 as an IT Client Services Support Specialist. She studied Computer Networking at Lamar Institute of Technology. Originally from Texas, she moved to New York and then Boston. She previously served as a Network Administrator for a School District and worked IT Help Desk for Neches FCU.
+<p> Bailey Moore joined IQSS in 2024 as an IT Client Services Support Specialist. She went to school for Computer Networking at Lamar Institute of Technology. She grew up in Texas, moved to New York, and now is in Boston. Previously Bailey worked as a Network Administrator for a School District, and IT Help Desk for Neches FCU before that.&nbsp;</p>

@@ -13,5 +13,3 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 ## Colleen Mathis
 
 <strong>Affiliate</strong>
-
-IQSS Visitor/Affiliate.

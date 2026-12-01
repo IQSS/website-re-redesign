@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/maria-ballesteros
 title: "María Ballesteros"
-role: ["Affiliated Graduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 layout: "resource-page"
 job_title: "PhD Student at the Department of Government"
 subtitle: "PhD Student at the Department of Government"
@@ -20,4 +23,4 @@ email: "mballesteros@g.harvard.edu"
 
 {{< profile-links >}}
 
-Maria Ballesteros is a PhD Student in Government at Harvard University using quantitative methods to study the role of gender in political violence. Originally from Mexico City, María graduated with honors from ITAM with a B.A. in Political Science. Prior to coming to Harvard, María worked as a research assistant at the Harris School of Public Policy, at The University of Chicago, researching the political economy of conflicts in Colombia, Chile and Afghanistan.
+<p>Feb 2021 - May 2026</p>

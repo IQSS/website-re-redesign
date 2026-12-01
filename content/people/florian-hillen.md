@@ -15,4 +15,4 @@ program: ["Laboratory for Innovation Science (LISH)"]
 
 <strong>Visiting Fellow, LISH</strong>
 
-Florian Hillen is a Visiting Fellow at Harvard University, IQSS, at the Laboratory for Innovation Science at Harvard. He studies Management & Technology at TUM, Technology Management at CDTM, and Medicine at LMU. His research focuses on "management practices and organizational structures in medical research laboratories."
+Florian Hillen is a Visiting Fellow at Harvard University, Institute for Quantitative Social Sciences (IQSS), at the Laboratory for Innovation Science at Harvard. He studies Management &amp; Technology at the Technical University Munich (TUM), Technology&nbsp;Management at the Center for Digital Technology Management (CDTM) and Medicine at the Ludwig Maximilians University (LMU). Florian's research concentrates on management practices and organizational structures in medical research laboratories.

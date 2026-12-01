@@ -14,4 +14,4 @@ role: ["Affiliated Faculty"]
 
 **Instructor in Psychiatry, HMS**
 
-Dr. Yassin works at the crossroads of "machine learning, psychiatry, and neuroscience," with a focus on "schizophrenia and autism." His DEI work centers on neurodiversity.
+<p> Dr. Yassin is interested in topics at the intersection of machine learning, psychiatry, and neuroscience. He is specifically focused on research related to schizophrenia and autism. His DEI efforts are in neurodiversity.</p>

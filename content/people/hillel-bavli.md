@@ -12,8 +12,4 @@ role: ["Affiliated Faculty"]
 
 ## Hillel Bavli
 
-**Assistant Professor of Law, SMU Dedman School of Law**
-
-Hillel Bavli is an Assistant Professor of Law at SMU Dedman School of Law and an affiliate of the Institute for Quantitative Social Science. He is described as "an experienced litigation attorney" with teaching and scholarship interests in "evidence law, tort law, complex litigation, law and economics, and empirical legal studies." He is noted as being "particularly interested in applications of statistics to law."
-
-Regarding his academic background, he "completed a Fulbright Fellowship studying game theory in Jerusalem, Israel" and "holds an A.M. in Statistics and a Ph.D. in Statistics in Law and Government, in addition to a J.D."
+<p> Hillel Bavli is an Assistant Professor of Law at SMU Dedman School of Law and an affiliate of the Institute for Quantitative Social Science.&nbsp; He is an experienced litigation attorney whose teaching and scholarship interests are in the areas of evidence law, tort law, complex litigation, law and economics, and empirical legal studies.&nbsp; He is particularly interested in applications of statistics to law.&nbsp;&nbsp;Hillel has completed a Fulbright Fellowship studying game theory in Jerusalem, Israel, and he holds an A.M. in Statistics and a Ph.D. in Statistics in Law and Government, in addition to a J.D.</p><p> &nbsp;</p>

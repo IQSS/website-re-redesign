@@ -13,17 +13,4 @@ program: ["Center for Geographic Analysis"]
 
 ## Peter Bol
 
-**Charles H. Carswell Professor of East Asian Languages and Civilizations, Harvard University**
-
-Peter Bol is a scholar of Chinese intellectual and cultural history. His research focuses on the history of China's cultural elites, both nationally and locally, spanning the 7th to 17th centuries. He also works extensively in geospatial analysis and digital humanities projects related to Chinese history.
-
-He authored *"This Culture of Ours": Intellectual Transitions in T'ang and Sung China*, *Neo-Confucianism in History*, and *Localizing Learning: The Literati Enterprise in Wuzhou, 1100-1600*.
-
-He founded and directed Harvard's Center for Geographic Analysis (2005), advancing geospatial analysis across the university. As Vice Provost (2013-2018), he oversaw HarvardX, the Harvard Initiative in Learning and Teaching, and research linking online and residential learning.
-
-He directs two major collaborative digital projects:
-
-- **China Historical Geographic Information Systems (CHGIS)** — a Harvard-Fudan University collaboration building a GIS for 2,000 years of Chinese history
-- **China Biographical Database (CBDB)** — a Harvard, Academia Sinica, and Peking University project, an online relational database currently of over 640,000 historical figures
-
-He co-teaches ChinaX and the Return of China as HarvardX online courses with William Kirby.
+<p>Peter K. Bol is the Charles H. Carswell Professor of East Asian Languages and Civilizations. His research is centered on the history of China’s cultural elites at the national and local levels from the 7<sup>th</sup> to the 17<sup>th</sup> century. He is the author of <em>"This Culture of Ours": Intellectual Transitions in T'ang and Sung China, Neo-Confucianism in History, </em>coauthor of <em>Sung Dynasty Uses of the I-ching</em>, co-editor of <em>Ways with Words</em>, and various journal articles in Chinese, Japanese, and English. He led Harvard’s university-wide effort to establish support for geospatial analysis in teaching and research; in 2005 he was named the first director of the&nbsp;<a href="http://www.gis.harvard.edu/">Center for Geographic Analysis</a>. As Vice Provost (2013/09-2018/10) he was responsible for&nbsp;<a href="http://harvardx.harvard.edu/">HarvardX</a>, the&nbsp;<a href="http://hilt.harvard.edu/">Harvard Initiative in Learning and Teaching</a>, and research that connects online and residential learning.He also directs the&nbsp;<a href="http://www.fas.harvard.edu/~chgis/">China Historical Geographic Information Systems</a>&nbsp;project, a collaboration between Harvard and Fudan University in Shanghai to create a GIS for 2000 years of Chinese history. In a collaboration between Harvard, Academia Sinica, and Peking University he directs the&nbsp;<a href="http://isites.harvard.edu/icb/icb.do?keyword=k16229">China Biographical Database</a>&nbsp;project, an online relational database currently of 420,000 historical figures that is being expanded to include all biographical data in China's historical record over the last 2000 years. Together with William Kirby he teaches ChinaX (SW12x) course, one of the HarvardX courses.</p>

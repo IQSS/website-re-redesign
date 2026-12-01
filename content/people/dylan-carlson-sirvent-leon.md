@@ -14,4 +14,4 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 
 <strong>Pre-Doctoral Fellow, IQSS</strong>
 
-Dylan is a member of the Strengthening Communities cluster, "an interdisciplinary group researching energy transition politics at the local level." He graduated from Yale with a BA in Political Science, writing his senior thesis on the congressional politics of climate change.
+<p> Dylan is a member of the Strengthening Communities cluster which is an interdisciplinary group researching energy transition politics at the local level. He graduated from Yale with a BA in Political Science, writing his senior thesis on the congressional politics of climate change.</p>

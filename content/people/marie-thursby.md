@@ -4,7 +4,7 @@ date: 2026-05-28
 draft: false
 layout: "resource-page"
 hero_image: ""
-subtitle: "Visiting Scholar, LISH; Professor Emeritus, Georgia Tech"
+subtitle: "Visiting Scholar, Laboratory for Innovation Science at Harvard"
 role: ["Visiting Scholars, Fellows, & General Affiliates"]
 program: ["Laboratory for Innovation Science (LISH)"]
 ---
@@ -13,6 +13,8 @@ program: ["Laboratory for Innovation Science (LISH)"]
 
 ## Marie Thursby
 
-<strong>Visiting Scholar, LISH; Professor Emeritus, Georgia Tech</strong>
+**Visiting Scholar, Laboratory for Innovation Science at Harvard**
 
-IQSS Visitor/Affiliate.
+**Regents' Professor Emeritus at Scheller College of Business at Georgia Tech**
+
+**Founder, Technological Innovation: Generating Economic Returns (TI:GER)**

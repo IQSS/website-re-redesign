@@ -14,4 +14,4 @@ role: ["Staff"]
 
 **IT Client Support Services II, Harvard-MIT Data Center**
 
-Jeremy joined IQSS in 2013, and most recently has been serving in an application specialist role supporting the Dataverse Project and the FASRC cluster. In his spare time, he enjoys building mechanical keyboards, learning circuitry and PCB design, photography, and curating a vast collection of bad movies.
+<p>Jeremy joined IQSS in 2013, and most recently has been serving in an application support specialist role, supporting the Dataverse Project. In his spare time, he enjoys building mechanical keyboards, learning circuitry and PCB design, photography, and curating a vast collection of bad movies.</p><p>&nbsp;</p>

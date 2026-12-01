@@ -17,4 +17,4 @@ email: "mmartins@iq.harvard.edu"
 
 {{< profile-links >}}
 
-Maria joined IQSS in March 2016. She previously served as an Executive Assistant in Harvard's Office for Sponsored Programs (OSP) for eight years. Before Harvard, she worked at The Inn at Harvard as Office Manager and at the Hilton Back Bay and Hilton Logan Airport as a Sales and Catering Assistant. She holds a "Bachelors of Science in Business Administration from Newbury College." In her free time, she "enjoys spending time with her family, running, and volunteering."
+<p>Maria Joined IQSS in March of 2016.&nbsp; Prior to IQSS, she worked as a Executive Assistant in the Office for Sponsored Programs (OSP) for eight years.&nbsp; Before Harvard, Maria worked for The Inn at Harvard as the Office Manager and at the Hilton Back Bay and Hilton Logan Airport as a Sales and Catering Assistant.&nbsp; Maria holds a Bachelors of Science in Business Administration from Newbury College.&nbsp; In her free time, Maria enjoys spending time with her family, running, and volunteering.&nbsp;</p>

@@ -14,4 +14,4 @@ role: ["Affiliated Faculty"]
 
 **Assistant Professor of Business Administration**
 
-Jeremy Yang is an Assistant Professor of Business Administration in the Marketing Unit at Harvard Business School. His research centers on "developing data products to improve advertising, targeting, and pricing decisions." These algorithmic solutions draw on economic or behavioral insights and are implemented using machine learning and causal inference techniques. He is also "broadly interested in the creator economy and web3." He earned his PhD in management from MIT.
+<p> Jeremy Yang is an Assistant Professor of Business Administration in the Marketing Unit at Harvard Business School. His research focuses on developing data products to improve advertising, targeting, and pricing decisions. These algorithmic solutions are typically inspired by some economic or behavioral insights and implemented with techniques in machine learning and causal inference. He is also broadly interested in the creator economy and web3. He received his PhD in management from the Massachusetts Institute of Technology.</p>

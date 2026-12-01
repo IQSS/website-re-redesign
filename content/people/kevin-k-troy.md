@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/kevin-k-troy
 title: Kevin K Troy
-role: ["Affiliated Graduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 layout: "resource-page"
 job_title: "PhD student in the Department of Government"
 subtitle: "PhD student in the Department of Government"
@@ -20,4 +23,4 @@ email: "kevintroy@g.harvard.edu"
 
 {{< profile-links >}}
 
-Kevin Troy is a PhD student in theDepartment of Government. His research examines the relationship between information and communication technology and political psychology, especially with applications to international security and subnational conflict. He has a particular interest in experimental methods and is a Lab Manager at the Harvard Digital Lab for the Social Sciences. Kevin received an AB in Political Science from Duke University.
+<p>Sep 2021 - May 2026</p>

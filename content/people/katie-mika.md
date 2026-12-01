@@ -13,5 +13,3 @@ role: ["Staff"]
 ## Katie Mika
 
 **Data Services Librarian**
-
-IQSS Staff Member.

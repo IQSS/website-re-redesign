@@ -13,4 +13,4 @@ role: ["Affiliated Faculty"]
 
 **Visiting Assistant Professor of Public Policy**
 
-IQSS Faculty Affiliate. For full profile details, see the IQSS People directory.
+<p>Libby is a quantitative methodologist specializing in causal inference and experimental methods. She uses eye tracking to obtain direct measures of decision processes, information accrual, and attention, and studies questions of voter behavior with an emphasis on affective polarization.</p>

@@ -15,4 +15,4 @@ program: ["China Biographical Database (CBDB)"]
 
 <strong>Visiting Scholar, China Biographical Database</strong>
 
-Li Cong's research interests include "digital humanity and local gazetteer, and national culture park."
+<p> Li Cong's research interest include: digital humanity and local gazetteer,&nbsp;and national culture park.</p>

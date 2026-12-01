@@ -14,6 +14,4 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 
 <strong>Postdoctoral Fellow</strong>
 
-Ania Jaroszewicz is a behavioral scientist whose work "examines questions related to poverty and inequality," with current research on how people decide to ask for help.
-
-She "completed her PhD in behavioral decision research at Carnegie Mellon University." Before that, she worked in consumer protection for the federal government and studied economics and psychology at UC Berkeley. She is "a 2016 recipient of the Paul & Daisy Soros Fellowship."
+<p> Ania Jaroszewicz is a behavioral scientist conducting research at the intersection of economics and psychology. Broadly, her work examines questions related to poverty and inequality, with her current research focusing on how people decide to ask others for help.&nbsp;</p><p> Ania completed her PhD in behavioral decision research at Carnegie Mellon University. Prior to that, she worked in consumer protection for the federal government and studied economics and psychology at the University of California, Berkeley. Ania is also a 2016 recipient of the Paul &amp; Daisy Soros Fellowship.</p><p> &nbsp;</p>

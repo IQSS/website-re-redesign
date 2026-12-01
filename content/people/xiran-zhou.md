@@ -5,7 +5,10 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Visiting Scholar, CGA"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 ---
 
 <img src="../../images/live/2025-11/Xiran-Zhou_2025.png" alt="Xiran Zhou" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
@@ -14,7 +17,4 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 
 <strong>Visiting Scholar, CGA</strong>
 
-Xiran Zhou's research interests include two primary areas:
-
-1. Extracting geographical knowledge from maps and remote sensing imagery.
-2. Analyzing big geospatial data to advance sustainable development.
+<p>May 2025 - May 2026</p>

@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/uma-m-ilavarasan
 title: Uma M Ilavarasan
-role: ["Affiliated Graduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 layout: "resource-page"
 job_title: "PhD Candidate in Government, GSAS"
 subtitle: "PhD Candidate in Government, GSAS"
@@ -20,4 +23,4 @@ email: "uilavarasan@g.harvard.edu"
 
 {{< profile-links >}}
 
-Uma Ilavarasan is a graduate student in the Department of Government at Harvard University, where she studies American and comparative politics, with a focus on American political development, comparative political economy, bureaucratic politics, and social and industrial policy. She employs both qualitative (interview and archival work) and quantitative methods in her work.
+<p>Mar 2021 - May 2026</p>

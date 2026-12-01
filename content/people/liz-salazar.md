@@ -18,6 +18,4 @@ email: "lsalazar@iq.harvard.edu"
 
 {{< profile-links >}}
 
-Liz Salazar has been at IQSS since 2010, working her way into her current role via management of the IQSS website and social media. As Communications Coordinator, she oversees the Institute's online presence, publicity, and external communications, plus updates to the IQSS affiliate database. She previously worked at the Harvard Foundation (part of Harvard College Student Life), and before Harvard she was at Boston University's Center for English Language.
-
-She holds a BA in art history (minor in myth studies) from Boston University and an ALM in museum studies from the Harvard Extension School. "Insomniacs are invited to ask about her theater-related hobbies."
+<p> Liz Salazar has been at IQSS since 2010, meandering into her current role through management of the IQSS website and social media channels. As Communications Coordinator, she oversees the Institute's online presence, publicity, and external communications, as well as updates to the IQSS affiliate database.&nbsp;She came to IQSS from the Harvard Foundation (part of Harvard College Student Life), and&nbsp;before coming to Harvard&nbsp;she worked at the Center for English Language at Boston University.</p><p> Liz holds a BA&nbsp;in art history&nbsp;(with a minor in myth studies) from&nbsp;Boston University, and an ALM in museum studies from the Harvard Extension School. Insomniacs are invited to ask about her theater-related hobbies.&nbsp;</p><p> &nbsp;</p>

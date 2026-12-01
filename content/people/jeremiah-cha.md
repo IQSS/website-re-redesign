@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/jeremiah-cha
 title: Jeremiah Cha
-role: ["Affiliated Graduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 layout: "resource-page"
 job_title: "PhD Candidate, Department of Government, GSAS"
 subtitle: "PhD Candidate, Department of Government, GSAS"
@@ -20,4 +23,4 @@ email: "jeremiahcha@g.harvard.edu"
 
 {{< profile-links >}}
 
-Jeremiah Cha is a PhD Candidate in the Department of Government. He is interested in questions of democratic representation, minority candidate emergence and the U.S. Congress. His current research agenda revolves around the development of the direct primary election and committee politics. 
+<p>Apr 2022 - Jul 2026</p>

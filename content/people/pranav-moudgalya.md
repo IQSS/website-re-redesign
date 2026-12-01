@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/pranav-moudgalya
 title: Pranav Moudgalya
-role: ["Affiliated Undergraduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 program: ["Undergraduate Research Scholars (URS)"]
 layout: "resource-page"
 job_title: "IQSS Undergraduate Research Scholar"
@@ -18,4 +21,4 @@ email: "pmoudgalya@college.harvard.edu"
 
 {{< profile-links >}}
 
-Pranav Moudgalya is an undergraduate at Harvard College interested in studying American politics, statistics, and political methodology.
+<p>Feb 2024 - May 2026</p>

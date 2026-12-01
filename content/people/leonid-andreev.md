@@ -15,4 +15,4 @@ program: ["Dataverse Project"]
 
 **Senior Developer, Dataverse Project**
 
-Leonid Andreev is a Senior Developer on the Dataverse Project at IQSS. He brings extensive expertise in software development and has been instrumental in advancing the Dataverse platform, an open-source data repository software used by research institutions worldwide.
+<p>Leonid Andreev is a Senior Developer for the <a href="https://dataverse.org/">Dataverse Project</a> and has been part of the core team since its founding.</p>

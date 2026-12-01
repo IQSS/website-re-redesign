@@ -14,4 +14,4 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 
 <strong>Research Associate, Opportunity Insights</strong>
 
-Drew Johnston is a Research Associate at Opportunity Insights. His research interests span "urban economics, labor economics, and political economy." He is particularly focused on how social networks interact with these fields and on leveraging new data sources to address questions in these areas.
+Drew Johnston is a Research Associate at Opportunity Insights. His research interests are in urban economics, labor economics, and political economy. He is particularly interested in the way social networks interact with the above fields, and in the ways in which new sources of data can be used to address questions in these fields.

@@ -14,4 +14,4 @@ role: ["Affiliated Faculty"]
 
 **Associate in Computer Science**
 
-Yaron Singer is an Associate in Computer Science. He previously held the position of "Gordon McKay Professor of Computer Science and Applied Mathematics at Harvard." Before that, he was a postdoctoral researcher at Google Research and earned his PhD from UC Berkeley. His awards include the 2012 Best Student Paper Award at the ACM conference on Web Search and Data Mining, the 2010 Facebook Fellowship, the 2009 Microsoft Research Fellowship, and "several entrepreneurial awards for work on social networks."
+<p> Yaron Singer is an Associate in Computer Science.&nbsp;He was previously Gordon McKay Professor of Computer Science and Applied Mathematics at Harvard; prior to that he was a postdoctoral researcher at Google Research and obtained his PhD from UC Berkeley. He is the recipient of the 2012 Best Student Paper Award at the ACM conference on Web Search and Data Mining, the 2010 Facebook Fellowship, the 2009 Microsoft Research Fellowship, and several entrepreneurial awards for work on social networks.</p><p> &nbsp;</p>

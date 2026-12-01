@@ -14,4 +14,4 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 
 <strong>Research Scholar, China Biographical Database</strong>
 
-Yuqi works on the China Biographical Database (CBDB) Project at IQSS. Her research interests span Quantitative History and Digital Humanities, focusing particularly on Social Network Analysis of archaeological data.
+<p> Yuqi is working on the China Biographical Database (CBDB) Project at IQSS. Her research interests are in the fields of Quantitative History and Digital Humanities, with a particular focus on Social Network Analysis of archaeological data.</p>

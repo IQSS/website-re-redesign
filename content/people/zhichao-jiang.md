@@ -13,4 +13,4 @@ role: ["Affiliated Faculty"]
 
 **Professor, Sun Yat-sen University**
 
-IQSS Faculty Affiliate. For full profile details, see the IQSS People directory.
+<p> Zhichao is a professor in the School of Mathematics at Sun Yat-sen University. His main interests are causal inference methodologies and contaminated data problems with applications in biomedical sciences and social sciences.</p>

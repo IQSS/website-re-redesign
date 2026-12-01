@@ -20,4 +20,4 @@ email: "wwei@harvard.edu"
 
 {{< profile-links >}}
 
-William Wei's research interests include:
+<p> William Wei's research interests include:</p><ul> <li> Comparative study of Eastern and Western cultures </li> <li> Study of moral intelligence, health, and happiness </li> <li> Application of IT and social networks in social science and humanities&nbsp; </li></ul>

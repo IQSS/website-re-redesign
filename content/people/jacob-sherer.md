@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/jacob-sherer
 title: Jacob Sherer
-role: ["Affiliated Graduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 layout: "resource-page"
 job_title: "PhD Student, Department of Government, GSAS"
 subtitle: "PhD Student, Department of Government, GSAS"
@@ -20,4 +23,4 @@ email: "jsherer@g.harvard.edu"
 
 {{< profile-links >}}
 
-Jacob Sherer is a PhD student in the Department of Government, with a focus on American Politics and Political Methodology. His research interests lie broadly at the intersection of American politics, political geography, and political behavior. Prior to Harvard, Jacob earned a BA in Political Science from the University of Notre Dame, and an MPhil in Politics and International Studies from the University of Cambridge. He is originally from Platteville, Wisconsin.
+<p>Nov 2025 - Jun 2026</p>

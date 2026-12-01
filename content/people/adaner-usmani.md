@@ -14,10 +14,4 @@ role: ["Affiliated Faculty"]
 
 **Assistant Professor of Sociology**
 
-He is an Assistant Professor of Sociology and Social Studies at Harvard University, having earned his Ph.D. in Sociology from New York University in May 2017. From 2017 to 2019, he served as a Postdoctoral Fellow at the Watson Institute at Brown University.
-
-His research centers on questions of inequality — why some people flourish while others suffer, and what explains why "movements or policies emerge to challenge or moderate this inequality" in certain places.
-
-In one area of his work, he explores when ordinary individuals manage to coordinate collective action and how these patterns explain the advancement of democracy. He also studies the origins and consequences of American mass incarceration.
-
-He primarily uses "computational and quantitative methods," which he has taught at the graduate level, while maintaining "a keen interest in the comparative historical method, and in qualitative social science more generally."
+<p>I am an Assistant Professor of Sociology and Social Studies at Harvard University. I obtained my Ph.D. in Sociology from New York University in May 2017. Between 2017 and 2019, I was a Postdoctoral Fellow at the Watson Institute at Brown University.&nbsp;</p><p>My research is driven by some simple questions. Why do some people flourish while others suffer? And what explains why, in some places but not others, movements or policies emerge to challenge or moderate this inequality?&nbsp;</p><p>In one set of papers, I explore when and why ordinary individuals manage to coordinate collective action, and how well these patterns explain the forward march of democracy. ​In other work, I study the origins and consequences of American mass incarceration.</p><p>Most of my work uses computational and quantitative methods, which I have taught at the graduate level. That said, I retain a keen interest in the comparative historical method, and in qualitative social science more generally.</p>

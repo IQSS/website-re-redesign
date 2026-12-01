@@ -17,4 +17,4 @@ email: "blitz@fas.harvard.edu"
 
 {{< profile-links >}}
 
-Joe Blitzstein is a Professor of the Practice in Statistics at Harvard University. He completed his Ph.D. at Stanford University in 2006, with advisor Persi Diaconis. His research combines "statistics, probability, and combinatorics." He is particularly interested in "graphical models, complex networks, and Monte Carlo algorithms" including "sequential importance sampling and Markov chains."
+<p> I'm Joe Blitzstein, an &nbsp;Professor of the Practice in Statistics at Harvard University. I finished my Ph.D. work at Stanford University in 2006, advised by the inimitable Persi Diaconis. My research is a mixture of statistics, probability, and combinatorics. I'm especially interested in graphical models, complex networks, and Monte Carlo algorithms (including both sequential importance sampling and Markov chains).</p>

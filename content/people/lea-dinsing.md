@@ -18,4 +18,6 @@ email: "leadinsing@fas.harvard.edu"
 
 **Research Fellow, IQSS**
 
+**Master's Student in Social Data Science at the University of Mannheim, Germany**
+
 {{< profile-links >}}

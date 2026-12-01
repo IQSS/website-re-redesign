@@ -12,6 +12,4 @@ role: ["Affiliated Faculty"]
 
 ## Andrew Ballard
 
-**Assistant Professor, Department of Government, American University**
-
-Andrew Ballard is an Assistant Professor of Government at American University specializing in Congressional institutions and elections, applied statistics, and machine learning.
+Assistant Professor of Government at American University specializing in Congressional institutions and elections, applied statistics, and machine learning.

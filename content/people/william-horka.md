@@ -17,5 +17,3 @@ email: "whorka@hmdc.harvard.edu"
 **Systems Administrator, Harvard-MIT Data Center**
 
 {{< profile-links >}}
-
-William Horka serves as a Systems Administrator at the Harvard-MIT Data Center, providing technical support and managing computing infrastructure for social science research.

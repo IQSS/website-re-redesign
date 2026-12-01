@@ -13,5 +13,3 @@ role: ["Visiting Scholars, Fellows, & General Affiliates"]
 ## Ben Fifield
 
 <strong>Research Scientist, Meta</strong>
-
-IQSS Visitor/Affiliate.

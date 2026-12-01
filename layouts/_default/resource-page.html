@@ -588,22 +588,42 @@
     border-radius: 0;
 }
 
-/* Team cards built from profiles (service-team shortcode), horizontal as
-   on live's DSS page: one person per row, 4:5 portrait on the left, then
-   name, title and email. Narrow upright cards could not hold the longer
-   email addresses. */
+/* Team cards built from profiles (service-team shortcode), sized like the
+   rapidPeer and ECEE team cards (Liz, 2026-12-01): upright and capped at
+   360px up to mid widths, then two columns of horizontal directory cards
+   (portrait left, then name, title and email). Long email addresses wrap
+   rather than spill. */
 .rp-content .card-grid.service-team {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 360px));
+    justify-content: center;
     gap: 20px;
 }
 
 .rp-content .service-team .service-team__member {
-    display: grid;
-    grid-template-columns: 200px minmax(0, 1fr);
-    gap: 28px;
-    align-items: start;
     text-align: left;
-    padding: 24px;
+}
+
+.rp-content .service-team .service-team__member > a:first-child {
+    display: block;
+    margin-bottom: 14px;
+}
+
+@media (min-width: 900px) {
+    .rp-content .card-grid.service-team {
+        grid-template-columns: repeat(2, minmax(0, 460px));
+    }
+
+    .rp-content .service-team .service-team__member {
+        display: grid;
+        grid-template-columns: 150px minmax(0, 1fr);
+        gap: 22px;
+        align-items: start;
+        padding: 22px;
+    }
+
+    .rp-content .service-team .service-team__member > a:first-child {
+        margin-bottom: 0;
+    }
 }
 
 .rp-content .service-team .service-team__photo {
@@ -618,7 +638,7 @@
 }
 
 .rp-content .service-team .service-team__text h3 {
-    font-size: 22px;
+    font-size: 20px;
     margin: 4px 0 10px;
 }
 
@@ -631,22 +651,6 @@
     overflow-wrap: anywhere;
 }
 
-@media (max-width: 768px) {
-    /* Same row, smaller portrait. */
-    .rp-content .service-team .service-team__member {
-        grid-template-columns: 110px minmax(0, 1fr);
-        gap: 16px;
-        padding: 16px;
-    }
-
-    .rp-content .service-team .service-team__text h3 {
-        font-size: 18px;
-    }
-
-    .rp-content .service-team .service-team__text p {
-        font-size: 14px;
-    }
-}
 
 /* Quote cards (the quote-card shortcode), modelled on live's quote-card: portrait
    left, quote right; text alone when there is no portrait. */
@@ -780,8 +784,9 @@
     background: #0b73da;
 }
 
-/* The ECEE logo's blue, which is the theme's mid blue. */
-.rp-content a.button.button--ecee {
+/* The ECEE and DSS logos' blue, which is the theme's mid blue. */
+.rp-content a.button.button--ecee,
+.rp-content a.button.button--dss {
     background: var(--bg-dark-alternative);
 }
 

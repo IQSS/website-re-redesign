@@ -81,55 +81,59 @@ summaryLength = 40
   url = "/about/"
   weight = 10
 
-# Roadmaps sits first, as it does on live's About menu and in our footer.
-# Weight 10 only has to beat its siblings (11+); it is compared within the
-# child list, so it does not collide with the parent's own weight.
-[[menu.main]]
-  parent = "about"
-  name = "Roadmaps"
-  url = "/roadmaps/"
-  weight = 10
-
+# Order matches live's About menu as of 2026-12-02 (Liz): Become an
+# Affiliate, News, Metrics, Roadmaps, Job Opportunities, Connect with Us,
+# Contact. Blog is ours, not on live; Liz kept it, placed after News.
+# Child weights are compared only among siblings, so 10+ does not collide
+# with the parent's own weight.
 [[menu.main]]
   parent = "about"
   name = "Become an Affiliate"
   url = "/become-an-affiliate/"
-  weight = 11
+  weight = 10
 
 [[menu.main]]
   parent = "about"
   name = "News"
   url = "/news-page/"
-  weight = 12
+  weight = 11
 
 [[menu.main]]
   parent = "about"
   name = "Blog"
   url = "/iqss-blog/"
+  weight = 12
+
+# /metrics/ embeds the dashboard so visitors keep the site header and footer
+# (Liz, 2026-12-02), instead of live's intro page that links out to it.
+[[menu.main]]
+  parent = "about"
+  name = "Metrics"
+  url = "/metrics/"
   weight = 13
 
 [[menu.main]]
   parent = "about"
-  name = "Opportunities"
-  url = "/opportunities/"
+  name = "Roadmaps"
+  url = "/roadmaps/"
   weight = 14
+
+[[menu.main]]
+  parent = "about"
+  name = "Job Opportunities"
+  url = "/opportunities/"
+  weight = 15
 
 [[menu.main]]
   parent = "about"
   name = "Connect with Us"
   url = "/contact/connect_with_us/"
-  weight = 15
+  weight = 16
 
 [[menu.main]]
   parent = "about"
   name = "Contact"
   url = "/contact/contact/"
-  weight = 16
-
-[[menu.main]]
-  parent = "about"
-  name = "Metrics"
-  url = "https://iqss.github.io/iqss-metrics-dashboard/"
   weight = 17
 
 # ── Programs & Products ──
@@ -137,6 +141,15 @@ summaryLength = 40
   identifier = "programs"
   name = "Programs & Products"
   url = "/programs-products/"
+  weight = 20
+
+# Incubation first, as in live's Programs & Products menu (Liz, 2026-12-02).
+# Research Technology, Dataverse and GIS below are ours, not on live; Liz
+# kept all three (2026-12-02).
+[[menu.main]]
+  parent = "programs"
+  name = "Incubation"
+  url = "/research/incubation/"
   weight = 20
 
 [[menu.main]]
@@ -184,6 +197,9 @@ summaryLength = 40
   weight = 27
 
 # ── Resources & Services ──
+# Reviewed against live 2026-12-02 (Liz): label stays "Resources & Services"
+# (live: "Research Resources"), our order stays, and Computer Labs and IT
+# Support are out of the dropdown.
 [[menu.main]]
   identifier = "resources"
   name = "Resources & Services"
@@ -208,11 +224,13 @@ summaryLength = 40
   url = "/research-resources/training-workshops/"
   weight = 33
 
-[[menu.main]]
-  parent = "resources"
-  name = "Computer Labs"
-  url = "/research-resources/computer-labs/"
-  weight = 34
+# Computer Labs taken out of the menu (Liz, 2026-12-02); the page stays
+# published. Live's menu lists it as "CGIS Computer Lab".
+# [[menu.main]]
+#   parent = "resources"
+#   name = "Computer Labs"
+#   url = "/research-resources/computer-labs/"
+#   weight = 34
 
 [[menu.main]]
   parent = "resources"
@@ -238,11 +256,13 @@ summaryLength = 40
   url = "/research-resources/ecee/"
   weight = 38
 
-[[menu.main]]
-  parent = "resources"
-  name = "IT Support"
-  url = "/research-resources/it-support/"
-  weight = 39
+# IT Support taken out of the menu (Liz, 2026-12-02); the page stays
+# published. Live's menu still lists it, last.
+# [[menu.main]]
+#   parent = "resources"
+#   name = "IT Support"
+#   url = "/research-resources/it-support/"
+#   weight = 39
 
 # ── Our Impact ──
 [[menu.main]]
@@ -258,37 +278,46 @@ summaryLength = 40
   url = "/our-people/"
   weight = 50
 
+# People dropdown (Liz, 2026-12-02): live has none. "IQSS Directory" first
+# (Liz's label and placement), then Leadership, then the Browse People tabs
+# in the page's own tab order, which is live's.
+[[menu.main]]
+  parent = "people"
+  name = "IQSS Directory"
+  url = "/people/"
+  weight = 50
+
+[[menu.main]]
+  parent = "people"
+  name = "Leadership"
+  url = "/our-people/"
+  weight = 51
+  [menu.main.params]
+    anchor = "op-leadership"
+
 [[menu.main]]
   parent = "people"
   name = "Faculty"
   url = "/our-people/"
-  weight = 51
+  weight = 52
   [menu.main.params]
     anchor = "faculty"
 
 [[menu.main]]
   parent = "people"
-  name = "Staff"
+  name = "Undergraduate Students"
   url = "/our-people/"
-  weight = 52
+  weight = 53
   [menu.main.params]
-    anchor = "staff"
+    anchor = "undergraduate-students"
 
 [[menu.main]]
   parent = "people"
   name = "Graduate Students"
   url = "/our-people/"
-  weight = 53
-  [menu.main.params]
-    anchor = "graduate-students"
-
-[[menu.main]]
-  parent = "people"
-  name = "Undergraduate Students"
-  url = "/our-people/"
   weight = 54
   [menu.main.params]
-    anchor = "undergraduate-students"
+    anchor = "graduate-students"
 
 [[menu.main]]
   parent = "people"
@@ -300,9 +329,17 @@ summaryLength = 40
 
 [[menu.main]]
   parent = "people"
-  name = "Alumni"
+  name = "Staff"
   url = "/our-people/"
   weight = 56
+  [menu.main.params]
+    anchor = "staff"
+
+[[menu.main]]
+  parent = "people"
+  name = "Alumni"
+  url = "/our-people/"
+  weight = 57
   [menu.main.params]
     anchor = "alumni"
 

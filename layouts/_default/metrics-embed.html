@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{/* Embeds an external page (front matter `embed_url`) inside the site's own
+     header and footer, so visitors are not sent off the site. Built for
+     /metrics/, which frames the IQSS metrics dashboard (Liz, 2026-12-02).
+     The dashboard is on another origin, so the frame cannot size itself to
+     its content; it fills the viewport below the nav and scrolls inside. */}}
+<div class="container metrics-embed">
+    <h1>{{ .Title }}</h1>
+    <iframe class="embed-frame"
+            src="{{ .Params.embed_url }}"
+            title="{{ .Title }}"
+            loading="lazy"></iframe>
+</div>
+<style>
+.metrics-embed { max-width: 1280px; }
+.metrics-embed .embed-frame {
+    display: block;
+    width: 100%;
+    height: calc(100vh - 140px);
+    min-height: 600px;
+    border: 1px solid #e5e5e5;
+    margin-bottom: 40px;
+}
+</style>
+{{ end }}

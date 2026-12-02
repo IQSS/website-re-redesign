@@ -17,4 +17,4 @@ build:
 
 **PhD Student, Department of Government**
 
-Aug 2011-May 2015
+Aug 2011 - May 2015

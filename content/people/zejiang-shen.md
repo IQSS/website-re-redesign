@@ -17,4 +17,4 @@ build:
 
 **Data Science Fellow**
 
-Sep 2019 – Oct 2020
+Sep 2019 - Oct 2020

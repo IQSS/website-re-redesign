@@ -18,5 +18,3 @@ build:
 **Senior Research Scientist, Laboratory for Innovation Science**
 
 Jul 2011 - Jun 2020
-
- 

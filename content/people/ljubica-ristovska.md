@@ -8,7 +8,6 @@ role: ["Alumni"]
 layout: "resource-page"
 job_title: "PhD Candidate in Economics, GSAS"
 subtitle: "PhD Candidate in Economics, GSAS"
-email: "ristovska@g.harvard.edu"
 build:
   render: never
   list: always
@@ -17,7 +16,5 @@ build:
 ## Ljubica Ristovska
 
 **PhD Candidate in Economics, GSAS**
-
-{{< profile-links >}}
 
 Feb 2022 - May 2023

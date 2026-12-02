@@ -17,4 +17,4 @@ subtitle: "IQSS Computer Lab Assistant"
 
 **IQSS Computer Lab Assistant**
 
-<p>Nov 2022 - May 2026</p>
+Nov 2022 - May 2026

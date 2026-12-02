@@ -1,0 +1,1120 @@
+JOB TITLES: EVERY PROFILE COMPARED WITH LIVE
+Run 2026-12-02 against www.iq.harvard.edu
+
+How this was done
+-----------------
+All 704 profiles that render a page were fetched from live and their job-title
+field read (the same field live prints under the name; it can hold several
+lines). That was compared with what our page prints under the name. Nothing was
+changed -- this is a reading only.
+
+  profiles compared            704
+    title matches live         474
+    TITLE DIFFERS              226
+    live shows no title at all   4
+
+Every one of the 226 was written at the 16 November import and has not been
+edited since; git confirms it. So none of them is a later decision of yours
+being overwritten by live -- they are all import-time text. The two titles
+synced yesterday (Lea Dinsing, Marie Thursby) match live and are not in this
+count.
+
+What the 226 differences are
+----------------------------
+  ours is live's title cut short     116
+  wording differs (abbreviations etc.) 99
+  ours is one of live's lines, not the first 6
+  our page shows no title at all     4
+  ours says more than live           1
+
+108 of the 226 are cases where live shows two or three title lines and we carry
+only one of them. That is the same shape as Marie Thursby's, which you had me
+fix yesterday.
+
+The four whose page shows no title at all
+-----------------------------------------
+Their title is in the file's front matter, so the directory card has it, but the
+profile page prints nothing between the name and the bio.
+
+  andrew-ballard   live: Assistant Professor, Department of Government, American University
+  dan-carpenter    live: Allie S. Freed Professor of Government, Department of Government
+  hillel-bavli     live: Assistant Professor of Law, Southern Methodist University
+  peter-bol        live: Charles H. Carswell Professor of East Asian Languages and Civilizations
+
+The one where we say more than live
+-----------------------------------
+  gary-king
+    live : Director of IQSS
+    ours : Director of IQSS; Albert J. Weatherhead III University Professor
+
+Live's title field holds only "Director of IQSS". The Weatherhead
+professorship is in his biography on live, not his title. Your call whether to
+keep ours as it is.
+
+Four people have no title on live
+---------------------------------
+  antoinette-schoar      ours: Professor, MIT Sloan School of Management
+  gabriella-fleischman   ours: (none)
+  hongxiao-fu            ours: Digital Humanities Researcher
+  muharrem-aytug-sasmaz  ours: (none)
+
+The two we do carry would be emptied if live is followed strictly. Flagging
+rather than doing it.
+
+One to look at either way
+-------------------------
+  david-laibson
+    live : Robert I. Goodman Professor of Economics, Department of Economics
+    ours : Robert I. Goldman Professor of Economics
+  Goodman and Goldman are not the same name. One of the two is wrong and I do
+  not know which, so I have changed nothing.
+
+
+FULL LIST, GROUPED
+
+========================================================================
+OURS SAYS MORE THAN LIVE  (1)
+========================================================================
+
+--- gary-king
+    live : Director of IQSS
+    ours : Director of IQSS; Albert J. Weatherhead III University Professor
+
+========================================================================
+WE SHOW NO TITLE  (4)
+========================================================================
+
+--- andrew-ballard
+    live : Assistant Professor, Department of Government, American University
+    ours : (none)
+
+--- dan-carpenter
+    live : Allie S. Freed Professor of Government, Department of Government
+    ours : (none)
+
+--- hillel-bavli
+    live : Assistant Professor of Law, Southern Methodist University
+    ours : (none)
+
+--- peter-bol
+    live : Charles H. Carswell Professor of East Asian Languages and Civilizations
+    ours : (none)
+
+========================================================================
+OURS IS A PIECE OF LIVE  (6)
+========================================================================
+
+--- hanspeter-pfister
+    live : Director of IACS, An Wang Professor of Computer Science
+    live : Harvard School of Engineering and Applied Sciences
+    ours : An Wang Professor of Computer Science
+
+--- jacqueline-ng-lane
+    live : Assistant Professor, Harvard Business School
+    live : Postdoctoral Fellow, Laboratory for Innovation Science
+    ours : Postdoctoral Fellow, Laboratory for Innovation Science
+
+--- jim-waldo
+    live : Chief Technology Officer, John A. Paulson School of Engineering and Applied Sciences
+    live : Gordon McKay Professor of the Practice of Computer Science
+    ours : Gordon McKay Professor of the Practice of Computer Science
+
+--- josh-lerner
+    live : Chair, Entrepreneurial Management Unit
+    live : Jacob H. Schiff Professor of Investment Banking, Harvard Business School
+    ours : Jacob H. Schiff Professor of Investment Banking
+
+--- katelyn-long
+    live : John and Daria Barry Post-Doctoral Fellow, Human Flourishing Program
+    live : Postdoctoral Research Fellow, Chan School of Public Health
+    ours : Post-Doctoral Fellow, Human Flourishing Program
+
+--- ramana-nanda
+    live : Co-Director of Private Capital Project, Harvard Business School
+    live : Sarofim-Rock Professor of Business Administration, Harvard Business School
+    ours : Sarofim-Rock Professor of Business Administration
+
+========================================================================
+WORDING GENUINELY DIFFERS  (99)
+========================================================================
+
+--- al-roth
+    live : George Gund Professor of Economics & Business Administration - Emeritus, Harvard Business School
+    live : Craig and Susan McCaw Professor of Economics, Stanford University
+    ours : George Gund Professor of Economics, Emeritus
+
+--- alessandro-vespignani
+    live : Sternberg Distinguished Professor at Northeastern University
+    ours : Professor, Northeastern University
+
+--- alice-sommer
+    live : Ludwig-Maximilian University (LMU) of Munich
+    ours : LMU Munich
+
+--- ana-trisovic
+    live : Postdoctoral Fellow
+    ours : Research Scientist
+
+--- anthony-salvanto
+    live : Executive Director of Elections and Surveys, CBS News
+    ours : Executive Director of Elections, CBS News
+
+--- babak-fotouhi
+    live : JSMF Post-doctoral Fellow at the Program for Evolutionary Dynamics, Harvard University
+    ours : Post-doctoral Fellow, Program for Evolutionary Dynamics
+
+--- benjamin-lewis
+    live : Affiliate of IQSS, Dataverse
+    live : Director, Open Inference Initiative
+    live : Associate, Harvard Hutchins Center
+    ours : Affiliate, Dataverse; Director, Open Inference Initiative
+
+--- benjamin-mako-hill
+    live : Faculty Associate at the Berkman Center for Internet and Society
+    live : Assistant Professor at University of Washington
+    ours : Faculty Associate, Berkman Center; Asst Prof, UW
+
+--- benjamin-schneer
+    live : Assistant Professor of Public Policy, Harvard Kennedy School
+    ours : Assistant Professor of Public Policy, HKS
+
+--- bernd-resch
+    live : Visiting Scholar, Center for Geographic Analysis at IQSS
+    live : Professor, of Geo-social AI, Interdisciplinary Transformation University Austria (IT:U)
+    ours : Visiting Scholar, CGA; Professor, IT:U Austria
+
+--- bonnie-obrien
+    live : Assistant Director of Administration
+    ours : Director of Human Resources
+
+--- brad-rosen
+    live : Entrepreneur-In-Residence (EIR), IQSS Startup Foundry
+    ours : Entrepreneur-In-Residence, IQSS Startup Foundry
+
+--- brian-guay
+    live : Postdoctoral Researcher, Department of Political Science & Sloan School of Management, Massachusetts Institute of Technology
+    ours : Postdoctoral Researcher, MIT
+
+--- brian-schaffner
+    live : Professor of Political Science at Tufts University
+    ours : Professor of Political Science, Tufts University
+
+--- bruce-huang
+    live : Data Science Lecturer and Director of Master's Degree Program in Information Technology, Harvard Extension School
+    ours : Data Science Lecturer, Harvard Extension School
+
+--- caterina-stamoulis
+    live : Associate Professor of Pediatrics, Harvard Medical School/Department of Pediatrics
+    ours : Associate Professor of Pediatrics, HMS
+
+--- ce-gao
+    live : Department of Chinese Language and Literature, Peking University
+    live : Peking University
+    ours : Dept of Chinese Literature, Peking University
+
+--- chengxi-yan
+    live : Fellow, China Biographical Database (CBDB) at IQSS
+    live : PhD candidate, Peking University
+    ours : Fellow, CBDB; PhD candidate, Peking University
+
+--- chika-okafor
+    live : Postdoctoral Fellow, National Bureau of Economic Research
+    ours : Postdoctoral Fellow, NBER
+
+--- christine-choirat
+    live : Senior Research Scientist, Harvard T.H. Chan School of Public Health
+    live : Research Associate, IQSS
+    ours : Senior Research Scientist, Harvard Chan SPH
+
+--- christopher-avery
+    live : Roy E. Larsen Professor of Public Policy and Management, Harvard Kennedy School
+    ours : Roy E. Larsen Professor of Public Policy, HKS
+
+--- chunling-lu
+    live : Associate Professor of Medicine, Harvard Medical School
+    live : Associate Professor of Global Health and Social Medicine, Harvard Medical School
+    ours : Associate Professor of Medicine, HMS
+
+--- craig-marris
+    live : Executive Affiliate, Startup Foundry
+    live : Co-founder and Co-CEO, SeeDigital.ai
+    ours : Executive Affiliate, Startup Foundry; SeeDigital.ai
+
+--- dave-wang
+    live : AI Research Fellow
+    live : Co-Founder of 99 Capital
+    ours : AI Research Fellow; Co-Founder, 99 Capital
+
+--- david-laibson
+    live : Robert I. Goodman Professor of Economics, Department of Economics
+    ours : Robert I. Goldman Professor of Economics
+
+--- david-lazer
+    live : IQSS Associate
+    live : University Distinguished Professor of Political Science and Computer and Information Sciences, Northeastern University
+    ours : IQSS Associate; University Distinguished Professor, Northeastern University
+
+--- deborah-hurley
+    live : Fellow, Institute for Quantitative Social Science
+    ours : Fellow, IQSS
+
+--- dominic-skinnion
+    live : Affiliate
+    live : PhD student in Political Science, MIT
+    ours : Affiliate; PhD student, MIT
+
+--- don-sizemore-ii
+    live : Developer, Dataverse Core Development Team
+    live : Systems Programmer, HW Odum Institute, University of North Carolina at Chapel Hill
+    ours : Developer, Dataverse; Systems Programmer, UNC
+
+--- dorota-weziak-bialowolska
+    live : Associate of IQSS
+    live : Associate Professor of Philosophy, Center for Evaluation and Analysis of Public Policies, Jagiellonian University
+    ours : Associate of IQSS; Assoc Professor, Jagiellonian University
+
+--- dwayne-liburd
+    live : Library Assistant, Data Acquisition and Archiving, Data Science
+    ours : Library Assistant, Data Science
+
+--- eli-ben-michael
+    live : Post-Doctoral Fellow, IQSS
+    live : Assistant Professor, Department of Statistics & Data Science and Heinz College of Information Systems and Public Policy, Carnegie Mellon University
+    ours : Post-Doctoral Fellow; Asst Prof, Carnegie Mellon
+
+--- elizabeth-linos
+    live : Associate Professor of Public Policy and Management, Harvard Kennedy School
+    ours : Associate Professor of Public Policy, HKS
+
+--- elizabeth-richard
+    live : Executive-In-Residence, Laboratory for Innovation Science at Harvard
+    live : Founder & Principal of EER Strategies, LLC
+    ours : Executive-In-Residence, LISH
+
+--- emily-lawrence
+    live : Linux Systems Administrator for Research Computing, HMDC
+    ours : Linux Systems Administrator, HMDC
+
+--- emmanuel-akyeampong
+    live : Oppenheimer Faculty Director, Center for African Studies
+    live : Ellen Gurney Professor of History and of African and African American Studies, Faculty of Arts and Sciences
+    ours : Oppenheimer Faculty Director; Ellen Gurney Professor of History and of African and African American Studies
+
+--- evan-defilippis
+    live : Associate of the Department of Psychology, Faculty of Arts & Sciences
+    ours : Associate of Dept of Psychology, FAS
+
+--- feyaad-allie
+    live : Postdoctoral Fellow, Department of Government, FAS
+    ours : Postdoctoral Fellow, Dept of Government
+
+--- florian-hillen
+    live : Visiting Fellow, Laboratory for Innovation Science at Harvard
+    ours : Visiting Fellow, LISH
+
+--- gautam-nair
+    live : Assistant Professor of Public Policy, Harvard Kennedy School
+    ours : Assistant Professor of Public Policy, HKS
+
+--- georgia-kernell
+    live : Postdoctoral Fellow at University of Pennsylvania
+    ours : Postdoctoral Fellow, Univ of Pennsylvania
+
+--- gianluca-busilacchi
+    live : Visiting Scholar, Weatherhead Center for International Affairs at Harvard University
+    live : Associate Professor of Economic Sociology, Department of Economics and Law, University of Macerata
+    ours : Visiting Scholar; Assoc Prof, Univ of Macerata
+
+--- glen-comiso
+    live : Executive Director of the Human Flourishing Program
+    ours : Executive Director, Human Flourishing Program
+
+--- glenn-lopez
+    live : Director of Engineering, Office of the Vice Provost for Advances in Learning (VPAL)
+    ours : Director of Engineering, VPAL
+
+--- hila-lifshitz-assaf
+    live : Associate Professor at NYU Stern School of Business
+    live : Affiliate, LISH
+    ours : Associate Professor, NYU Stern; Affiliate, LISH
+
+--- hunter-rendleman
+    live : Postdoctoral Researcher, Department of Political Science, University of California, Berkeley
+    ours : Postdoctoral Researcher, UC Berkeley
+
+--- intisar-rabb
+    live : Director, Program in Islamic Law (HLS)
+    live : Professor of Law, Harvard Law School
+    live : Professor of History, Faculty of Arts and Sciences
+    ours : Professor of Law; Professor of History
+
+--- iris-bohnet
+    live : Albert Pratt Professor of Business and Government, Harvard Kennedy School
+    ours : Albert Pratt Professor of Business and Government, HKS
+
+--- isaac-kohane
+    live : Chair of the Department of Biomedical Informatics, Harvard Medical School
+    live : Marion V. Nelson Professor of Biomedical Informatics, Harvard Medical School
+    live : Professor of Pediatrics, Boston Children's Hospital
+    ours : Chair, Dept. of Biomedical Informatics, HMS
+
+--- jack-hayes
+    live : Geospatial Data Scientist (part time), Center for Geographic Analysis
+    live : Undergraduate, College of William & Mary
+    ours : Geospatial Data Scientist, Center for Geographic Analysis
+
+--- jana-gallus
+    live : Visiting Fellow, Laboratory for Innovation Science at Harvard
+    ours : Visiting Fellow, LISH
+
+--- jason-nemirow
+    live : Director of the Program on Higher Education Research
+    live : Director of the Council for Academic Freedom at Harvard (CAFH)
+    ours : Director, Program on Higher Education Research
+
+--- jeremy-yuenger
+    live : Dataverse Support
+    ours : IT Client Support Services II, Harvard-MIT Data Center
+
+--- jianping-xu
+    live : Associate Professor from the Center for Historical Geographical Studies of Fudan University
+    ours : Associate Professor, Fudan University
+
+--- jonas-heite
+    live : Visiting Fellow, Laboratory for Innovation Science at Harvard Max Planck Institute for Innovation and Competition as well as LMU Munich
+    live : Max Planck Institute for Innovation and Competition as well as LMU Munich
+    ours : Visiting Fellow, LISH; Max Planck Institute
+
+--- latanya-sweeney
+    live : Founding Director, Data Privacy Lab & Public Interest Tech Lab
+    live : Daniel Paul Professor of the Practice of Government and Technology, HKS
+    live : Professor of the Practice of Government and Technology, Department of Government, GSAS
+    ours : Daniel Paul Professor of Government and Technology
+
+--- laura-rosendahl-huber
+    live : Visiting Fellow, LISH
+    live : Senior Research Fellow, Max Planck Institute for Innovation and Competition
+    ours : Visiting Fellow, LISH; Max Planck Institute
+
+--- leopoldo-biffi
+    live : PhD Candidate in International Relations/Political Science, Geneva Graduate Institute
+    ours : PhD Candidate, Geneva Graduate Institute
+
+--- libby-jenke
+    live : Quantitative UX Researcher, Meta
+    ours : Visiting Assistant Professor of Public Policy
+
+--- lingbo-liu
+    live : Visiting Scholar, Center for Geographic Analysis
+    ours : Visiting Scholar, CGA
+
+--- marcello-carammia
+    live : Associate Professor of Political Science, Department of Political and Social Science, University of Catania, Italy
+    ours : Assoc Professor, University of Catania
+
+--- matthew-baum
+    live : Marvin Kalb Professor of Global Communications, Harvard Kennedy School
+    ours : Marvin Kalb Professor of Global Communications and Professor of Public Policy, HKS
+
+--- matthew-blackwell
+    live : Associate Professor of Government, Faculty of Arts and Sciences
+    ours : Associate Professor of Government, FAS
+
+--- matthew-f-wilson
+    live : Senior Director of Research Translation and AI Strategy, Baylor University Institute for Global Human Flourishing
+    ours : Senior Director, Baylor University
+
+--- matthew-w-wilson
+    live : Visiting Scholar, Center for Geographic Analysis
+    live : Associate Professor of Geography, University of Kentucky
+    ours : Visiting Scholar, CGA; Assoc Professor, University of Kentucky
+
+--- maya-sen
+    live : Professor of Public Policy, JFK School of Government
+    ours : Professor of Public Policy, Kennedy School
+
+--- melody-huang
+    live : Postdoctoral Fellow, Harvard Data Science Institute
+    ours : Postdoctoral Fellow, Harvard Data Science Initiative
+
+--- michael-wilson
+    live : Instructor in Emergency Medicine, Brigham and Women's Hospital/Harvard Medical School
+    ours : Instructor in Emergency Medicine, HMS
+
+--- milo-trujillo
+    live : PhD student, Complex Systems and Data Science, University of Vermont
+    ours : PhD student, University of Vermont
+
+--- misha-teplitskiy
+    live : Postdoctoral Fellow
+    live : Laboratory for Innovation Science at Harvard
+    ours : Postdoctoral Fellow, LISH
+
+--- moises-de-freitas-cunha
+    live : Postdoctoral Fellow at the Weatherhead Cluster Research on Global History
+    ours : Postdoctoral Fellow, Weatherhead Center
+
+--- neil-thompson
+    live : Visiting Fellow, Laboratory for Innovation Science at HarvardAssistant Professor of Innovation and Strategy at the MIT Sloan School of ManagementCo-director of the Experimental Innovation Lab (X-Lab)
+    live : Assistant Professor of Innovation and Strategy at the MIT Sloan School of ManagementCo-director of the Experimental Innovation Lab (X-Lab)
+    live : Co-director of the Experimental Innovation Lab (X-Lab)
+    ours : Visiting Fellow, LISH; Asst Professor, MIT Sloan
+
+--- nicole-alexander
+    live : Visiting Researcher, Center for Geographic Analysis
+    ours : Visiting Researcher, CGA
+
+--- nour-lyna-boulgamh
+    live : Doctoral Candidate in Design: Urban Planning and Real Estate, Graduate School of Design
+    ours : Doctoral Candidate in Design: Urban Economics and Real Estate, Graduate School of Design
+
+--- philip-brookins
+    live : Visiting Fellow, Laboratory for Innovation Science at Harvard
+    ours : Visiting Fellow, LISH
+
+--- rachel-franklin
+    live : Executive Director of the Center for Geographic Analysis
+    ours : Executive Director, Center for Geographic Analysis
+
+--- rafael-albuquerque
+    live : Visiting Scholar, Center for Geographic Analysis
+    ours : Visiting Scholar, CGA
+
+--- robert-bates
+    live : Eaton Professor of the Science of Government, Department of Government, Emeritus
+    ours : Eaton Professor of the Science of Government, Emeritus
+
+--- robert-treacy
+    live : Principal Software Architect and Data Engineer, Dataverse Project
+    ours : Principal Software Architect, Dataverse
+
+--- roland-pongou
+    live : Visiting Scientist, Department of Global Health and Population
+    live : Associate Professor of Economics, University of Ottawa
+    ours : Visiting Scientist; Assoc Professor, University of Ottawa
+
+--- salman-khan
+    live : Visiting Fellow, Harvard Graduate School of Education
+    live : Research Lead, Harvard Project on Workforce
+    live : Postdoctoral Fellow, National Bureau of Economic Research (NBER)
+    ours : Visiting Fellow, HGSE; Research Lead, Harvard Project on Workforce
+
+--- scott-bell
+    live : Lead Instructor, GIS Institute (CGA)Professor, Dept of Geography and Planning, University of Saskatchewan
+    ours : Lead Instructor GIS Institute; Professor, Univ of Saskatchewan
+
+--- selim-yaman
+    live : PhD Candidate in Political Science, Department of Government, American University
+    ours : PhD Candidate, American University
+
+--- shaoqing-zhou
+    live : Fellow, China Biographical Database (CBDB)
+    live : Joint PhD Student, Harvard University
+    ours : Fellow, CBDB; Joint PhD Student, Harvard
+
+--- sonia-barbosa
+    live : Associate Director of Dataverse Support, Data Curation, and the Murray Archive
+    ours : Associate Director of Dataverse Support, Data Curation, and Murray Archive
+
+--- steven-currall
+    live : Executive Director and Associate Vice Provost of Academic-Corporate Initiatives, OVPR
+    ours : Executive Director, Academic-Corporate Initiatives, OVPR
+
+--- suzanne-preston-blier
+    live : Allen Whitehill Clowes Professor of Fine Arts and Professor of African and African American Studies, Department of African and African American Studies
+    ours : Allen Whitehill Clowes Professor of Fine Arts and of African and African American Studies
+
+--- thierry-warin
+    live : Visiting Scholar, Digital Data Design (D^3) Institute
+    ours : Visiting Scholar, D^3 Institute
+
+--- tian-tian
+    live : Visiting Fellow, Center for Geographic Analysis
+    ours : Visiting Fellow, CGA
+
+--- walid-yassin
+    live : Instructor in Psychiatry, Harvard Medical School
+    live : Research Scientist, Beth Israel Deaconess Medical Center
+    live : Research Associate, Massachusetts General Hospital
+    ours : Instructor in Psychiatry, HMS
+
+--- wei-luo
+    live : Associate, Center for Geographic Analysis
+    live : Research Fellow in Pediatrics, Harvard Medical School
+    ours : Associate, CGA; Research Fellow, Harvard Medical School
+
+--- william-horka
+    live : Systems Administrator/Systems Programmer, Harvard-MIT Data Center
+    ours : Systems Administrator, Harvard-MIT Data Center
+
+--- xihong-lin
+    live : Coordinating Director of the Program in Quantitative Genomics
+    live : Professor of Biostatistics, TH Chan School of Public Health
+    live : Professor of Statistics, Faculty of Arts and Sciences
+    ours : Professor of Biostatistics; Professor of Statistics
+
+--- yotam-sofer
+    live : Visiting PhD Student, D^3 (Laboratory for Innovation Science at Harvard, LISH)
+    live : PhD Fellow, Department of Strategy and Innovation, Copenhagen Business School.
+    ours : Visiting PhD Student, LISH; Copenhagen Business School
+
+--- yusuf-celik
+    live : Postdoctoral Fellow, Program in Islamic Law, Harvard Law School
+    ours : Postdoctoral Fellow, Islamic Law, HLS
+
+--- yuting-chen
+    live : Visiting fellow, Center for Geographic Analysis
+    ours : Visiting Fellow, CGA
+
+--- zhichao-jiang
+    live : Professor in the School of Mathematics, Sun Yat-sen University
+    ours : Professor, Sun Yat-sen University
+
+--- zifu-wang
+    live : Postdoctoral Research Fellow, Center for Geographic Analysis (CGA)
+    ours : Postdoctoral Research Fellow, CGA
+
+--- zoe-szajnfarber
+    live : Visiting Scholar, Laboratory for Innovation Science (LISH)
+    live : Associate Professor of Engineering Management and Systems Engineering and of International Affairs at the George Washington University
+    ours : Visiting Scholar, LISH; Assoc Professor, George Washington University
+
+========================================================================
+OURS IS LIVE CUT SHORT  (116)
+========================================================================
+
+--- adaner-usmani
+    live : Assistant Professor of Sociology and Social Studies, FAS
+    ours : Assistant Professor of Sociology
+
+--- alexandra-thaler
+    live : Government
+    live : Global Health and Health Policy
+    ours : Government
+
+--- alina-herderich
+    live : Visiting Fellow, Digital Emotions Lab, D^3/LISH
+    live : PhD student, Graz University of Technology
+    ours : Visiting Fellow, Digital Emotions Lab
+
+--- alvin-tran
+    live : Dept of Nutrition; Dept of Social and Behavioral SciencesHarvard T.H. Chan School of Public Health
+    live : Harvard T.H. Chan School of Public Health
+    ours : Dept of Nutrition; Dept of Social and Behavioral SciencesHarvard T.H. Chan School of Public Health
+
+--- alyssa-goodman
+    live : Robert Wheeler Wilson Professor of Applied Astronomy
+    live : Co-Director for Science at the Radcliffe Institute for Advanced Study
+    ours : Robert Wheeler Wilson Professor of Applied Astronomy
+
+--- andrea-nasuto
+    live : Associate of IQSS
+    live : PhD Candidate, University of Liverpool
+    ours : Associate of IQSS
+
+--- andrew-ho
+    live : Charles William Eliot Professor of Education, Graduate School of Education
+    ours : Charles William Eliot Professor of Education
+
+--- annika-khandelwal
+    live : Research Assistant, Grid Project
+    live : Undergraduate in Sociology, Harvard College
+    ours : Research Assistant, Grid Project
+
+--- ariel-procaccia
+    live : Gordon McKay Professor of Computer Science, FAS
+    ours : Gordon McKay Professor of Computer Science
+
+--- arthur-kleinman
+    live : Esther and Sidney Rabb Professor of Anthropology, Department of Anthropology
+    live : Professor of Medical Anthropology in Social Medicine, Professor of Psychiatry, Harvard Medical School
+    live : Curator of Medical Anthropology, Peabody Museum of Archaeology and Ethnology
+    ours : Esther and Sidney Rabb Professor of Anthropology
+
+--- asmer-asrar-safi
+    live : Concentrator in Social Studies, Harvard College
+    live : Undergraduate Research Scholar
+    ours : Concentrator in Social Studies, Harvard College
+
+--- bruno-s-sergi
+    live : Instructor, DCE
+    live : Chair and co-director, Lab for Entrepreneurship and Development (LEAD)
+    ours : Instructor, DCE
+
+--- candace-fleming
+    live : IQSS Startup Foundry Executive Fellow
+    live : CEO of EnVoy-LAB, Inc
+    ours : IQSS Startup Foundry Executive Fellow
+
+--- chase-h-harrison
+    live : Associate Director, Program on Survey Research
+    live : Preceptor in Survey Research, Department of Government
+    ours : Associate Director, Program on Survey Research
+
+--- chinemelu-okafor
+    live : PhD Candidate in Government, GSAS
+    live : Karl Deutsch Fellow, Graduate Prize Fellow
+    live : Graduate Student Affiliate, Weatherhead Center for International Affairs
+    ours : PhD Candidate in Government, GSAS
+    ours : Karl Deutsch Fellow, Graduate Prize Fellow
+
+--- christoph-lange
+    live : Professor of Biostatistics, TH Chan School of Public Health
+    live : Assistant Professor of Medicine, Harvard Medical School
+    ours : Professor of Biostatistics
+
+--- christopher-winship
+    live : Diker-Tishman Professor of Sociology, Department of Sociology
+    ours : Diker-Tishman Professor of Sociology
+
+--- claudine-gay
+    live : Wilbur A Cowett Professor of Government and Professor of African and African American Studies
+    ours : Wilbur A Cowett Professor of Government
+
+--- connie-chen
+    live : Preceptor in Geospatial Analysis, Department of Government
+    live : Associate, Center for Geographic Analysis (CGA)
+    ours : Preceptor in Geospatial Analysis, Department of Government
+
+--- connor-jerzak
+    live : Visiting Assistant Professor, Department of Government, GSAS
+    live : Assistant Professor in the Department of Government, University of Texas at Austin
+    ours : Visiting Assistant Professor, Department of Government
+
+--- cynthia-dwork
+    live : Gordon McKay Professor of Computer Science
+    live : Affiliated Faculty at Harvard Law School and Department of Statistics
+    live : Distinguished Scientist, Microsoft Research
+    ours : Gordon McKay Professor of Computer Science
+
+--- dan-levy
+    live : Senior Lecturer in Public Policy, Kennedy School of Government
+    ours : Senior Lecturer in Public Policy
+
+--- dani-rodrik
+    live : Ford Foundation Professor of International Political Economy, HKS
+    ours : Ford Foundation Professor of International Political Economy
+
+--- daniel-gilbert
+    live : Edgar Pierce Professor of Psychology, Department of Psychology
+    ours : Edgar Pierce Professor of Psychology
+
+--- daniel-koretz
+    live : Research Professor on Education, Graduate School of Education
+    ours : Research Professor on Education
+
+--- daniel-ziblatt
+    live : Eaton Professor of the Science of Government, Department of Government
+    ours : Eaton Professor of the Science of Government
+
+--- david-c-parkes
+    live : Faculty Co-director, Laboratory for Innovation Science at Harvard
+    live : George F. Colony Professor of Computer Science, SEAS, Harvard University
+    live : Co-director, Harvard Data Science Initiative
+    ours : Faculty Co-director, Laboratory for Innovation Science at Harvard
+    ours : George F. Colony Professor of Computer Science, SEAS, Harvard University
+
+--- david-cutler
+    live : Otto Eckstein Professor of Applied Economics, Department of Economics
+    ours : Otto Eckstein Professor of Applied Economics
+
+--- david-pedulla
+    live : Professor, Department of Sociology, FAS
+    ours : Professor, Department of Sociology
+
+--- dev-patel
+    live : Prize Fellow in Economics, History, and Politics at the Center for History and Economics at Harvard and a Postdoctoral Fellow at J-PAL at MIT
+    ours : Prize Fellow in Economics, History, and Politics
+
+--- donald-rubin
+    live : John L. Loeb Professor of Statistics, Emeritus, Department of Statistics
+    ours : John L. Loeb Professor of Statistics, Emeritus
+
+--- dustin-tingley
+    live : Professor of Government, Department of Government, FAS
+    ours : Professor of Government
+
+--- eileen-mcdonagh
+    live : Associate of IQSS
+    live : Professor of Political Science, Northeastern University
+    ours : Associate of IQSS
+
+--- elhanan-helpman
+    live : Galen L. Stone Professor of International Trade, Department of Economics
+    ours : Galen L. Stone Professor of International Trade
+
+--- elizabeth-thom
+    live : PhD Candidate, Government and Social Policy Program
+    live : Malcolm Hewitt Wiener PhD Scholar in Poverty and Justice, Multidisciplinary Program in Inequality & Social Policy
+    ours : PhD Candidate, Government and Social Policy Program
+
+--- eva-guinan
+    live : Faculty Co-director, Laboratory for Innovation Science at Harvard
+    live : Professor of Radiation Oncology, Harvard Medical School
+    ours : Faculty Co-director, Laboratory for Innovation Science at Harvard
+
+--- evan-sarmiento
+    live : Front End Systems Software Developer, Harvard-MIT Data Center
+    ours : Front End Systems Software Developer
+
+--- fan-xiang
+    live : Associate of IQSS, China Biographical Database (CBDB)
+    live : Associate Professor, School of Art of Tsinghua University
+    ours : Associate of IQSS, China Biographical Database (CBDB)
+
+--- fiery-cushman
+    live : John L. Loeb Associate Professor of the Social Sciences, FAS
+    ours : John L. Loeb Associate Professor of the Social Sciences
+
+--- francesca-dominici
+    live : Clarence James Gamble Professor of Biostatistics, Population, and Data Science, TH Chan School of Public Health
+    live : Faculty Co-Director, Harvard Data Science Initiative
+    ours : Clarence James Gamble Professor of Biostatistics
+
+--- gal-bitton
+    live : Postdoctoral Fellow, Weatherhead Center for International Affairs
+    ours : Postdoctoral Fellow, Weatherhead Center
+
+--- georgina-evans
+    live : PhD Candidate, Department of Government
+    live : AM candidate, Department of Statistics
+    ours : PhD Candidate, Department of Government
+
+--- haggai-porat
+    live : SJD Candidate, HLS
+    live : PhD Candidate, Tel Aviv School of Economics
+    ours : SJD Candidate, HLS
+
+--- heidi-r-legg
+    live : IQSS Affiliate
+    live : Former Fellow, Future of Media Project
+    ours : IQSS Affiliate
+
+--- hongmin-ahn
+    live : IQSS Computer Lab Assistant
+    live : Graduate Student, HDS
+    ours : IQSS Computer Lab Assistant
+
+--- illai-gescheit
+    live : Executive Affiliate, Startup Foundry
+    live : Founding Partner, Gescheit & Partners
+    live : Affiliate Lecturer, London Business School
+    ours : Executive Affiliate, Startup Foundry
+
+--- jacob-gersen
+    live : Sidley Austin Professor of Law, Harvard Law School
+    ours : Sidley Austin Professor of Law
+
+--- james-alt
+    live : Frank G. Thomson Professor of Government, Emeritus, Department of Government
+    ours : Frank G. Thomson Professor of Government, Emeritus
+
+--- james-d-myers
+    live : Developer, Dataverse Core Development Team
+    live : Senior Developer and Architect for the Global Dataverse Community Consortium (GDCC)
+    ours : Developer, Dataverse Core Development Team
+
+--- james-robins
+    live : Mitchell L. & Robin LaFoley Dong Professor of Epidemiology, Harvard School of Public Health
+    ours : Mitchell L. & Robin LaFoley Dong Professor of Epidemiology
+
+--- james-snyder
+    live : Leroy B. Williams Professor of History and Political Science, FAS
+    ours : Leroy B. Williams Professor of History and Political Science
+
+--- jason-ur
+    live : Professor of Archaeology and Ethnology, Department of Anthropology
+    ours : Professor of Archaeology and Ethnology
+
+--- jennifer-hochschild
+    live : Henry LaBarre Jayne Professor of Government, Professor of African and African American Studies, and Harvard College Professor
+    ours : Henry LaBarre Jayne Professor of Government
+
+--- jennifer-lerner
+    live : Thornton Bradshaw Professor of Public Policy, Decision Science, and Management, Kennedy School of Government
+    live : Co-founder of the Harvard Decision Science Laboratory
+    ours : Thornton Bradshaw Professor of Public Policy
+
+--- jeremy-wei
+    live : Program Instructor, DCE
+    live : Adjunct Professor, USTC
+    live : Founder, iDox.ai
+    ours : Program Instructor, DCE
+
+--- jeremy-yang
+    live : Assistant Professor of Business Administration, Harvard Business School
+    ours : Assistant Professor of Business Administration
+
+--- jingjia-qiu
+    live : Visiting Scholar, Chinese Biographical Database Project
+    ours : Visiting Scholar, Chinese Biographical Database
+
+--- jocelyn-kelly
+    live : Assistant Professor, Harvard Medical School
+    live : Director, Program on Gender, Rights and Resilience at the Harvard Humanitarian Initiative
+    ours : Assistant Professor, Harvard Medical School
+
+--- jonathan-d-teubner
+    live : Visiting Scholar, Human Flourishing Program
+    live : Fellow, Institute for Advanced Studies in Culture, University of Virginia
+    ours : Visiting Scholar, Human Flourishing Program
+
+--- joseph-blitzstein
+    live : Professor of the Practice in Statistics, Department of Statistics
+    ours : Professor of the Practice in Statistics
+
+--- joseph-newhouse
+    live : John D. MacArthur Professor of Health Policy & Management, Harvard Kennedy School
+    ours : John D. MacArthur Professor of Health Policy
+
+--- juan-pablo-tosca
+    live : Senior Software Developer, Dataverse Project
+    ours : Senior Software Developer, Dataverse
+
+--- jukka-pekka-onnela
+    live : Assistant Professor of Biostatistics, Harvard School of Public Health
+    ours : Assistant Professor of Biostatistics
+
+--- justin-de-benedictis-kessner
+    live : Assistant Professor of Public Policy, Kennedy School of Government
+    ours : Assistant Professor of Public Policy, Kennedy School
+
+--- kai-shen-lim
+    live : PhD Candidate in Population Health Sciences, GSAS
+    live : Teaching Fellow, Global Health and Population, TH Chan School of Public Health
+    ours : PhD Candidate in Population Health Sciences, GSAS
+
+--- karim-lakhani
+    live : Charles Edward Wilson Professor of Business Administration, Harvard Business School
+    live : Faculty Co-director, Laboratory for Innovation Science at Harvard (LISH)
+    ours : Charles Edward Wilson Professor of Business Administration
+
+--- kenneth-shepsle
+    live : George D. Markham Professor of Government, Department of Government
+    ours : George D. Markham Professor of Government
+
+--- kevin-j-boudreau
+    live : Associate of IQSS
+    live : Professor, Northeastern University
+    ours : Associate of IQSS
+
+--- kevin-ryan
+    live : Professor of Linguistics, Harvard University
+    ours : Professor of Linguistics
+
+--- kwok-leong-tang
+    live : Managing Director, Digital China Initiative
+    live : Lecturer, Department of East Asian Languages and Civilizations, FAS
+    ours : Managing Director, Digital China Initiative
+
+--- li-cong
+    live : Visiting Scholar, China Biographical Database (CBDB)
+    ours : Visiting Scholar, China Biographical Database
+
+--- mahesh-karra
+    live : Graduate Student, Harvard School of Public Health
+    live : Global Health Economics
+    ours : Graduate Student, Harvard School of Public Health
+
+--- malika-zeghal
+    live : Prince Alwaleed Bin Talal Professor in Contemporary Islamic Thought and Life, Faculty of Arts and Sciences
+    ours : Prince Alwaleed Bin Talal Professor in Contemporary Islamic Thought
+
+--- marc-sabatier-hvidkjaer
+    live : IQSS Graduate Student Affiliate
+    live : PhD Student, Government
+    ours : IQSS Graduate Student Affiliate
+
+--- marco-tabellini
+    live : Assistant Professor, Harvard Business School
+    live : Research Affiliate, CEPR and IZA
+    ours : Assistant Professor, Harvard Business School
+
+--- marissa-combs
+    live : PhD Student in Sociology, FAS
+    live : PIER Fellow, Center for Education Policy Research at Harvard University
+    ours : PhD Student in Sociology, FAS
+
+--- mark-esposito
+    live : Faculty Associate, Berkman Klein Center for Internet and Society, Harvard Law School
+    live : Affiliate Faculty, Center for International Development, HKS
+    live : Faculty Associate at the Davis Center for Russian and Eurasian Studies
+    ours : Faculty Associate, Berkman Klein Center
+
+--- mark-ramseyer
+    live : Mitsubishi Professor of Japanese Legal Studies, Harvard Law School
+    ours : Mitsubishi Professor of Japanese Legal Studies
+
+--- matthew-stephenson
+    live : Eli Goldston Professor of Law, Harvard Law School
+    ours : Eli Goldston Professor of Law
+
+--- michael-hiscox
+    live : Clarence Dillon Professor of International Affairs, Department of Government
+    ours : Clarence Dillon Professor of International Affairs
+
+--- michael-kremer
+    live : Gates Professor of Developing Societies, Department of Economics, and Member of Faculty, Harvard Kennedy School
+    ours : Gates Professor of Developing Societies
+
+--- mike-reekie
+    live : Senior Project Manager for Engineering and Technical Operations
+    ours : Senior Project Manager for Engineering
+
+--- naijia-liu
+    live : Assistant Professor, Department of Government, FAS
+    ours : Assistant Professor, Department of Government
+
+--- neil-shephard
+    live : Frank B. Baird, Jr. Professor of Science
+    live : Professor of Economics and of Statistics
+    ours : Frank B. Baird Jr. Professor of Science
+
+--- nima-hejazi
+    live : Assistant Professor of Biostatistics, TH Chan School of Public Health
+    ours : Assistant Professor of Biostatistics
+
+--- oliver-bertuch
+    live : Developer, Dataverse Core Development Team
+    live : Central Library, Forschungszentrum Jülich
+    live : Co-PI, HERMES Project
+    ours : Developer, Dataverse Core Development Team
+
+--- olivia-so
+    live : IQSS Computer Lab Assistant
+    live : Graduate Student, GSD
+    ours : IQSS Computer Lab Assistant
+
+--- pia-raffler
+    live : Assistant Professor of Government, FAS
+    ours : Assistant Professor of Government
+
+--- queenie-luo
+    live : Data Scientist, IQSS Fellow, China Biographical Database Project
+    live : Ph.D. Candidate, Department of East Asian Languages and Civilizations
+    ours : Data Scientist, IQSS Fellow, China Biographical Database Project
+
+--- richard-s-grossman
+    live : Associate of IQSS
+    live : Andrews Professor of Economics, Wesleyan University
+    ours : Associate of IQSS
+
+--- richard-wrangham
+    live : Ruth Moore Professor of Biological Anthropology, Emeritus, Department of Anthropology
+    ours : Ruth Moore Professor of Biological Anthropology, Emeritus
+
+--- richard-zeckhauser
+    live : Frank Plumpton Ramsey Professor of Political Economy, Harvard Kennedy School
+    ours : Frank Plumpton Ramsey Professor of Political Economy
+
+--- robert-gahl
+    live : Visiting Faculty Fellow, Human Flourishing Program
+    live : Associate Professor of Ethics, Pontifical University of the Holy Cross
+    ours : Visiting Faculty Fellow, Human Flourishing Program
+
+--- robert-gaudin-md
+    live : Oral-Maxillofacial and Plastic Surgery, Charité, Berlin
+    live : Visiting Fellow
+    ours : Oral-Maxillofacial and Plastic Surgery, Charité, Berlin
+
+--- robert-sampson
+    live : Henry Ford II Professor of the Social Sciences, Department of Sociology
+    ours : Henry Ford II Professor of the Social Sciences
+
+--- salil-vadhan
+    live : Vicky Joseph Professor of Computer Science and Applied Mathematics, SEAS
+    live : Faculty Co-Director, OpenDP
+    ours : Vicky Joseph Professor of Computer Science
+
+--- sharon-lise-normand
+    live : S. James Adelstein Professor of Health Care Policy, Harvard Medical School
+    live : Professor in the Department of Biostatistics, TH Chan School of Public Health
+    ours : S. James Adelstein Professor of Health Care Policy
+
+--- shira-zilberstein
+    live : PhD Candidate in Sociology, GSAS
+    live : Science and Technology Studies Fellow, Harvard Kennedy School
+    ours : PhD Candidate in Sociology, GSAS
+
+--- siqin-sisi-wang
+    live : Associate Chair, Spatial Data Lab, Harvard CGA
+    live : Associate Professor, Spatial Sciences Institute, University of Southern California
+    ours : Associate Chair, Spatial Data Lab, Harvard CGA
+
+--- smail-erkam-sula
+    live : Post-Doctoral Researcher, IQSS
+    live : Assistant Professor of International Relations, Ankara Yıldırım Beyazıt University
+    ours : Post-Doctoral Researcher, IQSS
+
+--- sophie-weston-chien
+    live : Project Associate, Climate Justice Design Fellowship
+    live : Graduate Student, AP/MUP, Graduate School of Design
+    ours : Project Associate, Climate Justice Design Fellowship
+
+--- stephen-ansolabehere
+    live : Frank G. Thompson Professor of Government, Department of Government
+    ours : Frank G. Thompson Professor of Government
+
+--- steven-winship
+    live : Software Developer and Systems Administrator, Product Development
+    ours : Software Developer and Systems Administrator
+
+--- sv-subramanian
+    live : Professor of Population Health and Geography, Harvard School of Public Health
+    ours : Professor of Population Health and Geography
+
+--- taeyoung-kim
+    live : Harvard College, Leverett House
+    live : Department of Government, Secondary field in French Language & Literature
+    ours : Harvard College, Leverett House
+
+--- thiri-shwesin-aung
+    live : Research Associate, TH Chan School of Public Health
+    ours : Research Associate, TH Chan School
+
+--- tianhao-wu
+    live : Visiting Undergraduate Student, Harvard College
+    live : BSc Economic History and Geography candidate, London School of Economics
+    ours : Visiting Undergraduate Student, Harvard College
+
+--- tom-raster
+    live : Fellow in Economics, FAS
+    live : PhD Candidate, Paris School of Economics
+    ours : Fellow in Economics, FAS
+
+--- torben-iversen
+    live : Harold Hitchings Burbank Professor of Political Economy, Department of Government
+    ours : Harold Hitchings Burbank Professor of Political Economy
+
+--- tyler-vanderweele
+    live : John L. Loeb and Frances Lehman Loeb Professor of Epidemiology, Harvard School of Public Health
+    live : Director of the Human Flourishing Program
+    ours : John L. Loeb and Frances Lehman Loeb Professor of Epidemiology
+
+--- vincent-pons
+    live : Associate Professor, Harvard Business School
+    live : Local affiliate at Center for European Studies
+    ours : Associate Professor, Harvard Business School
+
+--- wanchun-nie
+    live : Fellow, China Biographical Database Project (CBDB)
+    ours : Fellow, China Biographical Database
+
+--- yoshitaka-yoshi-nishikawa
+    live : Takemi Fellow, Chan School of Public Health
+    live : Associate Professor at Kyoto University
+    ours : Takemi Fellow, Chan School of Public Health
+
+--- yuqi-chen
+    live : Research Scholar, China Biographical Database Project
+    ours : Research Scholar, China Biographical Database
+
+--- zehua-li
+    live : PhD Student in Government and Social Policy, HKS
+    live : JD Candidate, Stanford Law School
+    ours : PhD Student in Government and Social Policy, HKS
+
+--- zhenling-liu
+    live : Visiting Fellow, China Biographical Database Project
+    ours : Visiting Fellow, China Biographical Database
+

@@ -5,14 +5,15 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Digital Humanities Researcher"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 program: ["China Biographical Database (CBDB)"]
 ---
-
-<img src="../../images/live/harvard-iqss/files/hongxiao_fu_2025.jpg" alt="Hongxiao Fu" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Hongxiao Fu
 
 <strong>Digital Humanities Researcher</strong>
 
-Hongxiao Fu "is interested in the fields of Digital Humanities, with a particular focus on geographical distribution and social network analysis of archaeological data."
+Dec 2024 - Dec 2025

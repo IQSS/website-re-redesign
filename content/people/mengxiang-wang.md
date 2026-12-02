@@ -9,7 +9,6 @@ program: ["China Biographical Database (CBDB)"]
 layout: "resource-page"
 job_title: "Visiting Scholar, China Biographical Database Project"
 subtitle: "Visiting Scholar, China Biographical Database Project"
-email: "mengxiangwang@fas.harvard.edu"
 build:
   render: never
   list: always
@@ -18,7 +17,5 @@ build:
 ## Mengxiang Wang
 
 **Visiting Scholar, China Biographical Database Project**
-
-{{< profile-links >}}
 
 Aug 2022 - Aug 2023

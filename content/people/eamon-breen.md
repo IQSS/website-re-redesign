@@ -17,4 +17,4 @@ build:
 
 **REU Student Fellow**
 
-Jun 2022 - July 2022
+Jun 2022 - Jul 2022

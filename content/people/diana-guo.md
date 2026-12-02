@@ -17,4 +17,4 @@ build:
 
 **Graduate Student in Design, Ecologies, & in Landscape Architecture, Graduate School of Design**
 
-Jul 2022 - May 2023
+Jul 2022 - May 2023

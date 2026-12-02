@@ -8,7 +8,6 @@ role: ["Alumni"]
 layout: "resource-page"
 job_title: "IQSS Graduate Student Affiliate"
 subtitle: "IQSS Graduate Student Affiliate"
-email: "chriswell@g.harvard.edu"
 build:
   render: never
   list: always
@@ -17,7 +16,5 @@ build:
 ## Kaitlyn Chriswell
 
 **IQSS Graduate Student Affiliate**
-
-{{< profile-links >}}
 
 Jan 2020 - May 2023

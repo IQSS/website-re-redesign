@@ -8,7 +8,6 @@ role: ["Alumni"]
 layout: "resource-page"
 job_title: "Visiting Scholar"
 subtitle: "Visiting Scholar"
-email: "hugowhwonghk@yahoo.com.hk"
 build:
   render: never
   list: always
@@ -17,7 +16,5 @@ build:
 ## Wai-ho Wong
 
 **Visiting Scholar**
-
-{{< profile-links >}}
 
 Feb 2023 - Jan 2024

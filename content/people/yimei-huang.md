@@ -17,4 +17,4 @@ build:
 
 **Fellow, China Biographical Database (CBDB)**
 
-Oct 2019–Sep 2020
+Oct 2019 - Sep 2020

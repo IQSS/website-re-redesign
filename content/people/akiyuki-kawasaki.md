@@ -17,4 +17,4 @@ build:
 
 **Visiting Scholar, Center for Geographic Analysis**
 
-Aug 2019 - Dec 2020
+Aug 2019 - Dec 2020

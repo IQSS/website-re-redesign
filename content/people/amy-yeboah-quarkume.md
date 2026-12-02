@@ -8,7 +8,6 @@ role: ["Alumni"]
 layout: "resource-page"
 job_title: "Associate of IQSS"
 subtitle: "Associate of IQSS"
-email: "amy.yeboah@howard.edu"
 build:
   render: never
   list: always
@@ -19,7 +18,3 @@ build:
 **Associate of IQSS**
 
 **Associate Professor of Africana Studies, Howard University**
-
-{{< profile-links >}}
-
-Dr. Amy Yeboah Quarkume, affectionally known as Dr. A, is a daughter of Africa, scholar, filmmaker, data scientist and Associate Professor of Africana Studies in the Department of Afro-American Studies at Howard University. She holds a PhD in African American Studies, two Masters of Arts in Sociology and African American Studies, and a forthcoming Master of Science in Data Analytics and Computational Social Science from the University of Massachusetts and a Certificate of Data Science from Harvard Extension School and MIT. Dr. Quarkume is an Andrew Mellon New Direction Fellow, Mellon Just Futures Initiative invited Social Justice Consortium partner, Brown University Born-Digital Scholarly Publishing scholar, National Center for Atmospheric Research Innovator Fellow, and a White House Initiative HBCU All-Star Campus Mentor. Her work as a data scientist centers around AI Bias, data inequality and environmental justice. Currently, she employs an Africana Studies framework to examine the intersections of race and technology. Dr. A is, presently, the Director of Graduate Studies for the Applied Data Science in the Center for Applied Data Science and Analytics (CADSA) advancing Howard University’s first major effort in becoming a hub for data science social justice research and training for the next generation of data scientists.

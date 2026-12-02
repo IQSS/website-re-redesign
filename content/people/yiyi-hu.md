@@ -8,7 +8,6 @@ role: ["Alumni"]
 layout: "resource-page"
 job_title: "Fellow, China Biographical Database (CBDB)"
 subtitle: "Fellow, China Biographical Database (CBDB)"
-email: "hyyelaine@foxmail.com"
 build:
   render: never
   list: always
@@ -17,7 +16,5 @@ build:
 ## Yiyi Hu
 
 **Fellow, China Biographical Database (CBDB)**
-
-{{< profile-links >}}
 
 Nov 2024 - Oct 2025

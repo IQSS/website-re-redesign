@@ -17,4 +17,4 @@ build:
 
 **Summer Research Fellow, Data Privacy Lab**
 
-May 2020 - July 2020
+May 2020 - Jul 2020

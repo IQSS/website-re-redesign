@@ -11,13 +11,10 @@ build:
 layout: "resource-page"
 job_title: "Undergraduate in Statistics and Computer Science, Harvard College"
 subtitle: "Undergraduate in Statistics and Computer Science, Harvard College"
-photo: "images/live/harvard-iqss/files/melissa-wu_2024.jpg"
 ---
-
-<img src="../../images/live/harvard-iqss/files/melissa-wu_2024.jpg" alt="Melissa Wu" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Melissa Wu
 
 **Undergraduate in Statistics and Computer Science, Harvard College**
 
-<p>Jan 2023 - May 2026</p>
+Jan 2023 - May 2026

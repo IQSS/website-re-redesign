@@ -17,4 +17,4 @@ build:
 
 **PhD Candidate in Public Policy, GSAS/HKS**
 
-June 2016 - Mar 2021
+Jun 2016 - Mar 2021

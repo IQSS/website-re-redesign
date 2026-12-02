@@ -17,4 +17,4 @@ build:
 
 **IQSS Associate**
 
-June 2022 - Dec 2022
+Jun 2022 - Dec 2022

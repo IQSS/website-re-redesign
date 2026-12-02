@@ -8,7 +8,6 @@ role: ["Alumni"]
 layout: "resource-page"
 job_title: "Research Assistant, Undergraduate Research Scholars (URS)"
 subtitle: "Research Assistant, Undergraduate Research Scholars (URS)"
-email: "angela_eichhorst@college.harvard.edu"
 build:
   render: never
   list: always
@@ -17,7 +16,5 @@ build:
 ## Angela Eichhorst
 
 **Research Assistant, Undergraduate Research Scholars (URS)**
-
-{{< profile-links >}}
 
 Feb 2022 - Dec 2022

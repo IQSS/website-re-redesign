@@ -12,10 +12,8 @@ build:
 program: ["Data Privacy Lab"]
 ---
 
-<img src="../../images/live/harvard-iqss/files/murat_kantarcioglu_0.jpg" alt="Murat Kantarcioglu" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
-
 ## Murat Kantarcioglu
 
 <strong>Visiting Scholar, Data Privacy Lab</strong>
 
-<p>May 2015 - May 2026</p>
+May 2015 - May 2026

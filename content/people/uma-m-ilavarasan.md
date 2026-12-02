@@ -11,16 +11,10 @@ build:
 layout: "resource-page"
 job_title: "PhD Candidate in Government, GSAS"
 subtitle: "PhD Candidate in Government, GSAS"
-photo: "images/live/harvard-iqss/files/uma-ilavarasan_2021.jpg"
-email: "uilavarasan@g.harvard.edu"
 ---
-
-<img src="../../images/live/harvard-iqss/files/uma-ilavarasan_2021.jpg" alt="Uma M Ilavarasan" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Uma M Ilavarasan
 
 **PhD Candidate in Government, GSAS**
 
-{{< profile-links >}}
-
-<p>Mar 2021 - May 2026</p>
+Mar 2021 - May 2026

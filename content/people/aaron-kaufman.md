@@ -17,4 +17,4 @@ build:
 
 **PhD Candidate in Government, GSAS**
 
-June 2013 - May 2019
+Jun 2013 - May 2019

@@ -17,4 +17,4 @@ build:
 
 **Research Assistant, Undergraduate Research Scholars (URS)**
 
-Feb 2022-May 2023
+Feb 2022 - May 2023

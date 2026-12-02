@@ -14,5 +14,3 @@ build:
 ## Samuel Arbesman
 
 <strong>Research Fellow, Harvard Medical School</strong>
-
-IQSS Visitor/Affiliate.

@@ -8,7 +8,6 @@ role: ["Alumni"]
 layout: "resource-page"
 job_title: "PhD Candidate in Public Policy, Harvard Kennedy School"
 subtitle: "PhD Candidate in Public Policy, Harvard Kennedy School"
-email: "awickett@fas.harvard.edu"
 build:
   render: never
   list: always
@@ -17,7 +16,5 @@ build:
 ## Amy Wickett
 
 **PhD Candidate in Public Policy, Harvard Kennedy School**
-
-{{< profile-links >}}
 
 Oct 2019 - Mar 2023

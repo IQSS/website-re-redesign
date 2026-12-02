@@ -17,4 +17,4 @@ build:
 
 **PhD Candidate in Government, GSAS**
 
-July 2020 - May 2021
+Jul 2020 - May 2021

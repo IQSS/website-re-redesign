@@ -88,7 +88,7 @@
                     <label><input type="checkbox" id="pd-alumni"> Include Alumni</label>
                 </div>
 
-                <details class="pd-facet" open>
+                <details class="pd-facet">
                     <summary>Role</summary>
                     <fieldset>
                         <legend class="sr-only">Role</legend>
@@ -114,7 +114,7 @@
                     </fieldset>
                 </details>
                 {{- with $programs }}
-                <details class="pd-facet" open>
+                <details class="pd-facet">
                     <summary>Program</summary>
                     <fieldset>
                         <legend class="sr-only">Program</legend>
@@ -128,14 +128,17 @@
                 </details>
                 {{- end }}
 
+                {{- /* Every year from the earliest alumni year to the latest, even
+                       years nobody currently has, and no counts after them (Liz,
+                       2026-12-02). A year with no one still greys out (pd-zero). */}}
                 {{- with $years }}
-                <details class="pd-facet pd-facet--alumni-only" open>
+                <details class="pd-facet pd-facet--alumni-only">
                     <summary>Alumni Only: Most Recent Year with IQSS</summary>
                     <fieldset>
                         <legend class="sr-only">Alumni Only: Most Recent Year with IQSS</legend>
                         <ul>
-                        {{- range . }}
-                            <li><label><input type="checkbox" name="year" value="{{ . }}"> {{ . }} <span class="pd-count" data-for="year:{{ . }}"></span></label></li>
+                        {{- range seq (int (index . 0)) (int (index . (sub (len .) 1))) }}
+                            <li><label><input type="checkbox" name="year" value="{{ . }}"> {{ . }}</label></li>
                         {{- end }}
                         </ul>
                     </fieldset>
@@ -586,6 +589,11 @@
     [filters, trigger, form, root.querySelector('.pd-toolbar')].forEach(function (el) { el.hidden = false; });
     setCollapsed(narrow.matches);
     readURL(); syncControls(); render(false);
+    // The drawers start closed (Liz, 2026-12-02); one that already holds an
+    // active filter, from a link such as ?role=staff, opens so it shows.
+    filters.querySelectorAll('details.pd-facet').forEach(function (d) {
+        if (d.querySelector('input:checked')) d.open = true;
+    });
 })();
 </script>
 {{ end }}

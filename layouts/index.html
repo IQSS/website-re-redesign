@@ -89,11 +89,37 @@
 /* Hero inner overlay */
 .home-hero-inner {
     position: relative; z-index: 1;
-    background: rgba(0,0,0,0.55);
+    /* The shading follows the text, not the photo (Liz, 2026-12-02): a light
+       even veil over the whole image, and a soft dark glow sitting behind the
+       text block itself (.home-hero-text::before), so wherever the text lands
+       at any screen width, the darkness is under it and the rest of the
+       crosswalk photo stays bright. */
+    background: rgba(0,0,0,0.3);
     min-height: 400px;
     display: flex; align-items: center;
     padding: 60px 0;
 }
+
+.home-hero-text {
+    position: relative;
+    max-width: 700px;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.55);
+}
+
+/* The glow: an oval of shade that reaches well past the text on every side
+   and fades out softly, so it reads as part of the text, not as a box. With
+   the veil, the area under the words is at least as dark as the old 0.55
+   overlay (WCAG 1.4.3, item C-05). */
+.home-hero-text::before {
+    content: "";
+    position: absolute;
+    inset: -70px -140px -70px -120px;
+    z-index: -1;
+    background: radial-gradient(ellipse closest-side, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.55) 55%, rgba(0,0,0,0) 100%);
+    pointer-events: none;
+}
+
+.home-hero-text a { text-shadow: none; }
 
 /* Section wrappers — padding extracted so breakpoints can scale it */
 .home-section { padding: 50px 0; }
@@ -144,7 +170,11 @@
     .home-section { padding: 30px 0; }
     .home-h2 { font-size: 22px; }
     .home-grid { grid-template-columns: 1fr; }
-    .home-hero-inner { min-height: 280px; padding: 36px 0; }
+    /* Text fills nearly the whole banner here, so the shade behind it is the
+       whole banner: an even veil, and no glow (its faded edges would leave
+       the text's corners on bright stripes). */
+    .home-hero-inner { min-height: 280px; padding: 36px 0; background: rgba(0,0,0,0.62); }
+    .home-hero-text::before { display: none; }
     .home-hero-inner h1 { font-size: 28px !important; }
     .home-impact-flex { flex-direction: column; gap: 20px; }
     .home-impact-img  { flex: none; width: 100%; }
@@ -166,12 +196,14 @@
 
 <!-- Hero Section -->
 <div class="home-hero" style="position:relative;overflow:hidden;">
-    <img src="{{ "images/home-hero.jpg" | absURL }}" alt="" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" />
+    <img src="{{ "images/home-hero-2026-12.jpg" | absURL }}" alt="" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" />
     <div class="home-hero-inner"><!-- C-05: overlay darkened from 0.15 to 0.55 for WCAG 1.4.3 contrast -->
         <div class="container">
+            <div class="home-hero-text">
             <p style="color:#fff;font-size:16px;opacity:0.8;margin-bottom:10px;">Institute for Quantitative Social Science</p>
             <h1 style="color:#fff;font-size:42px;font-weight:300;margin-bottom:20px;max-width:700px;">To solve society's greatest challenges by creating, preserving, and disseminating social science knowledge</h1>
             <a href="{{ "about/" | relURL }}" style="color:var(--orange-brand);background:#fff;padding:12px 25px;border-radius:5px;text-decoration:none;font-weight:500;">Learn how we do it <span aria-hidden="true">→</span></a><!-- M-03 -->
+            </div>
         </div>
     </div>
 </div>

@@ -11,11 +11,8 @@ build:
 layout: "resource-page"
 job_title: "Organizational Behavior & Sociology, HBS and GSAS"
 subtitle: "Organizational Behavior & Sociology, HBS and GSAS"
-photo: "images/live/harvard-iqss/files/channing-spencer_2020.png"
 email: "cspencer@hbs.edu"
 ---
-
-<img src="../../images/live/harvard-iqss/files/channing-spencer_2020.png" alt="Channing Spencer" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Channing Spencer
 

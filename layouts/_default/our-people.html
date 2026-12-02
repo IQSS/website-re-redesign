@@ -70,7 +70,10 @@
             </section>
 
             <section class="op-section" aria-labelledby="op-find">
-                <h2 id="op-find">Find People</h2>
+                {{/* Hidden from sight but kept for screen readers (Liz, 2026-12-02):
+                     the heading names this section in the page's outline, so its
+                     button is still findable by heading navigation. */}}
+                <h2 id="op-find" class="sr-only">Find People</h2>
                 {{/* Liz, 2026-12-01: the directory link is a navy button reading
                      "Search the IQSS directory" (live: "Find People by Program or
                      Last Name"). The org chart link is hidden until there is an

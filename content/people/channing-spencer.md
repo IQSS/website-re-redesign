@@ -4,7 +4,10 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/channing-spencer
 title: Channing Spencer
-role: ["Affiliated Graduate Students"]
+role: ["Alumni"]
+build:
+  render: never
+  list: always
 layout: "resource-page"
 job_title: "Organizational Behavior & Sociology, HBS and GSAS"
 subtitle: "Organizational Behavior & Sociology, HBS and GSAS"
@@ -20,4 +23,4 @@ email: "cspencer@hbs.edu"
 
 {{< profile-links >}}
 
-Channing Spencer is a Doctoral Student in the Organizational Behavior program jointly offered by Harvard Business School and the Department of Sociology at Harvard. Her research focuses on inequality (gender & race), diversity & inclusion, and labor market & workplace dynamics. Channing holds an A.B. from Harvard, where she wrote her undergraduate thesis on the economic, social, and political status of domestic workers in Brazil and employer-employee relations in the informal labor market. Prior to her doctoral studies, she worked at Microsoft and Pearson PLC.
+<p>Sep 2016 - Nov 2026</p>

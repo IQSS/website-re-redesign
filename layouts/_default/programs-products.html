@@ -32,25 +32,6 @@
         </div>
     </div>
 
-    <!-- Startup Foundry Section -->
-    <div class="incubation-section" style="background: #fff;">
-        <div class="container">
-            <div class="incubation-card">
-                <div class="incubation-image">
-                    <img src="{{ "images/sf-academic-founders.jpg" | absURL }}" alt="Startup Foundry" />
-                </div>
-                <div class="incubation-text">
-                    <h3>IQSS Startup Foundry</h3>
-                    <p>The IQSS Startup Foundry helps Harvard faculty transform social science insights into scalable technology companies that solve global challenges.</p>
-                    <p>From Insight to Impact — combining business expertise with academic discoveries to generate ventures in healthcare, education, and more.</p>
-                    <a href="{{ "startup-foundry/" | relURL }}" class="incubation-link">
-                        Learn about the Startup Foundry →
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- Scientific Programs Section -->
     <div class="scientific-programs">
         <div class="container">
@@ -59,6 +40,22 @@
                 <a href="{{ "scientific-programs/" | relURL }}" class="more-link">More programs →</a>
             </div>
             <div class="programs-grid">
+                {{/* The Startup Foundry used to sit above this section in a wide
+                     banner of its own. Liz moved it in here on 2026-12-02, as a
+                     card the same size as the rest. Its wording is unchanged;
+                     the heading now carries the link the card used to repeat
+                     underneath. */}}
+                <div class="program-card">
+                    <div class="program-image">
+                        <img src="{{ "images/sf-academic-founders.jpg" | absURL }}" alt="Startup Foundry" />
+                    </div>
+                    <div class="program-content">
+                        <h3><a href="{{ "startup-foundry/" | relURL }}">IQSS Startup Foundry</a></h3>
+                        <p>The IQSS Startup Foundry helps Harvard faculty transform social science insights into scalable technology companies that solve global challenges.</p>
+                        <p>From Insight to Impact — combining business expertise with academic discoveries to generate ventures in healthcare, education, and more.</p>
+                    </div>
+                </div>
+
                 <div class="program-card">
                     <div class="program-image">
                         <img src="{{ "images/cga-logo.png" | absURL }}" alt="Center for Geographic Analysis logo" />
@@ -298,13 +295,15 @@
 }
 
 .program-card {
+    --card-pad: 30px;
     background: #fff;
     border: 1px solid #e5e5e5;
     border-radius: 8px;
-    padding: 30px;
+    padding: var(--card-pad);
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     text-align: center;
+    overflow: hidden;
 }
 
 .program-card:hover {
@@ -312,15 +311,28 @@
     box-shadow: 0 8px 25px rgba(0,0,0,0.1);
 }
 
+/* The header image runs the full width of the card, so it has to come back out
+   through the card's own padding. --card-pad keeps the two in step when the
+   padding changes on a phone.
+
+   The band is a fixed 16:9 so every card's image is the same height. These are
+   logos, some of them wordmarks, so they are fitted inside the band rather than
+   cropped to fill it -- cropping would cut into the lettering. Anything that is
+   not 16:9 gets a little white either side or above and below. */
 .program-image {
-    margin-bottom: 20px;
+    margin: calc(var(--card-pad) * -1) calc(var(--card-pad) * -1) 20px;
+    border-radius: 7px 7px 0 0;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    background: #fff;
 }
 
 .program-image img {
+    display: block;
     width: 100%;
-    max-width: 200px;
-    height: auto;
-    margin: 0 auto;
+    max-width: none;
+    height: 100%;
+    object-fit: contain;
 }
 
 .program-content h3 {
@@ -473,6 +485,7 @@
 
     .program-card,
     .product-card {
+        --card-pad: 20px;
         padding: 20px;
     }
 

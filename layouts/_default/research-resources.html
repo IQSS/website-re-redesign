@@ -22,8 +22,11 @@
             <div class="resources-grid">
 
                 <a href="{{ "research-resources/rapidpeer/" | relURL }}" class="resource-card">
-                    <div class="resource-image">
-                        <img src="{{ "images/rapidpeer.jpg" | absURL }}" alt="Books" />
+                    {{- /* Program logos, as on each program's own page (Liz,
+                           2026-12-03). The heading beside each names the
+                           program, so the logo is decorative (alt=""). */}}
+                    <div class="resource-image resource-image--logo">
+                        <img src="{{ "images/live/2026-08/rapidpeer-logo-1920.png" | absURL }}" alt="" />
                     </div>
                     <div class="resource-content">
                         <h3>rapidPeer</h3>
@@ -32,8 +35,8 @@
                 </a>
 
                 <a href="{{ "research-resources/ecee/" | relURL }}" class="resource-card">
-                    <div class="resource-image">
-                        <img src="{{ "images/ecee.jpg" | absURL }}" alt="Two people working at a whiteboard" />
+                    <div class="resource-image resource-image--logo">
+                        <img src="{{ "images/ecee-logo-2880.png" | absURL }}" alt="" />
                     </div>
                     <div class="resource-content">
                         <h3>Extraordinary Claims, Extraordinary Evidence</h3>
@@ -42,8 +45,8 @@
                 </a>
 
                 <a href="{{ "research-resources/data-science-services/" | relURL }}" class="resource-card">
-                    <div class="resource-image">
-                        <img src="{{ "images/data-science-services.jpg" | absURL }}" alt="Discussion" />
+                    <div class="resource-image resource-image--logo">
+                        <img src="{{ "images/dss-logo-2880.png" | absURL }}" alt="" />
                     </div>
                     <div class="resource-content">
                         <h3>Data Science Services</h3>
@@ -205,6 +208,23 @@
 
 .resource-card:hover .resource-image img {
     transform: scale(1.05);
+}
+
+/* A program logo in place of a photo: shown whole on white, never cropped.
+   These logo files carry only a ~2% margin, so containing the file fits the
+   mark itself. */
+.resource-image--logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 36px;
+    box-sizing: border-box;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.resource-image--logo img {
+    object-fit: contain;
 }
 
 .resource-content {

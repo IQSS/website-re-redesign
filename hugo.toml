@@ -83,9 +83,9 @@ summaryLength = 40
 
 # Order matches live's About menu as of 2026-12-02 (Liz): Become an
 # Affiliate, News, Metrics, Roadmaps, Job Opportunities, Connect with Us,
-# Contact. Blog is ours, not on live; Liz kept it, placed after News.
-# Child weights are compared only among siblings, so 10+ does not collide
-# with the parent's own weight.
+# Contact. Blog is ours, not on live; it is out of the menu as of 2026-12-03,
+# see below. Child weights are compared only among siblings, so 10+ does not
+# collide with the parent's own weight.
 [[menu.main]]
   parent = "about"
   name = "Become an Affiliate"
@@ -95,14 +95,18 @@ summaryLength = 40
 [[menu.main]]
   parent = "about"
   name = "News"
-  url = "/news-page/"
+  url = "/news/"
   weight = 11
 
-[[menu.main]]
-  parent = "about"
-  name = "Blog"
-  url = "/iqss-blog/"
-  weight = 12
+# Blog taken out of the menu (Liz, 2026-12-03). The page stays published but
+# unlisted (its front matter keeps it out of site search, the sitemap and the
+# RSS feed), and it has come out of the footer too, so a link to /iqss-blog/
+# still opens it for leadership and nothing else points there.
+# [[menu.main]]
+#   parent = "about"
+#   name = "Blog"
+#   url = "/iqss-blog/"
+#   weight = 12
 
 # /metrics/ embeds the dashboard so visitors keep the site header and footer
 # (Liz, 2026-12-02), instead of live's intro page that links out to it.
@@ -345,8 +349,8 @@ summaryLength = 40
 
 # ── AI for Social Science (leadership priority, no children) ──
 # Out of the menu for now (Liz, 2026-12-03). The page stays published but
-# unlisted (`unlisted: true` in its front matter keeps it out of site search
-# and the sitemap), so the link in LEADERSHIP-REVIEW still opens it.
+# unlisted (its front matter keeps it out of site search, the sitemap and the
+# RSS feed), so the link in LEADERSHIP-REVIEW still opens it.
 # [[menu.main]]
 #   identifier = "ai"
 #   name = "AI for Social Science"

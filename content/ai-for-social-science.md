@@ -3,11 +3,16 @@ title: "AI for Social Science"
 date: 2026-07-14
 draft: false
 layout: "ai-social-science"
-# Reachable only by its link for now (Liz, 2026-12-03): out of the menu,
-# site search and the sitemap. Remove these lines to list it again.
+# Reachable only by its link for now (Liz, 2026-12-03): out of the menu, site
+# search, the sitemap and the RSS feed. Remove these lines to list it again.
+# `build.list: never` is what takes it out of /index.xml: Hugo builds that
+# feed from the home page's own list of pages, which neither `unlisted` nor
+# the sitemap setting reaches.
 unlisted: true
 sitemap:
   disable: true
+build:
+  list: never
 subtitle: "A curated entry point to AI tools, Harvard resources, and research methods for social scientists at IQSS."
 ---
 

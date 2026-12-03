@@ -3,10 +3,18 @@ title: "Get Help"
 date: 2026-05-28
 draft: false
 layout: "resource-page"
-hero_image: "images/live/harvard-iqss/files/get-help.jpg"
+# Liz's photo of the K350 Reception doorway (2026-12-03). The previous banner,
+# images/live/harvard-iqss/files/get-help.jpg, stays in the repo.
+hero_image: "images/get-help-hero-2026-12.jpg"
 hero_image_alt: "staff looking at computer"
 subtitle: "Have a question? Follow the links below to information on popular question topics."
 ---
+
+<style>
+/* Aim the banner crop so the person at the computer and the Reception sign
+   stay in frame at every width (Liz, 2026-12-03). */
+.rp-hero-image img { object-position: 85% 47%; }
+</style>
 
 <div class="card-grid card-grid--photos">
 <div class="card">

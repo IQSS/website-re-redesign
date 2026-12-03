@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "March 07, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/gil-full-logo-sq.png'
+lead_image_alt: 'Geographic Insights logo with words Population, Precision, Policy'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/gil-full-logo-sq.png" alt="Geographic Insights logo with words Population, Precision, Policy" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">March 07, 2022</p>
 
 The CGA Geographic Insights Lab has launched a significant initiative with the Government of India, with India Policy Insights being designated as a Key Initiative of NITI Aayog, the premier policy think tank of the Indian government. This partnership represents a major collaboration between Harvard researchers and Indian policymakers to leverage geospatial data and analysis for evidence-based governance and development planning across one of the world's most populous and diverse nations.
 

@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 03, 2026"
+news_article: true
+lead_image: 'images/live/2026-04/Jason%20and%20Joseph%20Lamson_burial%20ground%20feature%202026.jpg'
+lead_image_alt: 'Jason Ur kneels next to the headstone of Joseph Lamson'
+latest_news: true
 ---
 
-<img src="../../images/live/2026-04/Jason%20and%20Joseph%20Lamson_burial%20ground%20feature%202026.jpg" alt="Jason Ur kneels next to the headstone of Joseph Lamson" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*by Courtney Hayes*
+<p class="rp-byline"><em>by Courtney Hayes</em></p>
+
+<p class="rp-dateline">April 03, 2026</p>
 
 Jason Ur, Stephen Phillips Professor of Archaeology and Ethnology and IQSS affiliate, is working to unearth histories long hidden in Cambridge. Known for pioneering archaeological work in the Middle East, Ur has turned his attention to Cambridge's Old Burying Ground, where questions about segregation and slavery have remained buried for centuries. Using drones, ground-penetrating radar, and a geospatial database, he is re-mapping the past and challenging how we understand it.
 

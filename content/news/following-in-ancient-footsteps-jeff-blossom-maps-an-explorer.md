@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 24, 2020"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/jeffery_blossom_0_0.jpg'
+lead_image_alt: 'Jeffrey Blossom'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/jeffery_blossom_0_0.jpg" alt="Jeffrey Blossom" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 24, 2020</p>
 
 Jeff Blossom of the Center for Geographic Analysis collaborated for six years on a National Geographic Society project—Paul Salopek's Out of Eden Walk, an intercontinental journey retracing the path of human migration out of Africa. Blossom provided GIS expertise to map and document the walk.
 

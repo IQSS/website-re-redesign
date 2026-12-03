@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 27, 2025"
+news_article: true
+lead_image: 'images/live/wendy-guan_2023_01.png'
+lead_image_alt: 'Wendy Guan'
+latest_news: true
 ---
 
-<img src="../../images/live/wendy-guan_2023_01.png" alt="Wendy Guan" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*By Colleen Walsh*
+<p class="rp-byline"><em>By Colleen Walsh</em></p>
+
+<p class="rp-dateline">February 27, 2025</p>
 
 A map covered in red dots hangs on Wendy Guan's office wall. The dense rosy points obscure what lies beneath until a closer look reveals Italy, Sicily, and the tip of Tunisia.
 

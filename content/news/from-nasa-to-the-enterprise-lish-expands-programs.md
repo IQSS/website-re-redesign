@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 02, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/lish_logo_largetext_square.png'
+lead_image_alt: 'LISH logo'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/lish_logo_largetext_square.png" alt="LISH logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 02, 2021</p>
 
 The Laboratory for Innovation Science at Harvard (LISH), one of IQSS's scientific programs, has experienced unprecedented growth over the past two years. Originally evolving from the NASA Tournament Lab, LISH now works with partner organizations across government, industry, and non-profit sectors on crowd-sourced problem solving.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "August 19, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/iqss-stairs.png'
+lead_image_alt: 'iqss-stairs'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/iqss-stairs.png" alt="iqss-stairs" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">August 19, 2021</p>
 
 **Dear:** IQSS Staff and Affiliates  
 **From:** Gary King, Director IQSS  

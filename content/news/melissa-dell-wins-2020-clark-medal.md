@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 04, 2020"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/dell_melissa_2020_head.jpg'
+lead_image_alt: 'Melissa Dell headshot portrait'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/dell_melissa_2020_head.jpg" alt="Melissa Dell headshot portrait" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 04, 2020</p>
 
 IQSS faculty affiliate Melissa Dell received the American Economic Association's 2020 John Bates Clark Medal, granted annually to an economist under 40 judged to have made the most significant contributions to economic thought and knowledge. The medal is often considered a precursor to the Nobel Prize in Economics.
 

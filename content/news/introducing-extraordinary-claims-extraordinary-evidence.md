@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 07, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/ecee-hero-2.jpg'
+lead_image_alt: 'close up of hands on printed graphs and charts'
+latest_news: true
 ---
 
-<img src="../../images/live/harvard-iqss/files/ecee-hero-2.jpg" alt="close up of hands on printed graphs and charts" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*by Elizabeth Salazar*
+<p class="rp-byline"><em>by Elizabeth Salazar</em></p>
+
+<p class="rp-dateline">February 07, 2022</p>
 
 The Institute for Quantitative Social Science (IQSS) launched a program offering Harvard faculty exceptional help in providing extraordinary evidence for their extraordinary claims. Called Extraordinary Claims, Extraordinary Evidence (ECEE), the program aims to catalyze rigorous research that would shift dominant scientific positions significantly.
 

@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "November 06, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/opendp_swag_2023sq2.jpg'
+lead_image_alt: 'Stack of round stickers with OpenDP logo'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/opendp_swag_2023sq2.jpg" alt="Stack of round stickers with OpenDP logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">November 06, 2023</p>
 
 The 2023 OpenDP Community Meeting was held on September 29th at Harvard University, bringing together researchers, practitioners, and developers focused on differential privacy. The event was organized in conjunction with the TPDP (Theory and Practice of Differential Privacy) workshop, marking the first in-person gathering for the OpenDP community since the project's inception.
 

@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 25, 2020"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/cces_recreate_transparent_bkgd.png'
+lead_image_alt: 'CCES logo, yellow letters on light green circle on green background'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/cces_recreate_transparent_bkgd.png" alt="CCES logo, yellow letters on light green circle on green background" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">September 25, 2020</p>
 
 Since 2006, Stephen Ansolabehere has been compiling data about who votes in America and why as principal investigator for the Cooperative Congressional Election Study (CCES, now the Cooperative Election Study). Supported by IQSS, the study has become one of the most important resources for understanding American electoral behavior.
 

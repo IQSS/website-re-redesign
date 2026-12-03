@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "March 27, 2023"
+news_article: true
+lead_image: 'images/live/cga_squared_1.jpg'
+lead_image_alt: 'cga_squared_1.jp'
+latest_news: true
 ---
-
-<img src="../../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">March 27, 2023</p>
 
 The Center for Geographic Analysis has developed RINX (Raster Index), an innovative open-source solution designed to address critical challenges in processing and analyzing big raster datasets from Earth observation systems. As satellite imagery and remote sensing data grow exponentially in volume and resolution, researchers face increasing technical barriers to working with these valuable resources. RINX provides an efficient indexing and retrieval system that makes large-scale raster analysis more accessible to the geospatial science community.
 

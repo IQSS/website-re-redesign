@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "August 14, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/kevin-deluca_2023.png'
+lead_image_alt: 'Kevin DeLuca'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/kevin-deluca_2023.png" alt="Kevin DeLuca" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">August 14, 2023</p>
 
 Kevin DeLuca (Yale, Harvard PhD 2023, IQSS alumnus) describes political endorsement data he collected as part of his dissertation research, exploring how newspaper endorsements relate to candidate quality and electoral outcomes.
 

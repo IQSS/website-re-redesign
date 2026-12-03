@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 18, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/haze-crowd_kris-unsplash_crop.jpg'
+lead_image_alt: 'People scattered across a very hazy space'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/haze-crowd_kris-unsplash_crop.jpg" alt="People scattered across a very hazy space" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 18, 2023</p>
 
 IQSS's Dataverse Project has joined an NIH-funded collaboration focused on climate change and health, bringing research data repository expertise to a major interdisciplinary initiative examining the health impacts of environmental change. This partnership reflects growing recognition that climate change poses profound threats to human health through pathways including extreme heat, air quality degradation, infectious disease patterns, food security, and mental health impacts. Understanding and addressing these challenges requires integration of climate science, epidemiology, and health research—and the data infrastructure to support such work.
 

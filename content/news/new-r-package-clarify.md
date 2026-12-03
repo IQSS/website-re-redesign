@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "January 27, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/dss_logo_250.jpg'
+lead_image_alt: 'dss logo'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/dss_logo_250.jpg" alt="dss logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">January 27, 2023</p>
 
 Data Science Services at IQSS has released a new R package {clarify} to provide functionality previously provided by the {Zelig} package.
 

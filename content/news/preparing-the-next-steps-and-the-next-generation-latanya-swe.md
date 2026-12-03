@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "March 15, 2024"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/latanya-sweeney_hks_1022_074_kayana-szymczak.jpg'
+lead_image_alt: 'close-up of Latanya Sweeney teaching a class'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/latanya-sweeney_hks_1022_074_kayana-szymczak.jpg" alt="close-up of Latanya Sweeney teaching a class" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">March 15, 2024</p>
 
 Latanya Sweeney's Data Privacy Lab and Public Interest Tech Lab explore digital information risks in today's technology-filled world. The labs serve dual purposes: conducting cutting-edge research on privacy vulnerabilities while training the next generation of scholars who will grapple with these challenges.
 

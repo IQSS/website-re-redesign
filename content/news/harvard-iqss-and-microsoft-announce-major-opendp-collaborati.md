@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 26, 2019"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/knafel1-600px.jpg'
+lead_image_alt: 'Image of Knafel Building'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/knafel1-600px.jpg" alt="Image of Knafel Building" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">September 26, 2019</p>
 
 Gary King led IQSS's announcement of a major collaboration with Microsoft to build a platform ensuring data is kept private while remaining useful for research. The partnership aims to develop open-source differential privacy tools accessible to researchers and organizations handling sensitive information.
 

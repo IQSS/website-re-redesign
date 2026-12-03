@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 10, 2018"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/gary-king-2018.jpg'
+lead_image_alt: 'Gary King'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/gary-king-2018.jpg" alt="Gary King" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 10, 2018</p>
 
 IQSS Director Gary King and Nate Persily of Stanford Law School developed a new model for academic collaboration with industry, addressing the growing tension between researchers' need for data and companies' obligations to protect user privacy. Their working paper proposes frameworks for structured data access.
 

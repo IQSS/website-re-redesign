@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 23, 2025"
+news_article: true
+lead_image: 'images/live/graduation-cap-with-gold-tassle_sq.jpg'
+lead_image_alt: 'Closeup of graduation cap'
+latest_news: true
 ---
-
-<img src="../../images/live/graduation-cap-with-gold-tassle_sq.jpg" alt="Closeup of graduation cap" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 23, 2025</p>
 
 The IQSS community includes affiliated graduate students across Harvard University engaged in a wide range of social science research. Each year, some graduate students depart as they complete their programs. Below are updates from graduating affiliates moving on to continue their work beyond Harvard.
 

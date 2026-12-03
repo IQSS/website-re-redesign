@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "June 09, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/iqss_square_logo_no_text_transparent.png'
+lead_image_alt: 'IQSS logo'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/iqss_square_logo_no_text_transparent.png" alt="IQSS logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">June 09, 2021</p>
 
 Qualitative research forms the backbone of our knowledge about human society. Social scientists at IQSS explore crime, corruption, race, culture, violence, and well-being using methods that go beyond numbers to capture the richness of human experience.
 

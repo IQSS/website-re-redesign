@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 02, 2023"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'dataverse_project_logo2_1_02'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 02, 2023</p>
 
 The Dataverse Project is excited to announce the arrival of version 6.0, a major milestone release that brings comprehensive platform upgrades to ensure the software runs on modern, well-supported infrastructure components. This significant update includes upgrades to Payara application server, Solr search engine, and Java runtime environment, positioning Dataverse repositories on a solid foundation for continued growth and development.
 

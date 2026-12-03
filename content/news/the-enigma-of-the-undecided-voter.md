@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 07, 2024"
+news_article: true
+lead_image: 'images/live/ballot-box-voter_3x2_getty-images-lpyzxwo91f0-unsplash.jpg'
+lead_image_alt: 'Close-up of a person about to drop a voting ballot into a ballot box at a polling place'
+latest_news: true
 ---
 
-<img src="../../images/live/ballot-box-voter_3x2_getty-images-lpyzxwo91f0-unsplash.jpg" alt="Close-up of a person about to drop a voting ballot into a ballot box at a polling place" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*by Vinay Mehra*
+<p class="rp-byline"><em>by Vinay Mehra</em></p>
+
+<p class="rp-dateline">October 07, 2024</p>
 
 *Originally posted on [Vinay Mehra's Substack](https://substack.com/@vinaymehra/p-149573648).*
 

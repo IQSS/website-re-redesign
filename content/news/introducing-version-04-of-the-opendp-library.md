@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 17, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg'
+lead_image_alt: 'Open DP logo with starburst icon and name'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 17, 2021</p>
 
 The OpenDP Project is pleased to announce the release of version 0.4 of the OpenDP Library, introducing important new measurements and significant floating point improvements that enhance both the functionality and reliability of the differential privacy toolkit. This release represents substantial progress toward making differential privacy practical and trustworthy for protecting sensitive data in real-world applications.
 

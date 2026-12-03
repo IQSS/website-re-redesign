@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "November 24, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/gary-king-2018.jpg'
+lead_image_alt: 'Gary King'
+latest_news: true
 ---
 
-<img src="../../images/live/harvard-iqss/files/gary-king-2018.jpg" alt="Gary King" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-**by Gary King**
+<p class="rp-byline"><strong>by Gary King</strong></p>
+
+<p class="rp-dateline">November 24, 2021</p>
 
 *IQSS director Gary King reflects on the origins of the writing surfaces that cover the hallways of the Institute, as featured in a [recent article by the Harvard Gazette](https://news.harvard.edu/gazette/story/2021/11/take-a-tour-of-harvards-chalkboards-and-whiteboards/).*
 

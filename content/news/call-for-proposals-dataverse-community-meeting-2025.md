@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 18, 2025"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'Dataverse Project logo'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">February 18, 2025</p>
 
 The Dataverse Project is excited to announce a call for proposals for the 2025 Dataverse Community Meeting, which will be hosted at the University of North Carolina at Chapel Hill. This annual gathering is the premier event for the global Dataverse community, and the program committee invites submissions from repository administrators, developers, researchers, data professionals, and anyone working with or interested in the Dataverse platform.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 07, 2024"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'Dataverse Project logo'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 07, 2024</p>
 
 The Dataverse Project is pleased to announce the release of version 6.4, continuing the momentum of the 6.x series with important bug fixes and new features that enhance the platform's functionality and reliability. This release demonstrates the project's ongoing commitment to responsive development that addresses community needs while maintaining the stability required for production research data repositories.
 

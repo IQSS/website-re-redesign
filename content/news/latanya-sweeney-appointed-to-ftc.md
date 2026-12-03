@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 16, 2013"
+news_article: true
+lead_image: 'images/live/sweeney6crop_1.jpg'
+lead_image_alt: 'sweeney6crop'
+latest_news: true
 ---
-<img src="../../images/live/sweeney6crop_1.jpg" alt="sweeney6crop" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 16, 2013</p>
 
 IQSS affiliate Latanya Sweeney, director of the Data Privacy Lab and Professor of Government, was appointed to join the Federal Trade Commission as Chief Technologist in January 2014. The appointment brought deep technical expertise on data privacy to the nation's primary consumer protection agency.
 

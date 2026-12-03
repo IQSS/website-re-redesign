@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 18, 2025"
+news_article: true
+lead_image: 'images/live/2025-09/terraflow-logo-black_bkgd.png'
+lead_image_alt: 'terra Flow logo'
+latest_news: true
 ---
-
-<img src="../../images/live/2025-09/terraflow-logo-black_bkgd.png" alt="terra Flow logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">September 18, 2025</p>
 
 Dan Freeman, a Harvard PhD student in Biology and Biomedical Sciences, had prior experience with single-cell technology and pharma trials. Convinced there was a better approach, he began experimenting with artificial intelligence and arrived at his breakthrough concept. His vision involved using AI to accelerate drug discovery, and he had developed an early prototype. What he needed was guidance on commercialization—identifying customers, refining his pitch, and building a business plan. The IQSS Startup Foundry provided that support.
 

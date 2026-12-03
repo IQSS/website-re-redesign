@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 05, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/e-jackson_g-king_alt_sq.jpg'
+lead_image_alt: 'Elizabeth Jackson and Gary King'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/e-jackson_g-king_alt_sq.jpg" alt="Elizabeth Jackson and Gary King" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">September 05, 2023</p>
 
 This last year has brought a lot of exciting and transformative advancements at IQSS and across the social sciences. Here are a few highlights.
 

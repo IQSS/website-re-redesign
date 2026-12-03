@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 18, 2020"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg'
+lead_image_alt: 'iqss_square_logo_no_text.'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 18, 2020</p>
 
 Harvard's Institute for Quantitative Social Science is excited to announce that registration is now open for Harvard DataFest 2021, an intensive bootcamp designed to help researchers develop, refine, and advance their research projects through hands-on learning and collaborative problem-solving. This immersive event brings together graduate students, postdoctoral researchers, and faculty members working across the social sciences to tackle methodological challenges and accelerate their scholarly work.
 

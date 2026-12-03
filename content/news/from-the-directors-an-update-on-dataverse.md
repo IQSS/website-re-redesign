@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 11, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/e-jackson_g-king_sq.jpg'
+lead_image_alt: 'Composit image of Elizabeth Jackson and Gary King'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/e-jackson_g-king_sq.jpg" alt="Composit image of Elizabeth Jackson and Gary King" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 11, 2022</p>
 
 IQSS leadership shared an update on the Dataverse Project, reflecting on deep dives into the many areas and layers of their work. The institute has been looking for ways to maximize its impact and position itself for even greater success in research data management.
 

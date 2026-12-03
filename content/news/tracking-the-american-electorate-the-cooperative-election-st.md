@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 25, 2024"
+news_article: true
+lead_image: 'images/live/ces_logo_rgb_1.jpg'
+lead_image_alt: 'CES logo'
+latest_news: true
 ---
-<img src="../../images/live/ces_logo_rgb_1.jpg" alt="CES logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 25, 2024</p>
 
 The Cooperative Election Study, supported by IQSS, offers key insights into the minds of American voters. Running since 2006, the study surveys tens of thousands of Americans before and after each election, providing unprecedented detail about electoral behavior at the local level.
 

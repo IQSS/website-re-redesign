@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 10, 2015"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'dataverse_project_logo2_1_02'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">July 10, 2015</p>
 
 IQSS Data Science Services hosted the inaugural Dataverse Community Meeting, bringing together repository administrators, developers, and data professionals from institutions worldwide for the first gathering centered on the Dataverse platform. This historic event marked an important milestone in the evolution of Dataverse from a Harvard project into a global open-source community, creating opportunities for knowledge sharing, collaborative problem-solving, and collective planning for the platform's future development.
 

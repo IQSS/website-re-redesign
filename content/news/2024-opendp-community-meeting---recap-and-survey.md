@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 23, 2024"
+news_article: true
+lead_image: 'images/live/copy_of_img_2129.jpg'
+lead_image_alt: 'Conference attendees at a break table holding up copies of Hands-On Differential Privacy'
+latest_news: true
 ---
-<img src="../../images/live/copy_of_img_2129.jpg" alt="Conference attendees at a break table holding up copies of Hands-On Differential Privacy" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">September 23, 2024</p>
 
 The 2024 OpenDP Community Meeting was held August 22-23 at Harvard University, once again joining forces with TPDP (Theory and Practice of Differential Privacy). The two-day event brought together differential privacy researchers, software developers, and data practitioners from academia, government, and industry.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "March 24, 2025"
+news_article: true
+lead_image: 'images/live/james-robins.jpg'
+lead_image_alt: 'James Robins'
+latest_news: true
 ---
-
-<img src="../../images/live/james-robins.jpg" alt="James Robins" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">March 24, 2025</p>
 
 James Robins—IQSS faculty affiliate and Mitchell L. and Robin LaFoley Dong Professor of Epidemiology at the TH Chan School of Public Health—has been recognized by the Committee of Presidents of Statistical Societies (COPSS) with the 2025 Distinguished Achievement Award and Lectureship.
 

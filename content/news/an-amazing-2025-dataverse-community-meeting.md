@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 16, 2025"
+news_article: true
+lead_image: 'images/live/2025-07/Dataverse%202025%20group_0.jpg'
+lead_image_alt: 'Dataverse team poses in a UNC lobby'
+latest_news: true
 ---
-
-<img src="../../images/live/2025-07/Dataverse%202025%20group_0.jpg" alt="Dataverse team poses in a UNC lobby" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">July 16, 2025</p>
 
 The IQSS Dataverse Core team recently returned from the 2025 Dataverse Community Meeting, which was hosted by the University of North Carolina at Chapel Hill. The event represented the culmination of two and a half years of intensive development work, resulting in several major milestones for the Dataverse Project.
 

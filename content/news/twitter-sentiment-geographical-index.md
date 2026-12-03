@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 17, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/emoji-network_alex-shuper_square.jpg'
+lead_image_alt: 'Multicolored emojis connected by network lines on a dark field'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/emoji-network_alex-shuper_square.jpg" alt="Multicolored emojis connected by network lines on a dark field" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">July 17, 2023</p>
 
 The Center for Geographic Analysis at Harvard's IQSS explores how Twitter evolved from a simple social networking platform into a powerful tool for sentiment analysis and geographic understanding of public opinion. The development of the Twitter Sentiment Geographical Index represents an innovative application of social media data to track emotional patterns and attitudes across geographic regions, providing researchers with unprecedented insight into spatial variations in public sentiment.
 

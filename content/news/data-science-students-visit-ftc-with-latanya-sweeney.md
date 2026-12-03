@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "June 08, 2015"
+news_article: true
+lead_image: 'images/live/latanya_sweeney_0_01.jpg'
+lead_image_alt: 'latanya_sweeney_0.jp'
+latest_news: true
 ---
-<img src="../../images/live/latanya_sweeney_0_01.jpg" alt="latanya_sweeney_0.jp" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">June 08, 2015</p>
 
 Professor Latanya Sweeney traveled with IQSS staff to share her students' work with the U.S. Federal Trade Commission. As director of the Data Privacy Lab at IQSS, Sweeney has long focused on the intersection of technology, privacy, and public policy.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "June 24, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/elizabeth-jackson_headshot_27june2022_300x300_cropped.jpg'
+lead_image_alt: 'elizabeth-jackson_headshot_27june2022_300x300_cropped.jpg'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/elizabeth-jackson_headshot_27june2022_300x300_cropped.jpg" alt="elizabeth-jackson_headshot_27june2022_300x300_cropped.jpg" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">June 24, 2022</p>
 
 IQSS announced the arrival of its new Executive Director, Elizabeth Jackson, who comes from Greater Portland Health in Maine and from Harvard's T.H. Chan School of Public Health's Department of Global Health and Population.
 

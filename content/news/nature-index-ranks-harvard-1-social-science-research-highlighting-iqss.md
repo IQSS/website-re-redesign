@@ -6,9 +6,13 @@ layout: "resource-page"
 hero_image: ""
 subtitle: "July 16, 2026"
 author: "Elizabeth Salazar"
+news_article: true
+latest_news: true
 ---
 
-by Elizabeth Salazar
+<p class="rp-byline">by Elizabeth Salazar</p>
+
+<p class="rp-dateline">July 16, 2026</p>
 
 Nature Index 2025 ranks Harvard as #1 in the world in its first ever ranking of top social science research institutions, primarily crediting IQSS and IQSS' Henry A. Murray Research Archive for the decision.
 

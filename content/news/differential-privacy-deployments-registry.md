@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "November 25, 2025"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/opendp_logo_600x400_2024.jpg'
+lead_image_alt: 'OpenDP logo'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/opendp_logo_600x400_2024.jpg" alt="OpenDP logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">November 25, 2025</p>
 
 OpenDP at IQSS has launched the Differential Privacy Deployments Registry, a groundbreaking initiative designed to empower organizations and researchers to share detailed information about their differential privacy implementations. This new resource addresses a critical need in the data privacy community by creating a centralized platform where practitioners can document their approaches, methodologies, and lessons learned from real-world deployments of differential privacy technologies.
 

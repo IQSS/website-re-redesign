@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 16, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/seth_soderberg_0.jpg'
+lead_image_alt: 'Seth Soderborg'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/seth_soderberg_0.jpg" alt="Seth Soderborg" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">February 16, 2021</p>
 
 Seth Soderborg explores how partisan politics in Indonesia can affect pandemic preparedness decisions, drawing parallels with U.S. experiences during COVID-19. His research examines whether the politicization of public health measures observed in American politics also manifests in other democratic contexts.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 17, 2022"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'dataverse_project_logo2_1_02'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 17, 2022</p>
 
 The Dataverse Project is pleased to announce the release of version 5.12, delivering a comprehensive set of new features, enhancements, and bug fixes that improve the research data repository experience for both users and administrators. This release continues the project's commitment to regular, high-quality updates that respond to the needs of the global Dataverse community.
 

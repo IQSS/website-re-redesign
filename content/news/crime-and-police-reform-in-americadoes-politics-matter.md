@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 03, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/blm-protestor-georgia_square.jpg'
+lead_image_alt: 'Police officer confronts BLM protester in Georgia in 2020'
+latest_news: true
 ---
 
-<img src="../../images/live/harvard-iqss/files/blm-protestor-georgia_square.jpg" alt="Police officer confronts BLM protester in Georgia in 2020" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*by Courtney Hayes*
+<p class="rp-byline"><em>by Courtney Hayes</em></p>
+
+<p class="rp-dateline">April 03, 2023</p>
 
 On May 25, 2020, a Minneapolis police officer killed George Floyd by kneeling on his neck for almost 10 minutes. Floyd's death sparked the largest mass protest movement in U.S. history and a national reckoning on race and police reform.
 

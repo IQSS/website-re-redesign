@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 17, 2025"
+news_article: true
+lead_image: 'images/live/2025-12/Iris-Bohnet_2023.jpg'
+lead_image_alt: 'Iris Bohnet'
+latest_news: true
 ---
-
-<img src="../../images/live/2025-12/Iris-Bohnet_2023.jpg" alt="Iris Bohnet" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 17, 2025</p>
 
 Faculty affiliate Iris Bohnet, Albert Pratt Professor of Business and Government at Harvard Kennedy School and director of the Women and Public Policy Program, has published new research challenging the widespread practice of using self-appraisals in workplace performance evaluations. Her recent paper examines how worker performance ratings are affected by various biases and structural factors that can undermine the accuracy and fairness of self-assessment processes.
 

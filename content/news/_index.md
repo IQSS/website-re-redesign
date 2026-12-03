@@ -1415,7 +1415,7 @@ article_count: 170
 <div class="news-card-image"><img src="../images/live/rose-lincoln_human-flourishing_091718_0071_crop.jpg" alt="rose-lincoln_human-flourishing_091718_0071_crop" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 05, 2018</div>
-<div class="news-card-title">A focus on flourishing: Newest IQSS program</div>
+<div class="news-card-title">A focus on flourishing: Newest IQSS program combines social science, philosophy to understand the factors that lead to a good life</div>
 <div class="news-card-desc">Combining social science and philosophy for human flourishing.</div>
 </div>
 </a>

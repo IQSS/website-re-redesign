@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 12, 2012"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg'
+lead_image_alt: 'iqss_square_logo_no_text.'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 12, 2012</p>
 
 The Institute for Quantitative Social Science is proud to announce the launch of a completely redesigned website, developed through an extensive cross-team collaboration that brought together expertise from across the organization. The new site reflects IQSS's evolution as a hub for quantitative research methods, data science innovation, and collaborative scholarship, providing improved access to information about programs, services, and research initiatives.
 

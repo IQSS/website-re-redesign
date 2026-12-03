@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 19, 2023"
+news_article: true
+lead_image: 'images/live/iqss-square-logo_transparent.png'
+lead_image_alt: 'two orange rings interlocked and stacked vertically with the text IQSS'
+latest_news: true
 ---
 
-<img src="../../images/live/iqss-square-logo_transparent.png" alt="two orange rings interlocked and stacked vertically with the text IQSS" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*by Liz Salazar*
+<p class="rp-byline"><em>by Liz Salazar</em></p>
+
+<p class="rp-dateline">April 19, 2023</p>
 
 The Institute for Quantitative Social Science at Harvard University is expanding the Alexander and Diviya Magaro Peer Pre-Review Program—a service designed to improve scholarship by speeding up the journal submission process—into a multi-institutional consortium. The Weidenbaum Center on the Economy, Government, and Public Policy at Washington University in St. Louis is the first affiliate to partner with IQSS, adding its own network of associate editors and peer reviewers to Harvard's existing cohort. Washington University professors Gaetano Antinolfi and Ian Filmore will work with senior preceptor Chase Harrison at IQSS to coordinate the review process for submitted drafts.
 

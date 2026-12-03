@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "March 03, 2023"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'dataverse_project_logo2_1_02'
+latest_news: true
 ---
-<img src="../../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">March 03, 2023</p>
 
 Philip Durbin recounts a visit by five colleagues to Seoul National University for Dataverse talks and training, hosted by Professor Wonsuk Lee. The trip reflects the Dataverse Project's growing international presence and commitment to supporting installations worldwide.
 

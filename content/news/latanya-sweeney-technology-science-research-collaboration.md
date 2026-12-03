@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "January 20, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/latanya-sweeney-2012-03-30_103311_6x4.jpg'
+lead_image_alt: 'latanya-sweeney-2012-03-30_103311_6x4.jpg'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/latanya-sweeney-2012-03-30_103311_6x4.jpg" alt="latanya-sweeney-2012-03-30_103311_6x4.jpg" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">January 20, 2021</p>
 
 In 2015, Latanya Sweeney received a $250,000 MacArthur Foundation grant to engage scholars and students investigating unforeseen consequences of technology. The funding supported the Technology Science Research Collaboration Network, bringing together researchers across disciplines to study how technology affects society.
 

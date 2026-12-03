@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "November 09, 2026"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/dataverse_logo_600x400.jpg'
+lead_image_alt: 'The Dataverse Project with 3-circle logo'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">November 09, 2026</p>
 
 <p>The Dataverse Project team has launched a new website, redesigned with the help of IQSS affiliate Danny Ebanks. <span>The site is open source, published with GitHub Pages at </span><a href="https://iqss.github.io/dataverse.org/">https://iqss.github.io/dataverse.org/</a>, where you can feel free to open <a href="https://github.com/IQSS/dataverse.org/issues">issues</a> and pull requests as the new site evolves.</p>
 

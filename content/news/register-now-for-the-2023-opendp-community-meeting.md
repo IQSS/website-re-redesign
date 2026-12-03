@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "August 04, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/opendp_logo_square.png'
+lead_image_alt: 'Open DP logo with starburst icon and name'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">August 04, 2023</p>
 
 The OpenDP Project is excited to announce that registration is now open for the 2023 OpenDP Community Meeting, marking the first in-person gathering of the differential privacy community centered around this groundbreaking open-source initiative. This event brings together researchers, developers, data practitioners, and privacy advocates who are advancing the science and practice of differential privacy through the OpenDP ecosystem.
 

@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 15, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/doug_richardson_sq_2021.jpg'
+lead_image_alt: 'Douglas Richardson'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/doug_richardson_sq_2021.jpg" alt="Douglas Richardson" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 15, 2021</p>
 
 Douglas Richardson, Distinguished Researcher at Harvard's Center for Geographic Analysis (CGA), received Lifetime Achievement Honors from the American Association of Geographers. The award recognizes his decades of contributions to geographic information science and its applications.
 

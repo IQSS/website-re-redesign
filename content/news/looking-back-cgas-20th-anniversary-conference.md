@@ -6,11 +6,16 @@ layout: "resource-page"
 hero_image: ""
 subtitle: "November 05, 2026"
 author: "Jeff Blossom"
+news_article: true
+lead_image: 'images/live/2026-11/CGA%20conference%202026%20Peter%20Bol%20speaking_J%20Blossom%20photog.png'
+lead_image_alt: 'Peter Bol addresses the conference audience'
+latest_news: true
 ---
 
-<img src="../../images/live/2026-11/CGA%20conference%202026%20Peter%20Bol%20speaking_J%20Blossom%20photog.png" alt="Peter Bol addresses the conference audience" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-<p><em>by Jeff Blossom</em></p>
+<p class="rp-byline"><em>by Jeff Blossom</em></p>
+
+<p class="rp-dateline">November 05, 2026</p>
 
 <p><a href="https://gis.harvard.edu/event/gis-day-2026"><em>Originally posted on the CGA website</em></a></p>
 

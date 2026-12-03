@@ -27,6 +27,49 @@
          The h1 stays for screen readers and document outline. */}}
     {{ partial "breadcrumb-resource.html" . }}
     <h1 class="sr-only">{{ .Title }}</h1>
+    {{ else if or .Params.news_article .Params.lead_image }}
+    {{/* News article layout (Liz, 2026-12-03): the lead photo (lead_image)
+         above a compact title bar. The date goes in the article under the
+         byline (rp-dateline in the content), so the bar carries the title
+         only. lead_image_position moves the 16:9 crop (CSS object-position)
+         to keep people in frame. Articles without a photo get the bar alone. */}}
+    {{ partial "breadcrumb-resource.html" . }}
+    {{/* A square or tall photo (width under 1.2 x height) would lose most
+         of itself to a 16:9 crop, so it goes beside the title instead, in a
+         3:1 banner styled after Programs & Products (Liz, 2026-12-03). The
+         shape is read from the file at build time; paths in front matter are
+         URL-encoded, so decode the three escapes they use first. An article can set
+         lead_image_format: "wide" to keep the 16:9 crop above the bar. */}}
+    {{ $square := false }}
+    {{ with .Params.lead_image }}
+    {{ $file := printf "static/%s" (replace (replace (replace . "%20" " ") "%5B" "[") "%5D" "]") }}
+    {{ if fileExists $file }}{{ with imageConfig $file }}{{ if lt (float .Width) (mul 1.2 .Height) }}{{ $square = true }}{{ end }}{{ end }}{{ end }}
+    {{ if eq $.Params.lead_image_format "wide" }}{{ $square = false }}{{ end }}
+    {{ end }}
+    {{ $pos := "" }}{{ with .Params.lead_image_position }}{{ $pos = printf "object-position: %s;" . }}{{ end }}
+    {{ if $square }}
+    <div class="rp-lead rp-lead--side">
+        <div class="container">
+            <div class="rp-lead__banner">
+                <div class="rp-lead__text"><h1>{{ .Title }}</h1></div>
+                <div class="rp-lead__photo"><img src="{{ .Params.lead_image | relURL }}" alt="{{ .Params.lead_image_alt | default "" }}"{{ with $pos }} style="{{ . | safeCSS }}"{{ end }} /></div>
+            </div>
+        </div>
+    </div>
+    {{ else }}
+    {{ with .Params.lead_image }}
+    <div class="rp-lead">
+        <div class="container">
+            <img src="{{ . | relURL }}" alt="{{ $.Params.lead_image_alt | default "" }}"{{ with $pos }} style="{{ . | safeCSS }}"{{ end }} />
+        </div>
+    </div>
+    {{ end }}
+    <div class="rp-header rp-header--compact">
+        <div class="container">
+            <h1>{{ .Title }}</h1>
+        </div>
+    </div>
+    {{ end }}
     {{ else }}
     {{ partial "breadcrumb-resource.html" . }}
     <div class="rp-header">
@@ -40,13 +83,23 @@
     <!-- Main Content -->
     <div class="rp-content">
         <div class="container">
+            {{ if or .Params.news_article .Params.lead_image }}
+            <div class="rp-article__body">
+                {{ .Content }}
+            </div>
+            {{ else }}
             {{ .Content }}
+            {{ end }}
             {{/* Shared series boilerplate. Renders only for pages carrying a
                  `series` param, so the ~500 non-event pages on this layout are
                  unaffected. The copy itself lives in content/series/<term>/. */}}
             {{ partial "event-series-footer.html" . }}
         </div>
     </div>
+    {{/* latest_news: live's "Latest News" and "Do you have news to share?"
+         blocks under a news article. Opt-in per page while the news
+         articles are brought up to live one at a time. */}}
+    {{ if .Params.latest_news }}{{ partial "news-latest.html" . }}{{ end }}
 </div>
 
 <style>
@@ -552,6 +605,94 @@
 
 @media (max-width: 600px) {
     .rp-content img.align-left {
+        float: none;
+        max-width: 100%;
+        margin: 0 0 20px;
+    }
+}
+
+/* News article with a lead photo (lead_image): the photo, 16:9, above a
+   compact title bar (Liz, 2026-12-03). */
+.rp-lead { padding-top: 0; }  /* flush under the breadcrumb (Liz, 2026-12-03) */
+.rp-lead .container { max-width: 1000px; }
+/* The 3:1 banner runs the full width of the page (Liz, 2026-12-03). */
+.rp-lead--side .container { max-width: none; padding: 0; }
+.rp-lead img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 0;
+}
+/* Square or tall lead photo: title and photo side by side in one 3:1
+   banner, laid out like the Programs & Products hero (orange panel and white
+   title as in the news title bar, Liz 2026-12-03;
+   photo on the right). The photo column is a third of the width, so it is
+   square. A long title can make the banner taller; the photo then crops. */
+.rp-lead__banner {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    aspect-ratio: 3 / 1;
+    background: linear-gradient(135deg, var(--orange-brand) 0%, #B8460A 100%);
+}
+.rp-lead__text {
+    display: flex;
+    align-items: center;
+    padding: 40px 60px;
+}
+.rp-lead__text h1 {
+    font-size: 40px;
+    font-weight: 300;
+    line-height: 1.25;
+    color: #fff;
+    margin: 0;
+}
+.rp-lead__photo { overflow: hidden; min-height: 0; }
+.rp-lead--side .rp-lead__photo img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+}
+@media (max-width: 700px) {
+    .rp-lead__banner { grid-template-columns: minmax(0, 1fr); aspect-ratio: auto; }
+    .rp-lead__text { padding: 24px 20px; }
+    .rp-lead__text h1 { font-size: 26px; }
+    .rp-lead--side .rp-lead__photo img { aspect-ratio: 1 / 1; height: auto; }
+}
+.rp-header--compact { padding: 22px 0; }
+.rp-header--compact .container { max-width: 1000px; }
+.rp-header--compact h1 { font-size: 30px; line-height: 1.3; }
+.rp-content:has(.rp-article__body) { padding-top: 40px; }
+/* Byline, then the date under it, both bold (Liz, 2026-12-03). */
+.rp-article__body .rp-byline { font-weight: 700; margin-bottom: 4px; }
+.rp-article__body .rp-dateline { font-weight: 700; margin-bottom: 24px; }
+.rp-article__body::after { content: ""; display: block; clear: both; }
+
+/* Live's inline article media, as copied from its body HTML: small photos
+   floated left or right with text wrapping (natural size, at most 45% of the
+   column), full-width photos across the column. Live's photo captions sit
+   in h5/h6, plain weight. */
+.rp-content .hwp-media img { margin: 0; border-radius: 0; height: auto; }
+.rp-content .hwp-media.align-left {
+    float: left;
+    max-width: 45%;
+    margin: 4px 32px 16px 0;
+}
+.rp-content .hwp-media.align-right {
+    float: right;
+    max-width: 45%;
+    margin: 4px 0 16px 32px;
+}
+.rp-content .hwp-media.align-left img,
+.rp-content .hwp-media.align-right img { display: block; max-width: 100%; }
+.rp-content .hwp-media--full-width { clear: both; margin: 24px 0 8px; }
+.rp-content .hwp-media--full-width img { display: block; width: 100%; }
+.rp-article__body h5 { font-size: 18px; font-weight: 400; line-height: 1.4; margin: 0 0 15px; }
+.rp-article__body h6 { font-size: 16px; font-weight: 400; line-height: 1.4; margin: 0 0 20px; }
+@media (max-width: 600px) {
+    .rp-content .hwp-media.align-left,
+    .rp-content .hwp-media.align-right {
         float: none;
         max-width: 100%;
         margin: 0 0 20px;

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 16, 2025"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/iqss_logo_3x2.jpg'
+lead_image_alt: 'IQSS logo'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/iqss_logo_3x2.jpg" alt="IQSS logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 16, 2025</p>
 
 IQSS has announced a new initiative designed to transform academic social science research into market-ready startup ventures. The new industry-academic connections being built will help social scientists increase scholarship impact, harvest data and resources from the commercial world for research, and enable universities and businesses to learn from each other more effectively.
 

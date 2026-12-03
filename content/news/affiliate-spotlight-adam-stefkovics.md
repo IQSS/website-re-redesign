@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 18, 2021"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/adam_stefkovics_img_0962_6x4_hi-res.jpg'
+lead_image_alt: 'Adam Stefkovics'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/adam_stefkovics_img_0962_6x4_hi-res.jpg" alt="Adam Stefkovics" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 18, 2021</p>
 
 Adam Stefkovics is a visiting researcher at IQSS with a Fulbright scholarship, an assistant lecturer at Eotvos Lorand University in Budapest, and director of polling at the Szazadveg Foundation. His research focuses on survey methodology, political polling, and public opinion analysis in Central European democracies.
 

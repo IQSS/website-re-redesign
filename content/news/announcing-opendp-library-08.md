@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 11, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg'
+lead_image_alt: 'Open DP logo with starburst icon and name'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">September 11, 2023</p>
 
 The OpenDP team announced the release of OpenDP Library 0.8, a modular collection of algorithms for building privacy-preserving applications. This version focuses on expanding the library's capabilities while maintaining its commitment to mathematical rigor and verified privacy guarantees.
 

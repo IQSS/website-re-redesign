@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 29, 2025"
+news_article: true
+lead_image: 'images/live/2025-09/Daniel-Gilbert_2025_Gazette_ExtensionDeanLecture.jpg'
+lead_image_alt: 'Daniel Gilbert giving a lecture'
+latest_news: true
 ---
-
-<img src="../../images/live/2025-09/Daniel-Gilbert_2025_Gazette_ExtensionDeanLecture.jpg" alt="Daniel Gilbert giving a lecture" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">September 29, 2025</p>
 
 IQSS affiliate Daniel Gilbert, the Edgar Pierce Professor of Psychology at Harvard University, delivered a compelling lecture exploring the intersection of scientific research and timeless maternal wisdom about happiness. Gilbert, known for his groundbreaking work on affective forecasting and happiness research, shared insights from decades of psychological studies that validate many of the common-sense principles our mothers have been telling us for years.
 

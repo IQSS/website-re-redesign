@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "January 10, 2019"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg'
+lead_image_alt: 'iqss_square_logo_no_text.'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">January 10, 2019</p>
 
 IQSS is proud to announce the launch of the Alexander and Diviya Magaro Peer Pre-Review Program, an innovative initiative designed to improve scholarly research quality and accelerate publication success by providing authors with rigorous peer feedback before journal submission. This program addresses a common challenge in academic publishing: manuscripts often receive first peer feedback many months after journal submission, leading to lengthy revision cycles that slow the advancement of knowledge.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 09, 2025"
+news_article: true
+lead_image: 'images/live/2025-10/Two-Six-Tech-Products-M3-Logo-and-Text%20sq2.jpg'
+lead_image_alt: 'Two Six M3 logo'
+latest_news: true
 ---
-
-<img src="../../images/live/2025-10/Two-Six-Tech-Products-M3-Logo-and-Text%20sq2.jpg" alt="Two Six M3 logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 09, 2025</p>
 
 In 2015, Weatherhead University Professor Gary King co-founded Thresher, a company born from his academic research at Harvard's Institute for Quantitative Social Science (IQSS).
 

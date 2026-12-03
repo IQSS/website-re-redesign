@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "June 06, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/cga_od-pairs-samples-spaial_2023-06-06.png'
+lead_image_alt: 'Plot map of the US; legend includes Pediatric Hospitals, ZIP Code Population Centroids, and OD Pairs'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/cga_od-pairs-samples-spaial_2023-06-06.png" alt="Plot map of the US; legend includes Pediatric Hospitals, ZIP Code Population Centroids, and OD Pairs" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">June 06, 2023</p>
 
 Researchers at the Center for Geographic Analysis explore drive time estimation's importance in urban planning, transportation, public health, and healthcare accessibility. Their case study examines travel times to healthcare facilities across the United States, revealing geographic disparities in access.
 

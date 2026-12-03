@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 20, 2023"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'dataverse_project_logo2_1_02'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 20, 2023</p>
 
 The Dataverse Project is pleased to announce the release of version 6.1, the first feature release following the major 6.0 platform upgrade. This release showcases the strength of community-driven development, with significant contributions from institutions and developers across the global Dataverse network who are collectively shaping the future of open-source research data infrastructure.
 

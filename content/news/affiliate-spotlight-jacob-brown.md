@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 05, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/jacob_brown_2022.png'
+lead_image_alt: 'Jacob Brown'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/jacob_brown_2022.png" alt="Jacob Brown" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 05, 2022</p>
 
 Jacob is a resident graduate student at IQSS who is graduating this spring with a PhD in Government and Social Policy. If you see him around CGIS, be sure to wish him congratulations and good luck!
 

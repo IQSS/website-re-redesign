@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 13, 2024"
+news_article: true
+lead_image: 'images/live/human_flourishing_round_seal_logo_h_rez.png'
+lead_image_alt: 'Human Flourishing Program crest'
+latest_news: true
 ---
-<img src="../../images/live/human_flourishing_round_seal_logo_h_rez.png" alt="Human Flourishing Program crest" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">February 13, 2024</p>
 
 Wave one of the Global Flourishing Study dataset is now available to researchers, representing a partnership among Baylor University, Harvard's Human Flourishing Program, Gallup, and the Center for Open Science. The dataset covers approximately 200,000 participants across 22 countries.
 

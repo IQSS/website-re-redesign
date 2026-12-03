@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 22, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png'
+lead_image_alt: 'Climate Justice Design Fellowship logo'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">February 22, 2022</p>
 
 IQSS has launched the Climate Justice Design Fellowship program, an innovative initiative that brings together data science, design thinking, and climate justice principles to address environmental challenges in ways that center equity and community needs. This fellowship program reflects growing recognition that climate change disproportionately affects marginalized communities and that addressing climate challenges requires not just technical solutions but approaches grounded in justice and participatory design.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "March 10, 2025"
+news_article: true
+lead_image: 'images/live/rapidpeer_all_in_one_sq.jpg'
+lead_image_alt: 'Rapid Peer logo, with tagline that says Expert feedback, fast and free'
+latest_news: true
 ---
-
-<img src="../../images/live/rapidpeer_all_in_one_sq.jpg" alt="Rapid Peer logo, with tagline that says Expert feedback, fast and free" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">March 10, 2025</p>
 
 IQSS has rebranded its Peer Pre Review service as *rapid*Peer.
 

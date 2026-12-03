@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 23, 2025"
+news_article: true
+lead_image: 'images/live/2025-07/gazette_Michael_Brenner_3x2.jpg'
+lead_image_alt: 'Michael Brenner in front of a chalkboard covered in mathematical equations'
+latest_news: true
 ---
-<img src="../../images/live/2025-07/gazette_Michael_Brenner_3x2.jpg" alt="Michael Brenner in front of a chalkboard covered in mathematical equations" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">July 23, 2025</p>
 
 IQSS affiliate Michael Brenner, the Michael F. Cronin Professor of Applied Mathematics and Applied Physics, explains how recent AI advancements have opened new possibilities for mathematical application. What was once considered a fundamental limitation of artificial intelligence—its inability to perform complex mathematical reasoning—has been dramatically overcome by newer model architectures.
 

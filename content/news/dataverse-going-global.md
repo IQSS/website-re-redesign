@@ -6,11 +6,16 @@ layout: "resource-page"
 hero_image: ""
 subtitle: "June 29, 2026"
 author: "Colleen Walsh"
+news_article: true
+lead_image: 'images/live/2026-06/DCM2026-0524%20Dataverse%20community.jpg'
+lead_image_alt: 'Overhead outdoor view of the gathered attendees of the Dataverse Community Meeting 2026'
+latest_news: true
 ---
 
-<img src="../../images/live/2026-06/DCM2026-0524%20Dataverse%20community.jpg" alt="Overhead outdoor view of the gathered attendees of the Dataverse Community Meeting 2026" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-by Colleen Walsh
+<p class="rp-byline">by Colleen Walsh</p>
+
+<p class="rp-dateline">June 29, 2026</p>
 
 Researchers and staff from the Institute for Quantitative Social Science (IQSS) at Harvard traveled to Barcelona, Spain and Riga, Latvia in May 2026, coming together with members of a worldwide community built around Dataverse, the open source data repository software created and developed at IQSS, with help from the Dataverse community.
 

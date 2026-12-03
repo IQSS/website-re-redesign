@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 06, 2024"
+news_article: true
+lead_image: 'images/live/dataverse_logo_square_extra_whitespace.png'
+lead_image_alt: 'Dataverse logo'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_logo_square_extra_whitespace.png" alt="Dataverse logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 06, 2024</p>
 
 The Dataverse Project is excited to announce that version 6.2 is now available, bringing a valuable collection of updates and new features that enhance the platform's capabilities for managing and sharing research data. This release continues the steady evolution of the 6.x series, delivering improvements that respond to community feedback and emerging needs in the research data management landscape.
 

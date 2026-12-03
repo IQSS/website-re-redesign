@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 07, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/opendp_logo_square.png'
+lead_image_alt: 'Open DP logo with starburst icon and name'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">July 07, 2023</p>
 
 The OpenDP Project is thrilled to announce the first in-person OpenDP Community Meeting, bringing together researchers, developers, and practitioners working at the intersection of data privacy, statistical analysis, and open-source software development. This historic gathering marks an important milestone for the OpenDP ecosystem, providing a venue for face-to-face collaboration, knowledge sharing, and community building around practical differential privacy tools.
 

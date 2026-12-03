@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 02, 2026"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/sid_logo.png'
+lead_image_alt: 'Sid Research Computing'
+latest_news: true
 ---
 
-<img src="../../images/live/harvard-iqss/files/sid_logo.png" alt="Sid Research Computing" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*By Colleen Walsh*
+<p class="rp-byline"><em>By Colleen Walsh</em></p>
+
+<p class="rp-dateline">February 02, 2026</p>
 
 **New desktop application streamlines connection between IQSS's Dataverse and Sid**
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "August 12, 2026"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/dl1_8376-2.jpg'
+lead_image_alt: 'Downward view of CGIS Knafel''s spiral staircase'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/dl1_8376-2.jpg" alt="Downward view of CGIS Knafel's spiral staircase" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">August 12, 2026</p>
 
 We write to update you about the impact of the FAS Workforce Planning effort on the Institute for Quantitative Social Science (IQSS), and the novel role that IQSS will play in the new structure. We have three main points.
 

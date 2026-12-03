@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 16, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png'
+lead_image_alt: 'Climate Justice Design Fellowship logo'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 16, 2022</p>
 
 The Harvard Climate Justice Design Fellowship selected seven inaugural fellows who are leaders in environmental justice advocacy, organizing, and law from across the United States. The program, launched by IQSS, supports climate justice work through data science and design.
 

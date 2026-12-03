@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 16, 2025"
+news_article: true
+lead_image: 'images/live/iqss-20th-anniversary_4.jpg'
+lead_image_alt: 'IQSS 20th anniversary cake'
+latest_news: true
 ---
-
-<img src="../../images/live/iqss-20th-anniversary_4.jpg" alt="IQSS 20th anniversary cake" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 16, 2025</p>
 
 The year 2025 marks the 20th anniversary of the Institute for Quantitative Social Science at Harvard University. The milestone was celebrated at the Center for Geographic and International Studies (CGIS) with faculty, staff, and students from across the IQSS community who work to advance research at Harvard and other institutions.
 

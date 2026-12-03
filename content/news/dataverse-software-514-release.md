@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "August 28, 2023"
+news_article: true
+lead_image: 'images/live/dataverse_project_logo_square.png'
+lead_image_alt: 'dataverse_project_logo2_1_02'
+latest_news: true
 ---
-
-<img src="../../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">August 28, 2023</p>
 
 The Dataverse Project announces the release of version 5.14, bringing an extensive collection of new features, enhancements, and bug fixes that strengthen the platform's capabilities as a comprehensive research data repository solution. This release reflects ongoing collaboration among developers, repository administrators, and researchers worldwide who contribute to making Dataverse more powerful and user-friendly.
 

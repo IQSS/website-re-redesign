@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 20, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/ken-shepsle_headshot-office_crop.jpg'
+lead_image_alt: 'Ken Shepsle'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/ken-shepsle_headshot-office_crop.jpg" alt="Ken Shepsle" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 20, 2023</p>
 
 Kenneth A. Shepsle, IQSS affiliate and George D. Markham Professor of Government, received the 2023 William H. Riker prize in Political Science from the University of Rochester. The prize recognizes lifetime contributions to the scientific study of politics through formal theory and its applications.
 

@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 02, 2020"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg'
+lead_image_alt: 'CBDB letters and logo'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">July 02, 2020</p>
 
 The China Biographical Database (CBDB) aims at identifying and cataloging individuals across millennia of Chinese society and their shared connections. This ambitious digital humanities project, based at IQSS, represents one of the largest biographical databases ever constructed for historical research.
 

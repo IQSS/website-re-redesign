@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 02, 2020"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/hwf_logo_blue_sq_rounded_alt.png'
+lead_image_alt: 'How We Feel logo, blue field with white letters "H W F", with a heart'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/hwf_logo_blue_sq_rounded_alt.png" alt="How We Feel logo, blue field with white letters &quot;H W F&quot;, with a heart" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 02, 2020</p>
 
 IQSS, Pinterest, and Harvard TH Chan School of Public Health scientists collaborated to address the gap in recorded cases of the novel coronavirus in the United States through the How We Feel Project. The initiative launched in early April 2020 as COVID-19 testing remained severely limited.
 

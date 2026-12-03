@@ -1,0 +1,68 @@
+{{- /*
+  Live's two blocks under every news article: "Latest News" (the three newest
+  posts, with a "More News" link) and "Do you have news to share?".
+
+  The three posts are read from content/news/ by date, so the block stays
+  current as posts are added, as live's does. Each card's picture is the
+  post's first image. Only the newest posts need a correct `date` for this to
+  work; older scraped posts still carry the scrape date (2026-05-28).
+
+  The submission link goes to live's form: the rebuild has no form page.
+  The CTA copy is live's, verbatim.
+*/ -}}
+{{- $posts := first 3 (where (where site.RegularPages "Section" "news") "Params.layout" "ne" "redirect").ByDate.Reverse -}}
+<section class="news-latest" aria-labelledby="news-latest-heading">
+    <div class="container">
+        <h2 id="news-latest-heading" class="news-latest__heading">Latest News</h2>
+        <div class="news-latest__grid">
+            {{- range $posts }}
+            {{- $img := index (findRESubmatch `<img[^>]*\ssrc="(?:\.\./)*([^"]+)"` .RawContent 1) 0 -}}
+            {{- $alt := "" -}}
+            {{- with $img }}{{ with index (findRESubmatch `alt="([^"]*)"` (index . 0) 1) 0 }}{{ $alt = index . 1 }}{{ end }}{{ end }}
+            <article class="news-latest__card">
+                <div class="news-latest__text">
+                    <div class="news-latest__date">{{ .Params.subtitle | default (.Date.Format "January 02, 2006") }}</div>
+                    <h3 class="news-latest__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                </div>
+                {{- with $img }}
+                <div class="news-latest__thumb"><img src="{{ index . 1 | relURL }}" alt="{{ $alt }}" loading="lazy" /></div>
+                {{- end }}
+            </article>
+            {{- end }}
+        </div>
+        <div class="news-latest__more">
+            <a class="news-latest__button" href="{{ "news/" | relURL }}">More News <span aria-hidden="true">→</span></a>
+        </div>
+    </div>
+</section>
+<section class="news-share" aria-labelledby="news-share-heading">
+    <div class="container">
+        <h2 id="news-share-heading">Do you have news to share?</h2>
+        <p>We're always interested in hearing the latest work and accomplishments from IQSS affiliates and would be happy to help you share your news. If you have any updates, let us know!</p>
+        <a class="news-share__link" href="https://www.iq.harvard.edu/affiliate-news-submission-form"><span aria-hidden="true">→</span> Submit affiliate news</a>
+    </div>
+</section>
+<style>
+.news-latest { background: #f8f9fa; padding: 50px 0; margin-top: 60px; }
+.news-latest .container, .news-share .container { max-width: 1160px; }
+.news-latest__heading { font-size: 28px; font-weight: 400; color: var(--orange-brand); margin: 0 0 28px; }
+.news-latest__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.news-latest__card { display: flex; gap: 16px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.news-latest__text { flex: 1 1 auto; min-width: 0; }
+.news-latest__date { font-size: 14px; color: #666; margin-bottom: 6px; }
+.news-latest__title { font-size: 17px; font-weight: 500; line-height: 1.35; margin: 0; }
+.news-latest__title a { color: #333; text-decoration: none; }
+.news-latest__title a:hover { color: var(--orange-brand); text-decoration: underline; }
+.news-latest__thumb { flex: 0 0 120px; }
+.news-latest__thumb img { display: block; width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+.news-latest__more { text-align: center; margin-top: 32px; }
+.news-latest__button { display: inline-block; background: var(--orange-brand); color: #fff; padding: 12px 24px; border-radius: 5px; font-weight: 600; text-decoration: none; }
+.news-latest__button:hover { background: #B8460A; }
+.news-share { background: #1e1e1e; color: #fff; padding: 50px 0; }
+.news-share h2 { font-size: 28px; font-weight: 400; margin: 0 0 16px; color: #fff; }
+.news-share p { font-size: 17px; line-height: 1.6; max-width: 760px; margin: 0 0 20px; }
+.news-share__link { color: #fff; font-weight: 600; font-size: 18px; text-decoration: underline; }
+@media (max-width: 900px) {
+    .news-latest__grid { grid-template-columns: minmax(0, 1fr); }
+}
+</style>

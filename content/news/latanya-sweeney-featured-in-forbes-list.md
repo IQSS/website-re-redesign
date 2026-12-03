@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 31, 2017"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/latanya_sweeney.jpg'
+lead_image_alt: 'Latanya Sweeney'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/latanya_sweeney.jpg" alt="Latanya Sweeney" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 31, 2017</p>
 
 IQSS faculty affiliate and Data Privacy Lab director Latanya Sweeney was profiled in a Forbes list of Incredible Women Advancing A.I. Research. The recognition highlighted her pioneering work at the intersection of artificial intelligence, data privacy, and public policy.
 

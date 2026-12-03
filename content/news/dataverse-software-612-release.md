@@ -6,11 +6,16 @@ layout: "resource-page"
 hero_image: ""
 subtitle: "September 28, 2026"
 author: "Philip Durbin"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/dataverse_logo_600x400.jpg'
+lead_image_alt: 'The Dataverse Project with 3-circle logo'
+latest_news: true
 ---
 
-<img src="../../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-by Philip Durbin
+<p class="rp-byline">by Philip Durbin</p>
+
+<p class="rp-dateline">September 28, 2026</p>
 
 Dataverse 6.12 is now available with several new features, bug fixes, and improvements.
 

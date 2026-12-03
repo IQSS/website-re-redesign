@@ -6,13 +6,20 @@ layout: "resource-page"
 hero_image: ""
 subtitle: "October 29, 2026"
 author: "Courtney Hayes"
+news_article: true
+lead_image: 'images/live/2026-11/justice-scale-nellie-adamyan-unsplash.jpg'
+lead_image_alt: 'Close-up of scales of justice with a broken chain'
+lead_image_position: "50% 80%"
+lead_image_format: "wide"
+latest_news: true
 ---
 
-<img src="../../images/live/2026-11/justice-scale-nellie-adamyan-unsplash.jpg" alt="Close-up of scales of justice with a broken chain" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
 <p class="lede">A political scientist set out to understand why democracies are in danger. The answer led him somewhere he didn’t expect — the courts.</p>
 
-<p><em>by Courtney Hayes</em></p>
+<p class="rp-byline"><em>by Courtney Hayes</em></p>
+
+<p class="rp-dateline">October 29, 2026</p>
 
 <h2><strong>Istanbul, 2016</strong></h2>
 

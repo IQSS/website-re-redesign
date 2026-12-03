@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 12, 2024"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg'
+lead_image_alt: 'Open DP logo with starburst icon and name'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 12, 2024</p>
 
 The OpenDP Project is proud to announce the release of OpenDP Library 0.9, a major milestone that expands the modular collection of differentially private algorithms available for building robust privacy-preserving applications. This release brings powerful new capabilities to developers and data scientists who need to extract insights from sensitive data while providing mathematically rigorous privacy guarantees.
 

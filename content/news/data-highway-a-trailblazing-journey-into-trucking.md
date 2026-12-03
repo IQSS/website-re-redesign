@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 06, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/axle1-truck-data_sq.jpg'
+lead_image_alt: 'illustration of a truck with connected icons representing vehicle and driver information'
+latest_news: true
 ---
 
-<img src="../../images/live/harvard-iqss/files/axle1-truck-data_sq.jpg" alt="illustration of a truck with connected icons representing vehicle and driver information" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-*by Courtney Hayes*
+<p class="rp-byline"><em>by Courtney Hayes</em></p>
+
+<p class="rp-dateline">September 06, 2023</p>
 
 As highways become a new digital landscape where every truck serves as a node and every delivery a connection, a Harvard PhD-turned-entrepreneur is helping build tomorrow's transportation infrastructure. IQSS affiliate Jinyan Zang, founder and COO of Axle, has created a data platform that seeks to transform trucking logistics.
 

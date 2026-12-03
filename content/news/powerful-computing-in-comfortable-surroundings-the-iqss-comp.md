@@ -5,11 +5,16 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 24, 2023"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/computer-lab_2023sq.jpg'
+lead_image_alt: 'Mac Pro in the Knafel computer lab'
+latest_news: true
 ---
 
-<img src="../../images/live/harvard-iqss/files/computer-lab_2023sq.jpg" alt="Mac Pro in the Knafel computer lab" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
 
-**by Danielle Benaroche Gottesman**
+<p class="rp-byline"><strong>by Danielle Benaroche Gottesman</strong></p>
+
+<p class="rp-dateline">May 24, 2023</p>
 
 Nestled within Harvard's Knafel Building—known primarily for government and international studies—is a high-end computing refuge. It's always open and filled with cutting-edge technology and software.
 

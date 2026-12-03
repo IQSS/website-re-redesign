@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 10, 2025"
+news_article: true
+lead_image: 'images/live/2025-12/Gazette_Richard_McNally.jpg'
+lead_image_alt: 'Richard McNally at work in his office'
+latest_news: true
 ---
-<img src="../../images/live/2025-12/Gazette_Richard_McNally.jpg" alt="Richard McNally at work in his office" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 10, 2025</p>
 
 The Extraordinary Claims, Extraordinary Evidence (ECEE) program at IQSS supports Harvard faculty undertaking high-risk research that could provide novel insights by testing dominant views in social science. The program provides tailored support including data expertise, infrastructure, and funding.
 

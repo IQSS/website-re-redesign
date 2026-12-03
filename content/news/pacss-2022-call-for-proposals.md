@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 14, 2022"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/david_lazer_1.jpg'
+lead_image_alt: 'david_lazer'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/david_lazer_1.jpg" alt="david_lazer" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">April 14, 2022</p>
 
 The annual Politics and Computational Social Science (PaCSS) conference has issued its call for proposals for the 2022 meeting, inviting researchers to submit work that advances the intersection of political science and computational methods. This conference brings together scholars using innovative computational approaches to study political phenomena, from social media analysis and text mining to machine learning and network science applied to questions of governance, political behavior, and democratic processes.
 

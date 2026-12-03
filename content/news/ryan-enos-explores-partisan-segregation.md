@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 24, 2019"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/052319_enos_0035_rose-lincoln-photog_crop.png'
+lead_image_alt: 'Ryan Enos standing in CGIS Knafel yard'
+latest_news: true
 ---
-<img src="../../images/live/harvard-iqss/files/052319_enos_0035_rose-lincoln-photog_crop.png" alt="Ryan Enos standing in CGIS Knafel yard" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 24, 2019</p>
 
 Professor of Government Ryan Enos has spent much of his career exploring how local geographic context shapes political behavior and partisan segregation. His research reveals that where people live—and who their neighbors are—profoundly influences their political attitudes and behaviors.
 

@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 30, 2020"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/hdsi_logo_horizontal_whtbkgd_sq.png'
+lead_image_alt: 'Harvard Data Science Initiative shield and initials'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/hdsi_logo_horizontal_whtbkgd_sq.png" alt="Harvard Data Science Initiative shield and initials" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">July 30, 2020</p>
 
 The Harvard Data Science Initiative (HDSI), led by IQSS affiliate Professor Xiao-Li Meng, has received a prestigious $1 million grant from the Alfred P. Sloan Foundation to advance research at the intersection of causal inference and machine learning. This significant funding recognizes the importance of integrating these two powerful approaches to data analysis and supports HDSI's mission to advance data science methods that address pressing societal challenges.
 

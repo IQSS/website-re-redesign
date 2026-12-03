@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 24, 2025"
+news_article: true
+lead_image: 'images/live/2025-10/neru-logo-ex.png'
+lead_image_alt: 'Neru Health logo'
+latest_news: true
 ---
-
-<img src="../../images/live/2025-10/neru-logo-ex.png" alt="Neru Health logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">October 24, 2025</p>
 
 When Neru Health first came to the IQSS Startup Foundry, they had a big idea: transform the way people solve sleep problems. Millions struggle with conditions like sleep apnea, and while treatments exist, staying consistent with therapy is notoriously difficult. Neru's early vision centered on improving patient engagement and adherence to sleep therapy.
 

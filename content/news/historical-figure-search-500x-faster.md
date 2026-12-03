@@ -5,9 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 01, 2025"
+news_article: true
+lead_image: 'images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg'
+lead_image_alt: 'CBDB letters and logo'
+latest_news: true
 ---
-
-<img src="../../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">December 01, 2025</p>
 
 The China Biographical Database (CBDB) team at IQSS redesigned their name indexing method to make text analysis research considerably faster—achieving a 500-fold improvement in search performance. The optimization enables researchers to search across thousands of years of Chinese historical records with unprecedented speed.
 

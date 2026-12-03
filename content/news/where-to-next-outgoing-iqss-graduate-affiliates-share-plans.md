@@ -5,8 +5,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 20, 2024"
+news_article: true
+lead_image: 'images/live/graduation-cap-with-gold-tassle_sq.jpg'
+lead_image_alt: 'Closeup of graduation cap'
+latest_news: true
 ---
-<img src="../../images/live/graduation-cap-with-gold-tassle_sq.jpg" alt="Closeup of graduation cap" style="width:100%;max-width:700px;border-radius:8px;margin-bottom:20px;" />
+<p class="rp-dateline">May 20, 2024</p>
 
 IQSS staff piece about departing graduate student affiliates from programs across Harvard and their future plans. Each year, the end of the academic year brings the departure of affiliated graduate students who have been active in social science research.
 

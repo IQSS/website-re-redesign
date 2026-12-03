@@ -65,10 +65,12 @@
 
 <div class="people-page">
     {{/* Live's directory has a plain title band; the banner and intro belong
-         to the Our People landing page (/our-people/). */}}
+         to the Our People landing page (/our-people/). The heading is the
+         section title in content/people/_index.md ("Affiliate Directory",
+         Liz, 2026-12-03; live says "People Directory"). */}}
     <div class="pd-header">
         <div class="container">
-            <h1>People Directory</h1>
+            <h1>{{ .Title }}</h1>
         </div>
     </div>
 

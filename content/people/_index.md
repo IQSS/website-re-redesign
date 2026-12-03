@@ -1,5 +1,6 @@
 ---
-title: "People"
+title: "Affiliate Directory"
+linkTitle: "People"
 date: 2026-05-26
 draft: false
 ---

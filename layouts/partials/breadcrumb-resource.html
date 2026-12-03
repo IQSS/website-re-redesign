@@ -25,7 +25,10 @@
                  live but belong under Roadmaps. */}}
             {{ with .Params.back_to }}{{ with site.GetPage . }}{{ $parent = . }}{{ end }}{{ end }}
             {{ if and $parent (ne $parent.RelPermalink .Site.Home.RelPermalink) }}
-            <li><a href="{{ $parent.RelPermalink }}">{{ $parent.Title }}</a></li>
+            {{/* LinkTitle, so a section can keep a short crumb: /people/ is
+                 titled "Affiliate Directory" but its profiles' crumb stays
+                 "People". It falls back to Title wherever linkTitle is unset. */}}
+            <li><a href="{{ $parent.RelPermalink }}">{{ $parent.LinkTitle }}</a></li>
             <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
             {{ end }}
             <li><span aria-current="page">{{ .Title }}</span></li>

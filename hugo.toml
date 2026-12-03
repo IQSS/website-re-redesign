@@ -344,8 +344,11 @@ summaryLength = 40
     anchor = "alumni"
 
 # ── AI for Social Science (leadership priority, no children) ──
-[[menu.main]]
-  identifier = "ai"
-  name = "AI for Social Science"
-  url = "/ai-for-social-science/"
-  weight = 60
+# Out of the menu for now (Liz, 2026-12-03). The page stays published but
+# unlisted (`unlisted: true` in its front matter keeps it out of site search
+# and the sitemap), so the link in LEADERSHIP-REVIEW still opens it.
+# [[menu.main]]
+#   identifier = "ai"
+#   name = "AI for Social Science"
+#   url = "/ai-for-social-science/"
+#   weight = 60

@@ -3,7 +3,8 @@
        found, not only titles. Built at publish time; no server needed. */ -}}
 {{- $items := slice -}}
 {{- range where site.RegularPages "Params.draft" "!=" true -}}
-  {{- if and .Title (ne .Layout "search") (ne .Layout "redirect") -}}
+  {{- /* unlisted: true pages are reachable only by their link. */ -}}
+  {{- if and .Title (ne .Layout "search") (ne .Layout "redirect") (not .Params.unlisted) -}}
     {{- $text := .Plain | replaceRE `\s+` " " | strings.TrimSpace -}}
     {{- $items = $items | append (dict
         "t" .Title

@@ -5,6 +5,11 @@ layout: single-iqss
 section: technology
 source_url: https://www.iq.harvard.edu/computer-labs
 title: IQSS Computer Labs
+# Retired 2026-12-03 (Liz): outdated duplicate of /research-resources/computer-labs/. Copy in
+# iqss-archive/2026-12-03-unpublished-lab-and-css-subpages.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="IQSS Computer Labs" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

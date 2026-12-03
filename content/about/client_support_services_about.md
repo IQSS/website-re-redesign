@@ -5,6 +5,11 @@ layout: single-iqss
 section: about
 source_url: https://www.iq.harvard.edu/client-support-services/about
 title: About
+# Retired 2026-12-03 (Liz): live no longer publishes this page. Copy in
+# iqss-archive/2026-12-03-unpublished-lab-and-css-subpages.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="About" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

@@ -4,6 +4,11 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/computer-lab-services/loaner-equipment
 title: Item Checkout
+# Retired 2026-12-03 (Liz): live no longer publishes this page. Copy in
+# iqss-archive/2026-12-03-unpublished-lab-and-css-subpages.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Item Checkout" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

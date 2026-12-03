@@ -36,7 +36,9 @@
 <div class="op-page">
     <div class="op-hero">
         {{- with .Params.hero_image }}
-        <img class="op-hero__img" src="{{ . | absURL }}" alt="{{ $.Params.hero_image_alt | default "" }}" />
+        {{- /* hero_focus aims the crop ("across down"), so the subject stays in
+               frame at every banner width; omit it and the crop centres. */}}
+        <img class="op-hero__img" src="{{ . | absURL }}" alt="{{ $.Params.hero_image_alt | default "" }}"{{ with $.Params.hero_focus }} style="object-position: {{ . }};"{{ end }} />
         {{- end }}
         <div class="container">
             <h1>{{ .Title }}</h1>

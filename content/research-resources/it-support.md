@@ -7,6 +7,8 @@ hero_image: "images/client-services-hero.jpg"
 hero_image_alt: "client-services-hero.jpg"
 subtitle: ""
 source_url: https://www.iq.harvard.edu/it-support
+# Replaces Client Support Services (Liz, 2026-12-03); its old address lands here.
+aliases: ["/research-resources/client-support-services/"]
 ---
 
 ### Get help from HUIT

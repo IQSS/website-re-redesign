@@ -6,6 +6,12 @@ layout: "resource-page"
 hero_image: "images/client-services-hero.jpg"
 hero_image_alt: "client-services-hero.jpg"
 subtitle: "Our friendly, dedicated, and highly-skilled staff can provide support for all of your hardware and software needs."
+# Retired 2026-12-03 (Liz): IT Support replaces this page, and its address
+# redirects there (alias in it-support.md). Kept as data, not published;
+# a copy is in iqss-archive/2026-12-03-client-support-services.
+build:
+  render: never
+  list: never
 ---
 
 ## Get Help From Client Support Services

@@ -73,20 +73,48 @@
     box-shadow: 0 8px 25px rgba(0,0,0,0.1);
 }
 
+/* Card images are 3:2, the shape most IQSS news images have been made to
+   for some years now (Liz, 2026-12-03). */
 .news-card-image {
+    position: relative;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 3 / 2;
     overflow: hidden;
-    background: #e9ecef;
+    /* White, not grey: most of the logo files below are drawn on white, so a
+       grey frame put a white panel inside a grey one (Liz, 2026-12-03). */
+    background: #fff;
 }
 
+/* Photographs fill the frame edge to edge; whatever does not fit is cropped
+   off, a little above centre so that faces stay in shot on the portrait-
+   shaped ones. */
 .news-card-image img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
-    object-position: center;
+    object-fit: cover;
+    object-position: center 35%;
     image-rendering: -webkit-optimize-contrast;
-    background: #e9ecef;
+    background: #fff;
+}
+
+/* Logos, wordmarks, seals, title cards and data graphics are shown whole:
+   cropping one to 3:2 cuts into the mark, the words or the map. They are
+   marked class="graphic" on the img in content/news/_index.md.
+   Most of these files carry a wide margin of empty background around the
+   mark -- one is even named "extra_whitespace" -- and fitting the whole file
+   leaves the mark small (Liz, 2026-12-03). So each one also carries the four
+   numbers that place its mark, not its file, in the frame: --w/--h size the
+   image and --l/--t shift it, so the mark lands centred and fills 92% of the
+   frame on its limiting side. The empty margin runs past the edges and is
+   clipped. The numbers come from measuring where the background stops in
+   each file; where the file has no margin they work out to a plain fit. */
+.news-card-image img.graphic {
+    position: absolute;
+    width: var(--w, 100%);
+    height: var(--h, 100%);
+    left: var(--l, 0);
+    top: var(--t, 0);
+    object-fit: contain;
 }
 
 .news-card-body {

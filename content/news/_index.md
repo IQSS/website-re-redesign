@@ -8,7 +8,7 @@ article_count: 170
 
 <div class="news-grid">
 <a href="dataverse-project-launches-redesigned-website/" class="news-card" aria-label="Dataverse Project launches redesigned website — November 09, 2026">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:117.45%;--h:117.45%;--l:-8.72%;--t:-9.60%" src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 09, 2026</div>
 <div class="news-card-title">Dataverse Project launches redesigned website</div>
@@ -35,7 +35,7 @@ article_count: 170
 </a>
 
 <a href="https://current.fas.harvard.edu/stories/researchers-employ-radical-data-transparency-2026-midterm-forecasts" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="FAS Current: Researchers employ radical data transparency in 2026 midterm forecasts — October 23, 2026 (opens in new tab)">
-<div class="news-card-image"><img src="../images/live/2026-10/electit%20house%20map%202026.png" alt="US Congressional district election map" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:97.95%;--h:91.35%;--l:1.51%;--t:4.20%" src="../images/live/2026-10/electit%20house%20map%202026.png" alt="US Congressional district election map" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 23, 2026</div>
 <div class="news-card-title">FAS Current: Researchers employ radical data transparency in 2026 midterm forecasts <span aria-hidden="true">↗</span></div>
@@ -53,7 +53,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-software-612-release/" class="news-card" aria-label="Dataverse Software 6.12 Release — September 28, 2026">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:117.45%;--h:117.45%;--l:-8.72%;--t:-9.60%" src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 28, 2026</div>
 <div class="news-card-title">Dataverse Software 6.12 Release</div>
@@ -71,7 +71,7 @@ article_count: 170
 </a>
 
 <a href="scale-iqss-numbers/" class="news-card" aria-label="The Scale of IQSS: By the Numbers — August 17, 2026">
-<div class="news-card-image"><img src="../images/live/2026-08/IQSS%20logo%20with%20graph.jpg" alt="IQSS logo on a blue-tinted line graph background" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:93.48%;--h:93.35%;--l:4.00%;--t:0.80%" src="../images/live/2026-08/IQSS%20logo%20with%20graph.jpg" alt="IQSS logo on a blue-tinted line graph background" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 17, 2026</div>
 <div class="news-card-title">The Scale of IQSS: By the Numbers</div>
@@ -89,7 +89,7 @@ article_count: 170
 </a>
 
 <a href="nature-index-ranks-harvard-1-social-science-research-highlighting-iqss/" class="news-card" style="border:2px solid #1a3a5c;" aria-label="Nature Index Ranks Harvard #1 in Social Science Research, Highlighting IQSS — July 16, 2026">
-<div class="news-card-image"><img src="../images/live/2026-07/nature%20logo.jpg" alt="Nature journal logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.55%;--h:100.55%;--l:-0.36%;--t:-0.46%" src="../images/live/2026-07/nature%20logo.jpg" alt="Nature journal logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 16, 2026</div>
 <div class="news-card-title">Nature Index Ranks Harvard #1 in Social Science Research, Highlighting IQSS</div>
@@ -143,7 +143,7 @@ article_count: 170
 </a>
 
 <a href="call-for-papers-2026-cga-conference/" class="news-card" aria-label="Call for Papers: 2026 CGA Conference — April 13, 2026">
-<div class="news-card-image"><img src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:98.46%;--h:98.54%;--l:2.42%;--t:0.61%" src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 13, 2026</div>
 <div class="news-card-title">Call for Papers: 2026 CGA Conference</div>
@@ -152,7 +152,7 @@ article_count: 170
 </a>
 
 <a href="global-flourishing-study-waves-1-2/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2026-04/Global%20Flourishing%20Study%20landscape_0.jpg" alt="Global Flourishing Study logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:107.15%;--h:90.47%;--l:-3.35%;--t:4.42%" src="../images/live/2026-04/Global%20Flourishing%20Study%20landscape_0.jpg" alt="Global Flourishing Study logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 10, 2026</div>
 <div class="news-card-title">Waves 1 and 2 of the Global Flourishing Study Are Now Open to the Public</div>
@@ -179,7 +179,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-software-610-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:117.45%;--h:117.45%;--l:-8.72%;--t:-9.60%" src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 19, 2026</div>
 <div class="news-card-title">Dataverse Software 6.10 Release</div>
@@ -197,7 +197,7 @@ article_count: 170
 </a>
 
 <a href="cga-project-nsf-challenge/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:98.46%;--h:98.54%;--l:2.42%;--t:0.61%" src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 02, 2026</div>
 <div class="news-card-title">CGA Project Selected for NSF Challenge</div>
@@ -215,7 +215,7 @@ article_count: 170
 </a>
 
 <a href="harvard-thinking-ai-shortcuts/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2026-02/Harvard%20Thinking%20Podcast_banner.jpg" alt="Harvard Thinking podcast banner" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:92.00%;--h:91.42%;--l:4.00%;--t:4.29%" src="../images/live/2026-02/Harvard%20Thinking%20Podcast_banner.jpg" alt="Harvard Thinking podcast banner" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 18, 2026</div>
 <div class="news-card-title">Harvard Thinking - Preserving learning in the age of AI shortcuts</div>
@@ -233,7 +233,7 @@ article_count: 170
 </a>
 
 <a href="art-online-interface/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/sid_logo.png" alt="Sid Research Computing" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:92.00%;--h:77.09%;--l:4.00%;--t:11.45%" src="../images/live/harvard-iqss/files/sid_logo.png" alt="Sid Research Computing" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 02, 2026</div>
 <div class="news-card-title">The art of the online interface</div>
@@ -260,7 +260,7 @@ article_count: 170
 </a>
 
 <a href="cga-2026-training-schedule/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:98.46%;--h:98.54%;--l:2.42%;--t:0.61%" src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 08, 2025</div>
 <div class="news-card-title">Explore the CGA's 2026 Training Schedule</div>
@@ -269,7 +269,7 @@ article_count: 170
 </a>
 
 <a href="historical-figure-search-500x-faster/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:97.18%;--h:145.77%;--l:1.41%;--t:-22.40%" src="../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 01, 2025</div>
 <div class="news-card-title">Making Historical Figure Search 500X Faster</div>
@@ -278,7 +278,7 @@ article_count: 170
 </a>
 
 <a href="differential-privacy-deployments-registry/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_600x400_2024.jpg" alt="OpenDP logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:108.49%;--h:108.49%;--l:-4.25%;--t:-4.19%" src="../images/live/harvard-iqss/files/opendp_logo_600x400_2024.jpg" alt="OpenDP logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 25, 2025</div>
 <div class="news-card-title">Launching the Differential Privacy Deployments Registry</div>
@@ -287,7 +287,7 @@ article_count: 170
 </a>
 
 <a href="mind2market-demo-day/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-12/Mind2Market%20Demo%20Day%202025.jpg" alt="Mind2Market Demo Day. The future of AI isn't theoretical, it's pitching live." /></div>
+<div class="news-card-image"><img class="graphic" style="--w:176.76%;--h:91.44%;--l:-34.60%;--t:5.85%" src="../images/live/2025-12/Mind2Market%20Demo%20Day%202025.jpg" alt="Mind2Market Demo Day. The future of AI isn't theoretical, it's pitching live." /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 24, 2025</div>
 <div class="news-card-title">Mind2Market Demo Day</div>
@@ -314,7 +314,7 @@ article_count: 170
 </a>
 
 <a href="neru-health-startup/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-10/neru-logo-ex.png" alt="Neru Health logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:111.49%;--h:106.98%;--l:-5.15%;--t:2.18%" src="../images/live/2025-10/neru-logo-ex.png" alt="Neru Health logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 24, 2025</div>
 <div class="news-card-title">Neru Health – From Sleep Challenges to Scaling Chronic Care with AI</div>
@@ -323,7 +323,7 @@ article_count: 170
 </a>
 
 <a href="thresher-national-security/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-10/Two-Six-Tech-Products-M3-Logo-and-Text%20sq2.jpg" alt="Two Six M3 logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:149.59%;--h:224.39%;--l:-25.17%;--t:-61.63%" src="../images/live/2025-10/Two-Six-Tech-Products-M3-Logo-and-Text%20sq2.jpg" alt="Two Six M3 logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 09, 2025</div>
 <div class="news-card-title">From Harvard Research to National Security Innovation: The Story of Thresher</div>
@@ -341,7 +341,7 @@ article_count: 170
 </a>
 
 <a href="memorious-building-infinite-memory/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-09/Memorious%20logo%203x2.jpg" alt="Memorious logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:93.72%;--h:93.72%;--l:3.14%;--t:4.49%" src="../images/live/2025-09/Memorious%20logo%203x2.jpg" alt="Memorious logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 25, 2025</div>
 <div class="news-card-title">Memorious: Building Infinite Memory with AI</div>
@@ -359,7 +359,7 @@ article_count: 170
 </a>
 
 <a href="terraflow-startup/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-09/terraflow-logo-black_bkgd.png" alt="terra Flow logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.36%;--h:100.36%;--l:-0.18%;--t:-0.18%" src="../images/live/2025-09/terraflow-logo-black_bkgd.png" alt="terra Flow logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 18, 2025</div>
 <div class="news-card-title">Building terraFlow: How an Idea in the Lab Grew Into a Venture-Backed Startup</div>
@@ -377,7 +377,7 @@ article_count: 170
 </a>
 
 <a href="dsm-recognizes-moral-injury/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-07/Human%20Flourishing%20slide%20deck%20banner%20%5B6x5%20new%5D.jpg" alt="Human Flourishing program seal, a tree on an open book in front of Grecian columns" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:127.78%;--h:159.72%;--l:-13.89%;--t:-29.86%" src="../images/live/2025-07/Human%20Flourishing%20slide%20deck%20banner%20%5B6x5%20new%5D.jpg" alt="Human Flourishing program seal, a tree on an open book in front of Grecian columns" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 11, 2025</div>
 <div class="news-card-title">DSM recognizes moral injury, thanks to Human Flourishing Program research</div>
@@ -422,7 +422,7 @@ article_count: 170
 </a>
 
 <a href="human-flourishing-program-baylor-gallup-release-wave-1-findi/" class="news-card">
-<div class="news-card-image"><img src="../images/live/2025-07/Human%20Flourishing%20slide%20deck%20banner%20%5B6x5%20new%5D.jpg" alt="Human Flourishing program seal, a tree on an open book in front of Grecian columns" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:127.78%;--h:159.72%;--l:-13.89%;--t:-29.86%" src="../images/live/2025-07/Human%20Flourishing%20slide%20deck%20banner%20%5B6x5%20new%5D.jpg" alt="Human Flourishing program seal, a tree on an open book in front of Grecian columns" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 30, 2025</div>
 <div class="news-card-title">Human Flourishing Program, Baylor, & Gallup Release Wave 1 Findings</div>
@@ -431,7 +431,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-software-66-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 18, 2025</div>
 <div class="news-card-title">Dataverse Software 6.6 Release</div>
@@ -440,7 +440,7 @@ article_count: 170
 </a>
 
 <a href="a-new-industry-academic-initiative-at-iqss/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_logo_3x2.jpg" alt="IQSS logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:97.47%;--h:97.43%;--l:1.13%;--t:-2.76%" src="../images/live/harvard-iqss/files/iqss_logo_3x2.jpg" alt="IQSS logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 16, 2025</div>
 <div class="news-card-title">A New Industry-Academic Initiative at IQSS</div>
@@ -467,7 +467,7 @@ article_count: 170
 </a>
 
 <a href="peer-pre-review-is-now-rapidpeer/" class="news-card">
-<div class="news-card-image"><img src="../images/live/rapidpeer_all_in_one_sq.jpg" alt="Rapid Peer logo, with tagline that says Expert feedback, fast and free" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.55%;--h:149.32%;--l:-0.23%;--t:-26.09%" src="../images/live/rapidpeer_all_in_one_sq.jpg" alt="Rapid Peer logo, with tagline that says Expert feedback, fast and free" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 10, 2025</div>
 <div class="news-card-title">Peer Pre-Review is now rapidPeer</div>
@@ -485,7 +485,7 @@ article_count: 170
 </a>
 
 <a href="call-for-proposals-dataverse-community-meeting-2025/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 18, 2025</div>
 <div class="news-card-title">Call for Proposals: Dataverse Community Meeting 2025</div>
@@ -503,7 +503,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-65-is-here/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 22, 2025</div>
 <div class="news-card-title">Dataverse 6.5 is here!</div>
@@ -512,7 +512,7 @@ article_count: 170
 </a>
 
 <a href="tracking-the-american-electorate-the-cooperative-election-st/" class="news-card">
-<div class="news-card-image"><img src="../images/live/ces_logo_rgb_1.jpg" alt="CES logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:65.22%;--h:92.00%;--l:17.39%;--t:4.00%" src="../images/live/ces_logo_rgb_1.jpg" alt="CES logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 25, 2024</div>
 <div class="news-card-title">Tracking the American electorate: the Cooperative Election Study</div>
@@ -530,7 +530,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-software-64-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 07, 2024</div>
 <div class="news-card-title">Dataverse Software 6.4 Release</div>
@@ -549,7 +549,7 @@ article_count: 170
 
 
 <a href="beyond-100-installations-dataverses-growth-and-global-role-i/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 09, 2024</div>
 <div class="news-card-title">Beyond 100 Installations: Dataverse's Growth and Global Role in Research Data Sharing</div>
@@ -585,7 +585,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-62-is-now-available/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_logo_square_extra_whitespace.png" alt="Dataverse logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:148.71%;--h:223.06%;--l:-24.35%;--t:-61.83%" src="../images/live/dataverse_logo_square_extra_whitespace.png" alt="Dataverse logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 06, 2024</div>
 <div class="news-card-title">Dataverse 6.2 is now available</div>
@@ -594,7 +594,7 @@ article_count: 170
 </a>
 
 <a href="cga-geospatial-infrastructure-enhancement/" class="news-card">
-<div class="news-card-image"><img src="../images/live/nerc_logo_sq.jpg" alt="NERC logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:96.23%;--h:144.35%;--l:2.08%;--t:-22.25%" src="../images/live/nerc_logo_sq.jpg" alt="NERC logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 30, 2024</div>
 <div class="news-card-title">CGA: Geospatial Infrastructure Enhancement</div>
@@ -603,7 +603,7 @@ article_count: 170
 </a>
 
 <a href="announcing-opendp-library-09/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 12, 2024</div>
 <div class="news-card-title">Announcing OpenDP Library 0.9</div>
@@ -612,7 +612,7 @@ article_count: 170
 </a>
 
 <a href="harvesting-data-from-the-field-to-the-cloud-the-2024-dataver/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 28, 2024</div>
 <div class="news-card-title">Harvesting Data From the Field to the Cloud: The 2024 Dataverse Community Meeting</div>
@@ -630,7 +630,7 @@ article_count: 170
 </a>
 
 <a href="revolutionizing-research-through-ai-powered-data-sharing-and/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_logo_square_extra_whitespace.png" alt="Dataverse logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:148.71%;--h:223.06%;--l:-24.35%;--t:-61.83%" src="../images/live/dataverse_logo_square_extra_whitespace.png" alt="Dataverse logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 14, 2024</div>
 <div class="news-card-title">Revolutionizing Research through AI-Powered Data Sharing and Curation</div>
@@ -639,7 +639,7 @@ article_count: 170
 </a>
 
 <a href="global-flourishing-study-releases-wave-one-open-research-dat/" class="news-card">
-<div class="news-card-image"><img src="../images/live/human_flourishing_round_seal_logo_h_rez.png" alt="Human Flourishing Program crest" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:61.29%;--h:92.00%;--l:19.35%;--t:4.00%" src="../images/live/human_flourishing_round_seal_logo_h_rez.png" alt="Human Flourishing Program crest" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 13, 2024</div>
 <div class="news-card-title">Global Flourishing Study Releases Wave One Open Research Data</div>
@@ -648,7 +648,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-61-is-here/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 20, 2023</div>
 <div class="news-card-title">Dataverse 6.1 is Here</div>
@@ -684,7 +684,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-60-has-arrived/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 02, 2023</div>
 <div class="news-card-title">Dataverse 6.0 has arrived!</div>
@@ -693,7 +693,7 @@ article_count: 170
 </a>
 
 <a href="announcing-opendp-library-08/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 11, 2023</div>
 <div class="news-card-title">Announcing OpenDP Library 0.8</div>
@@ -702,7 +702,7 @@ article_count: 170
 </a>
 
 <a href="data-highway-a-trailblazing-journey-into-trucking/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/axle1-truck-data_sq.jpg" alt="illustration of a truck with connected icons representing vehicle and driver information" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:96.96%;--h:145.45%;--l:-0.96%;--t:-24.96%" src="../images/live/harvard-iqss/files/axle1-truck-data_sq.jpg" alt="illustration of a truck with connected icons representing vehicle and driver information" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 06, 2023</div>
 <div class="news-card-title">Data Highway: A Trailblazing Journey into Trucking</div>
@@ -720,7 +720,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-software-514-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 28, 2023</div>
 <div class="news-card-title">Dataverse Software 5.14 Release</div>
@@ -738,7 +738,7 @@ article_count: 170
 </a>
 
 <a href="register-now-for-the-2023-opendp-community-meeting/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 04, 2023</div>
 <div class="news-card-title">Register now for the 2023 OpenDP Community Meeting</div>
@@ -747,7 +747,7 @@ article_count: 170
 </a>
 
 <a href="twitter-sentiment-geographical-index/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/emoji-network_alex-shuper_square.jpg" alt="Multicolored emojis connected by network lines on a dark field" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:61.33%;--h:92.00%;--l:19.33%;--t:4.00%" src="../images/live/harvard-iqss/files/emoji-network_alex-shuper_square.jpg" alt="Multicolored emojis connected by network lines on a dark field" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 17, 2023</div>
 <div class="news-card-title">Twitter Sentiment Geographical Index</div>
@@ -756,7 +756,7 @@ article_count: 170
 </a>
 
 <a href="announcing-the-2023-opendp-community-meeting/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 07, 2023</div>
 <div class="news-card-title">Announcing the 2023 OpenDP Community Meeting</div>
@@ -765,7 +765,7 @@ article_count: 170
 </a>
 
 <a href="now-announcing-the-opendp-library-07/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 12, 2023</div>
 <div class="news-card-title">Now Announcing the OpenDP Library 0.7</div>
@@ -783,7 +783,7 @@ article_count: 170
 </a>
 
 <a href="travel-time-estimation-for-geospatial-big-data/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/cga_od-pairs-samples-spaial_2023-06-06.png" alt="Plot map of the US; legend includes Pediatric Hospitals, ZIP Code Population Centroids, and OD Pairs" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:93.40%;--h:76.59%;--l:4.00%;--t:11.71%" src="../images/live/harvard-iqss/files/cga_od-pairs-samples-spaial_2023-06-06.png" alt="Plot map of the US; legend includes Pediatric Hospitals, ZIP Code Population Centroids, and OD Pairs" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 06, 2023</div>
 <div class="news-card-title">Travel Time Estimation for Geospatial Big Data</div>
@@ -819,7 +819,7 @@ article_count: 170
 </a>
 
 <a href="iqss-welcomes-washu-into-magaro-peer-pre-review-consortium/" class="news-card">
-<div class="news-card-image"><img src="../images/live/iqss-square-logo_transparent.png" alt="two orange rings interlocked and stacked vertically with the text IQSS" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:65.12%;--h:97.68%;--l:17.44%;--t:0.07%" src="../images/live/iqss-square-logo_transparent.png" alt="two orange rings interlocked and stacked vertically with the text IQSS" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 19, 2023</div>
 <div class="news-card-title">IQSS Welcomes WashU into Magaro Peer Pre-Review Consortium</div>
@@ -837,7 +837,7 @@ article_count: 170
 </a>
 
 <a href="cga-develops-rinx-open-source-solution-for-big-raster-datase/" class="news-card">
-<div class="news-card-image"><img src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:70.84%;--h:106.27%;--l:14.17%;--t:-8.30%" src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 27, 2023</div>
 <div class="news-card-title">CGA develops RINX: Open-Source Solution for Big Raster Datasets</div>
@@ -846,7 +846,7 @@ article_count: 170
 </a>
 
 <a href="visiting-seoul-national-university-for-dataverse/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 03, 2023</div>
 <div class="news-card-title">Visiting Seoul National University for Dataverse</div>
@@ -855,7 +855,7 @@ article_count: 170
 </a>
 
 <a href="new-r-package-clarify/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dss_logo_250.jpg" alt="dss logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:124.66%;--h:186.99%;--l:-11.33%;--t:-41.63%" src="../images/live/harvard-iqss/files/dss_logo_250.jpg" alt="dss logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 27, 2023</div>
 <div class="news-card-title">New R Package {clarify}</div>
@@ -864,7 +864,7 @@ article_count: 170
 </a>
 
 <a href="save-the-date-2023-dataverse-community-meeting/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 19, 2022</div>
 <div class="news-card-title">Save the Date: 2023 Dataverse Community Meeting</div>
@@ -882,7 +882,7 @@ article_count: 170
 </a>
 
 <a href="opendp-library-06-is-now-available/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 09, 2022</div>
 <div class="news-card-title">OpenDP Library 0.6 is Now Available</div>
@@ -891,7 +891,7 @@ article_count: 170
 </a>
 
 <a href="restructuring-the-dataverse-ui/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 04, 2022</div>
 <div class="news-card-title">Restructuring the Dataverse UI</div>
@@ -909,7 +909,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-software-512-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 17, 2022</div>
 <div class="news-card-title">Dataverse Software 5.12 Release</div>
@@ -927,7 +927,7 @@ article_count: 170
 </a>
 
 <a href="announcing-opendp-library-05/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 23, 2022</div>
 <div class="news-card-title">Announcing OpenDP Library 0.5</div>
@@ -936,7 +936,7 @@ article_count: 170
 </a>
 
 <a href="join-dataverse-for-the-grei-collaborative-webinar-series/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 29, 2022</div>
 <div class="news-card-title">Join Dataverse for the GREI Collaborative Webinar Series</div>
@@ -945,7 +945,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-software-5111-release/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 08, 2022</div>
 <div class="news-card-title">Dataverse Software 5.11.1 Release</div>
@@ -954,7 +954,7 @@ article_count: 170
 </a>
 
 <a href="opendp-seeks-interviewees-for-software-study/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 12, 2022</div>
 <div class="news-card-title">OpenDP Seeks Interviewees for Software Study</div>
@@ -990,7 +990,7 @@ article_count: 170
 </a>
 
 <a href="harvard-climate-justice-design-fellowship-announces-inaugura/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:63.08%;--h:94.13%;--l:18.55%;--t:3.24%" src="../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 16, 2022</div>
 <div class="news-card-title">Harvard Climate Justice Design Fellowship Announces Inaugural Fellows</div>
@@ -1035,7 +1035,7 @@ article_count: 170
 </a>
 
 <a href="cga-geographic-insights-lab-launches-initiative-with-indian-/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/gil-full-logo-sq.png" alt="Geographic Insights logo with words Population, Precision, Policy" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:93.44%;--h:140.16%;--l:3.28%;--t:-19.97%" src="../images/live/harvard-iqss/files/gil-full-logo-sq.png" alt="Geographic Insights logo with words Population, Precision, Policy" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 07, 2022</div>
 <div class="news-card-title">CGA Geographic Insights Lab Launches Initiative with Indian Government</div>
@@ -1053,7 +1053,7 @@ article_count: 170
 </a>
 
 <a href="iqss-launches-climate-justice-design-fellowship-program/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:63.08%;--h:94.13%;--l:18.55%;--t:3.24%" src="../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 22, 2022</div>
 <div class="news-card-title">IQSS launches Climate Justice Design Fellowship program</div>
@@ -1079,7 +1079,7 @@ article_count: 170
 </a>
 
 <a href="dataverse-joins-nih-in-increasing-access-to-biomedical-data/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 26, 2022</div>
 <div class="news-card-title">Dataverse Joins NIH in Increasing Access to Biomedical Data</div>
@@ -1088,7 +1088,7 @@ article_count: 170
 </a>
 
 <a href="introducing-version-04-of-the-opendp-library/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 17, 2021</div>
 <div class="news-card-title">Introducing Version 0.4 of the OpenDP Library</div>
@@ -1124,7 +1124,7 @@ article_count: 170
 </a>
 
 <a href="human-flourishing-program-launches-global-flourishing-study/" class="news-card">
-<div class="news-card-image"><img src="../images/live/human_flourishing_round_seal_logo_h_rez.png" alt="Human Flourishing Program crest" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:61.29%;--h:92.00%;--l:19.35%;--t:4.00%" src="../images/live/human_flourishing_round_seal_logo_h_rez.png" alt="Human Flourishing Program crest" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 01, 2021</div>
 <div class="news-card-title">Human Flourishing Program Launches Global Flourishing Study</div>
@@ -1187,7 +1187,7 @@ article_count: 170
 </a>
 
 <a href="qualitative-research-at-iqss-numbers-and-narratives-combined/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_square_logo_no_text_transparent.png" alt="IQSS logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:78.13%;--h:117.20%;--l:10.84%;--t:-8.31%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text_transparent.png" alt="IQSS logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 09, 2021</div>
 <div class="news-card-title">Qualitative Research at IQSS: Numbers and Narratives Combined</div>
@@ -1196,7 +1196,7 @@ article_count: 170
 </a>
 
 <a href="from-nasa-to-the-enterprise-lish-expands-programs/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/lish_logo_largetext_square.png" alt="LISH logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:65.51%;--h:98.26%;--l:17.49%;--t:1.30%" src="../images/live/harvard-iqss/files/lish_logo_largetext_square.png" alt="LISH logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 02, 2021</div>
 <div class="news-card-title">From NASA to the Enterprise: LISH Expands Programs</div>
@@ -1223,7 +1223,7 @@ article_count: 170
 </a>
 
 <a href="registration-is-open-for-harvard-datafest-2021/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
+<div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 18, 2020</div>
 <div class="news-card-title">Registration is open for Harvard DataFest 2021</div>
@@ -1232,7 +1232,7 @@ article_count: 170
 </a>
 
 <a href="cga-creates-congressional-district-covid-19-dashboard/" class="news-card">
-<div class="news-card-image"><img src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:70.84%;--h:106.27%;--l:14.17%;--t:-8.30%" src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 28, 2020</div>
 <div class="news-card-title">CGA creates Congressional District COVID-19 Dashboard</div>
@@ -1241,7 +1241,7 @@ article_count: 170
 </a>
 
 <a href="crunching-data-on-american-elections-the-cces/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/cces_recreate_transparent_bkgd.png" alt="CCES logo, yellow letters on light green circle on green background" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:92.00%;--h:138.00%;--l:4.00%;--t:-18.84%" src="../images/live/harvard-iqss/files/cces_recreate_transparent_bkgd.png" alt="CCES logo, yellow letters on light green circle on green background" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 25, 2020</div>
 <div class="news-card-title">Crunching Data on American Elections: The CCES</div>
@@ -1250,7 +1250,7 @@ article_count: 170
 </a>
 
 <a href="fall-workshops-from-data-science-services/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/dss_logo_250.jpg" alt="dss logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:124.66%;--h:186.99%;--l:-11.33%;--t:-41.63%" src="../images/live/harvard-iqss/files/dss_logo_250.jpg" alt="dss logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 24, 2020</div>
 <div class="news-card-title">Fall Workshops from Data Science Services</div>
@@ -1259,7 +1259,7 @@ article_count: 170
 </a>
 
 <a href="iqss-affiliate-led-hdsi-receives-sloan-grant/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/hdsi_logo_horizontal_whtbkgd_sq.png" alt="Harvard Data Science Initiative shield and initials" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.70%;--h:149.54%;--l:-3.63%;--t:-24.77%" src="../images/live/harvard-iqss/files/hdsi_logo_horizontal_whtbkgd_sq.png" alt="Harvard Data Science Initiative shield and initials" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 30, 2020</div>
 <div class="news-card-title">IQSS Affiliate-Led HDSI Receives Sloan Grant</div>
@@ -1268,7 +1268,7 @@ article_count: 170
 </a>
 
 <a href="mapping-chinese-history-the-china-biographical-database/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:97.18%;--h:145.77%;--l:1.41%;--t:-22.40%" src="../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 02, 2020</div>
 <div class="news-card-title">Mapping Chinese History: The China Biographical Database</div>
@@ -1277,7 +1277,7 @@ article_count: 170
 </a>
 
 <a href="update-on-iqss-and-microsoft-opendp-collaboration/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 24, 2020</div>
 <div class="news-card-title">Update on IQSS and Microsoft OpenDP Collaboration</div>
@@ -1340,7 +1340,7 @@ article_count: 170
 </a>
 
 <a href="iqss-and-collaborators-announce-how-we-feel-project/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/hwf_logo_blue_sq_rounded_alt.png" alt="How We Feel logo, blue field with white letters &quot;H W F&quot;, with a heart" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:61.33%;--h:92.00%;--l:19.33%;--t:4.00%" src="../images/live/harvard-iqss/files/hwf_logo_blue_sq_rounded_alt.png" alt="How We Feel logo, blue field with white letters &quot;H W F&quot;, with a heart" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 02, 2020</div>
 <div class="news-card-title">IQSS and Collaborators Announce How We Feel Project</div>
@@ -1403,7 +1403,7 @@ article_count: 170
 </a>
 
 <a href="announcing-the-magaro-peer-pre-review-program/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
+<div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 10, 2019</div>
 <div class="news-card-title">Announcing the Magaro Peer Pre-Review Program</div>
@@ -1457,7 +1457,7 @@ article_count: 170
 </a>
 
 <a href="nate-silver-to-lead-political-analytics-2017/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/political_analytics_2017_logo_white_background-square_01.jpg" alt="political_analytics_2017_logo_white_background-square" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:103.99%;--h:155.98%;--l:-1.87%;--t:-28.08%" src="../images/live/harvard-iqss/files/political_analytics_2017_logo_white_background-square_01.jpg" alt="political_analytics_2017_logo_white_background-square" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 03, 2017</div>
 <div class="news-card-title">Nate Silver to Lead Political Analytics 2017</div>
@@ -1466,7 +1466,7 @@ article_count: 170
 </a>
 
 <a href="iqss-faculty-and-student-question-replicability-crisis/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_square_logo_no_text_02.jpg" alt="iqss_square_logo_no_text" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text_02.jpg" alt="iqss_square_logo_no_text" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 07, 2016</div>
 <div class="news-card-title">IQSS Faculty and Student Question Replicability Crisis</div>
@@ -1475,7 +1475,7 @@ article_count: 170
 </a>
 
 <a href="iqss-data-science-hosts-first-dataverse-community-meeting/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 10, 2015</div>
 <div class="news-card-title">IQSS Data Science Hosts First Dataverse Community Meeting</div>
@@ -1493,7 +1493,7 @@ article_count: 170
 </a>
 
 <a href="iqss-establishes-digital-lab-for-social-science/" class="news-card">
-<div class="news-card-image"><img src="../images/live/dlabss1_0.jpg" alt="dlabss1" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:71.32%;--h:106.98%;--l:14.34%;--t:-5.41%" src="../images/live/dlabss1_0.jpg" alt="dlabss1" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 05, 2014</div>
 <div class="news-card-title">IQSS Establishes Digital Lab for Social Science</div>
@@ -1502,7 +1502,7 @@ article_count: 170
 </a>
 
 <a href="nasa-tournament-lab-launches-asteroid-hunter-contest/" class="news-card">
-<div class="news-card-image"><img src="../images/live/asteroid_hunters_logo1.jpg" alt="asteroid_hunters_logo1.jp" /></div>
+<div class="news-card-image"><img class="graphic" style="--w:50.78%;--h:98.13%;--l:22.65%;--t:3.14%" src="../images/live/asteroid_hunters_logo1.jpg" alt="asteroid_hunters_logo1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 17, 2014</div>
 <div class="news-card-title">NASA Tournament Lab Launches Asteroid Hunter Contest</div>
@@ -1520,7 +1520,7 @@ article_count: 170
 </a>
 
 <a href="al-roth-receives-nobel-prize-in-economics/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
+<div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 16, 2012</div>
 <div class="news-card-title">Al Roth Receives Nobel Prize in Economics</div>
@@ -1529,7 +1529,7 @@ article_count: 170
 </a>
 
 <a href="new-iqss-web-site-launched/" class="news-card">
-<div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
+<div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 12, 2012</div>
 <div class="news-card-title">New IQSS Web Site Launched!</div>

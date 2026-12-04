@@ -60,10 +60,14 @@ subtitle: "Follow us on multiple platforms for the latest news on what’s happe
   margin: 40px 0 8px;
 }
 .resource-page .cwu-find__text h2 { margin-top: 0; }
+/* Cropped 10% shorter, 5% off top and bottom (Liz, 2026-12-04):
+   360px tall becomes 324px. */
 .resource-page .cwu-find__photo {
   display: block;
   width: 239px;
-  height: auto;
+  height: 324px;
+  object-fit: cover;
+  object-position: 50% 50%;
   margin: 0;
 }
 .resource-page .cwu-logos {
@@ -101,9 +105,29 @@ subtitle: "Follow us on multiple platforms for the latest news on what’s happe
 @media (max-width: 860px) {
   .resource-page .cwu-columns { grid-template-columns: 1fr; gap: 24px; }
 }
+/* Phones: the photo becomes the backdrop of the logo list, and each logo
+   sits on a frosted white tile so it reads against the orange. */
 @media (max-width: 620px) {
   .resource-page .cwu-find { grid-template-columns: 1fr; }
-  .resource-page .cwu-find__photo { order: 2; width: 60%; margin: 16px auto 0; }
+  .resource-page .cwu-find__photo { display: none; }
+  .resource-page .cwu-logos {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 28px 16px;
+    border-radius: 8px;
+    background: url("../../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg") center 55% / cover no-repeat;
+  }
+  .resource-page .cwu-logos a {
+    height: 56px;
+    padding: 0 14px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+  }
+  .resource-page .cwu-logos a:hover,
+  .resource-page .cwu-logos a:focus-visible { background: #fff; }
 }
 </style>
 

@@ -63,8 +63,8 @@ subtitle: "IQSS scientific programs focus on areas of inquiry that are of partic
 
 <div class="card-grid card-grid--logos">
 <div class="card">
-<img src="../images/sp-higher-ed.png" alt="Council on Academic Freedom at Harvard logo" />
-<h3>Program on Higher Education Research</h3>
+<a class="card-logo" href="{{< relref "program-higher-education-research" >}}"><img src="../images/sp-higher-ed.png" alt="Council on Academic Freedom at Harvard logo" /></a>
+<h3><a href="{{< relref "program-higher-education-research" >}}">Program on Higher Education Research</a></h3>
 <p>Supports rigorous research on academic freedom and higher education. Home to the Council on Academic Freedom at Harvard, a group of 200+ Harvard faculty promoting civil discourse and viewpoint diversity.</p>
 </div>
 <div class="card">

@@ -4,6 +4,11 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/program-higher-education-research
 title: Program on Higher Education Research
+# Retired 2026-12-04 (Liz): replaced by content/program-higher-education-research.md,
+# which takes over this address. Copy in iqss-archive/2026-12-04-program-higher-education-research.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Program on Higher Education Research" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

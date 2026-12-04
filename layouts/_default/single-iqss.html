@@ -31,6 +31,24 @@
     border-radius: 8px;
 }
 
+/* An opt-in navy band, in the site's navy rather than the orange gradient,
+   and half as deep: the 40px here and the inner container's 32px both halve,
+   so 72px of padding above and below the title becomes 36px. Carried by a
+   page adding hwp-page-title--navy to its band; everything without the class
+   is unchanged. Added for DSS's Request help page (Liz, 2026-12-04). The
+   .original-iqss-content prefix is needed because these bands also carry
+   hwp-bg-light-base, whose rule sits further down and would otherwise win. */
+.original-iqss-content .hwp-page-title--navy {
+    background: var(--accent-dark-vibrant);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.original-iqss-content .hwp-page-title--navy .hwp-py-32 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
 .hwp-page-title h1,
 .text-large {
     color: white;

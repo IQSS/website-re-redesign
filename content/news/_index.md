@@ -3,7 +3,7 @@ title: "News"
 date: 2026-05-28
 draft: false
 layout: "news-page"
-article_count: 340
+article_count: 339
 ---
 
 <div class="news-grid">
@@ -508,15 +508,6 @@ article_count: 340
 <div class="news-card-date">February 18, 2025</div>
 <div class="news-card-title">Call for Proposals: Dataverse Community Meeting 2025</div>
 <div class="news-card-desc">by Dataverse Staff Submission deadline: Feburary 21 March 15, 2025 The 2025 Dataverse Community Meeting will take place from June 10th–13th, 2025, at the University of North Carolina at Chapel Hill, hosted at the University of North Carolina at Chapel...</div>
-</div>
-</a>
-
-<a href="cga-welcomes-dr-rachel-franklin-executive-director/" class="news-card" aria-label="CGA Welcomes New Executive Director Dr. Rachel Franklin — February 10, 2025">
-<div class="news-card-image"><img src="../images/live/rachel-franklin_2025sq.jpeg" alt="Rachel Franklin" /></div>
-<div class="news-card-body">
-<div class="news-card-date">February 10, 2025</div>
-<div class="news-card-title">CGA Welcomes New Executive Director Dr. Rachel Franklin</div>
-<div class="news-card-desc">Beginning on March 3, 2025, geographer Dr. Rachel Franklin will join the Center for Geographic Analysis (CGA), part of the Institute for Quantitative Social Science (IQSS) at Harvard University, in the role of Executive Director. In her new role, Franklin...</div>
 </div>
 </a>
 

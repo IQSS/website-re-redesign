@@ -1,0 +1,39 @@
+{{- /*
+  "Find us on" logo row for Connect with Us (Liz, 2026-12-04): each
+  platform's official logo with its wordmark, in live's order.
+
+  Files in static/images/social/, all from the platforms' own brand packs
+  (Liz's downloads, 2026-12-04), trimmed to the logo itself and resized:
+    LinkedIn  -- linkedin-logo.zip, LI-Logo.png (brand.linkedin.com)
+    Threads   -- Threads Brand Resource Center, logo + wordmark, black (SVG)
+    Bluesky   -- Bluesky_Logo_with_wordmark.png (Bluesky media kit)
+    GitHub    -- GitHub_Logos.zip, GitHub_Lockup_Dark.svg (github.com/logos)
+    YouTube   -- youtube-logo.zip, full colour almost-black, digital
+  No wordmark exists for two of them, so they use the official mark alone:
+    Facebook  -- Meta's asset pack holds only the "f" logo
+                 (Facebook_Logo_Primary.png); Meta publishes no wordmark.
+    X         -- x-logo.zip, logo-black.png; X's logo is the mark alone
+                 (the pack's SVG is the white version, for dark grounds).
+
+  URLs: live's list has three broken links -- "Facebook", "Twitter" and
+  "YouTube" pasted onto the end of the address -- so these use the working
+  addresses the site footer uses. X is named "X (formerly Twitter)" as in
+  the footer, for the reason given there.
+
+  h = display height in px; the two marks are set taller than the
+  wordmarks so all seven read at a similar weight.
+*/ -}}
+{{- $links := slice
+  (dict "name" "LinkedIn" "img" "linkedin-wordmark.png" "h" 30 "url" "https://www.linkedin.com/company/2733836/")
+  (dict "name" "Facebook" "img" "facebook-logo.png" "h" 40 "url" "https://www.facebook.com/iqssharvard")
+  (dict "name" "Threads" "img" "threads-wordmark.svg" "h" 32 "url" "https://www.threads.net/@harvardiqss")
+  (dict "name" "Bluesky" "img" "bluesky-wordmark.png" "h" 32 "url" "https://bsky.app/profile/iqss.bsky.social")
+  (dict "name" "X (formerly Twitter)" "img" "x-logo.png" "h" 34 "url" "https://twitter.com/IQSS")
+  (dict "name" "GitHub" "img" "github-wordmark.svg" "h" 34 "url" "https://github.com/IQSS")
+  (dict "name" "YouTube" "img" "youtube-wordmark.png" "h" 30 "url" "https://www.youtube.com/@iqssatharvarduniversity8672")
+-}}
+<ul class="cwu-logos">
+{{- range $links }}
+  <li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .name }}"><img src="{{ printf "images/social/%s" .img | absURL }}" alt="{{ .name }}" style="height: {{ .h }}px;"><span class="sr-only"> (opens in new tab)</span></a></li>
+{{- end }}
+</ul>

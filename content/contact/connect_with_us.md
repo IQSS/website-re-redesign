@@ -1,121 +1,130 @@
 ---
+title: Connect with Us
 date: '2026-05-26 13:37:16'
+lastmod: 2026-12-04
 draft: false
 section: contact
+layout: "resource-page"
 source_url: https://www.iq.harvard.edu/connect-with-us
-title: Connect with Us
+# Liz's photo of the Quantina (2026-12-04). The previous banner,
+# images/live/harvard-iqss/files/discussion-3.jpg, stays in the repo; the
+# raw May scrape of this page is in iqss-archive/2026-12-04-connect-with-us.
+hero_image: "images/connect-hero-2026-12.jpg"
+hero_image_alt: "people talking at tables"
+subtitle: "Follow us on multiple platforms for the latest news on what’s happening at IQSS."
 ---
 
-<main aria-label="Connect with Us" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">
-<div class="layout-content">
-<div>
-<div class="hidden" data-drupal-messages-fallback=""></div>
-<article class="node node--type-hwp-page node--view-mode-full" lang="en">
-<div class="hwp-page-title hwp-bg-light-base">
-<div class="hwp-container hwp-container-px hwp-py-32">
-<h1 class="text-large" id="page-title">
-<span>Connect with Us</span>
-</h1>
-</div>
-</div>
-<div class="hwp-content-top">
-<div class="hwp-hero hwp-hero--split-horizontal hwp-hero--medium hwp-hero--static" data-component-name="hwp-hero">
-<div class="hwp-hero__slides js-hwp-hero-slider-trigger">
-<div class="hwp-hero__slide">
-<div class="hwp-hero__slides-wrapper">
-<div class="hwp-hero__content hwp-bg-light-base hwp-hero__content--center">
-<h2 class="hwp-hero__title hwp-order-2 h1" id="">
-    Join the conversation
-  </h2>
-<div class="hwp-hero__description hwp-order-3 hwp-text-block">
-<div class="hwp-text-block field field--name-field-hwp-body field--type-text-long field--label-hidden"><p>Follow us on multiple platforms for the latest news on what’s happening at IQSS.</p></div>
-</div>
-<div class="hwp-hero__buttons hwp-order-4">
-</div>
-</div>
-<div class="hwp-hero__media hwp-bg-light-base">
-<div class="hwp-media hwp-media--28-10-medium-hero">
-<div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
-<source height="685" media="all and (min-width: 1440px)" srcset="../../images/live/harvard-iqss/files/discussion-3.jpg" type="image/jpeg" width="1920"/>
-<source height="510" media="all and (min-width: 1024px)" srcset="../../images/live/harvard-iqss/files/discussion-3.jpg" type="image/jpeg" width="1440"/>
-<source height="365" media="all and (min-width: 768px)" srcset="../../images/live/harvard-iqss/files/discussion-3.jpg" type="image/jpeg" width="1024"/>
-<source height="275" media="all and (min-width: 480px)" srcset="../../images/live/harvard-iqss/files/discussion-3.jpg" type="image/jpeg" width="768"/>
-<source height="270" media="all and (min-width: 0)" srcset="../../images/live/harvard-iqss/files/discussion-3.jpg" type="image/jpeg" width="480"/>
-<img alt="faculty discussion" height="685" loading="eager" src="../../images/live/harvard-iqss/files/discussion-3.jpg" width="1920"/>
-</picture>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="hwp-container hwp-w-full hwp-py-32 lg:hwp-py-64">
-<div class="hwp-flex hwp-flex-col hwp-flex-1 hwp-overflow-hidden">
-<div class="hwp-additional-content">
-<div class="hwp-columns hwp-bg-light-alternative hwp-col-count-2">
-<div class="hwp-columns__wrap">
-<div class="hwp-col-item">
-<div class="hwp-column">
-<div class="field field--name-field-hwp-items field--type-entity-reference-revisions field--label-hidden">
-<div>
-<div class="hwp-section hwp-section--row-max-4 hwp-embed-section hwp-bg-transparent">
-<div class="hwp-section__items-container hwp-container">
-<div class="hwp-flex hwp-flex-col hwp-gap-32">
-<div class="hwp-embed hwp-embed--full_width-width hwp-embed--no-height hwp-embed--auto-ratio">
-<div class="hwp-embed__inner">
-<iframe height="450" src="https://mailchi.mp/iq/subscribe-to-our-newsletter" title="Subscribe to our newsletter" width="100%"></iframe>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="hwp-col-item">
-<div class="hwp-column">
-<div class="hwp-text-block field field--name-field-hwp-body field--type-text-long field--label-hidden"><div class="align-left hwp-media hwp-media--small">
-<div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
-<source height="360" media="all and (min-width: 0)" srcset="../../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg" type="image/jpeg" width="239"/>
-<img alt="cell phone under social react and chat icons" height="360" loading="eager" src="../../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg" width="239"/>
-</picture>
-</div>
-</div>
-<h4><span>Find us on:</span></h4><ul><li><a href="https://www.linkedin.com/company/2733836/">LinkedIn</a></li><li><a href="https://www.facebook.com/iqssharvardFacebook">Facebook</a></li><li><a href="https://www.threads.net/@harvardiqss">Threads</a></li><li><a href="https://bsky.app/profile/iqss.bsky.social">Bluesky</a></li><li><a href="https://twitter.com/IQSSTwitter">X (Twitter)</a></li><li><a href="https://github.com/IQSS">GitHub</a></li><li><a href="https://www.youtube.com/@iqssatharvarduniversity8672YouTube">YouTube</a></li></ul></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="hwp-content-bottom">
-<div class="hwp-section hwp-section--row-max-4 hwp-embed-section hwp-bg-light-core hwp-bg-fluid">
-<div class="hwp-bg-fluid--content">
-<div class="hwp-section-heading" data-component-name="section-heading">
-<div class="hwp-section-heading__container hwp-container">
-<h2 class="hwp-section-heading__title text-medium" id="">
-    IQSS on social media
-  </h2>
-</div>
-</div>
-<div class="hwp-section__items-container hwp-container">
-<div class="hwp-flex hwp-flex-col hwp-gap-32">
-<div class="hwp-embed hwp-embed--full_width-width hwp-embed--no-height hwp-embed--auto-ratio">
-<div class="hwp-container"> <div class="hwp-embed__inner">
-<iframe frameborder="0" height="1000" src="https://www.juicer.io/api/feeds/iqss/iframe" style="display:block;margin:0 auto;overflow:hidden;" title=".juicer" width="100%"></iframe>
-</div>
-</div></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</article>
-</div>
-</div>
-</main>
+<style>
+/* Banner: taller than the usual 350px on wide screens so the frame can hold
+   the two people in front from their heads down to the table (Liz,
+   2026-12-04). That band is about 40% of the photo's height; at 27vw the
+   banner shows that much of it at any width above ~1300px. */
+.resource-page .rp-hero,
+.resource-page .rp-hero-overlay { min-height: max(350px, 27vw); }
+.resource-page .rp-hero-image img { object-position: 50% 52%; }
+@media (max-width: 768px) {
+  .resource-page .rp-hero,
+  .resource-page .rp-hero-overlay { min-height: 250px; }
+}
 
+/* Section 1: Contact (left) and the newsletter signup (right). */
+.resource-page .cwu-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+.resource-page .cwu-map {
+  display: block;
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+.resource-page .cwu-newsletter {
+  display: block;
+  width: 100%;
+  height: 470px;
+  border: 0;
+}
+
+/* Section 2: Find us on -- heading and logos at left, photo at right with
+   its top level with the heading (Liz, 2026-12-04). */
+.resource-page .cwu-find {
+  display: grid;
+  grid-template-columns: 1fr 239px;
+  column-gap: 40px;
+  align-items: start;
+  margin: 40px 0 8px;
+}
+.resource-page .cwu-find__text h2 { margin-top: 0; }
+.resource-page .cwu-find__photo {
+  display: block;
+  width: 239px;
+  height: auto;
+  margin: 0;
+}
+.resource-page .cwu-logos {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.resource-page .cwu-logos li { margin: 0; }
+.resource-page .cwu-logos a {
+  display: flex;
+  align-items: center;
+  height: 60px;
+  padding: 0 12px;
+  border-radius: 10px;
+  transition: transform .15s ease, background-color .15s ease;
+}
+.resource-page .cwu-logos a:hover,
+.resource-page .cwu-logos a:focus-visible { background: #f2f2f2; transform: translateY(-2px); }
+.resource-page .cwu-logos img { width: auto; max-width: none; margin: 0; border-radius: 0; display: block; }
+
+/* Section 3: Juicer feed. */
+.resource-page .cwu-feed {
+  display: block;
+  width: 100%;
+  height: 1000px;
+  border: 0;
+  overflow: hidden;
+}
+
+@media (max-width: 860px) {
+  .resource-page .cwu-columns { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 620px) {
+  .resource-page .cwu-find { grid-template-columns: 1fr; }
+  .resource-page .cwu-find__photo { order: 2; width: 60%; margin: 16px auto 0; }
+}
+</style>
+
+<div class="cwu-columns">
+<div class="cwu-contact">
+<h2>Contact</h2>
+<p><strong>Institute for Quantitative Social Science</strong><br>1737 Cambridge Street<br>CGIS Knafel Building, Room 350<br>Cambridge, MA 02138<br>Phone: 617-496-2450<br>Email: <a href="mailto:gen_inquiries@iq.harvard.edu">gen_inquiries@iq.harvard.edu</a></p>
+<iframe class="cwu-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2947.4463079003212!2d-71.11542428454317!3d42.37563797918582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e37744241b934f%3A0x70603c849cad1301!2sCgis+Knafel%2C+1737+Cambridge+St%2C+Cambridge%2C+MA+02138!5e0!3m2!1sen!2sus!4v1558013584527!5m2!1sen!2sus" title="map" loading="lazy" allowfullscreen></iframe>
+</div>
+<div class="cwu-signup">
+<iframe class="cwu-newsletter" src="https://mailchi.mp/iq/subscribe-to-our-newsletter" title="Subscribe to our newsletter"></iframe>
+</div>
+</div>
+
+<div class="cwu-find">
+<div class="cwu-find__text">
+<h2>Find us on</h2>
+{{< social-logos >}}
+</div>
+<img class="cwu-find__photo" src="../../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg" alt="cell phone under social react and chat icons" width="239" height="360">
+</div>
+
+<h2>The latest posts from IQSS</h2>
+<iframe class="cwu-feed" src="https://www.juicer.io/api/feeds/iqss/iframe" title=".juicer" loading="lazy"></iframe>

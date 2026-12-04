@@ -7,12 +7,12 @@ hero_image: ""
 subtitle: "Assistant Director of Administration"
 job_title: "Assistant Director of Administration"
 email: "bobrien@iq.harvard.edu"
-photo: "images/people-bonnie-obrien.jpg"
+photo: "images/people-bonnie-obrien-2026-12.jpg"
 role: ["Administrative Support", "Leadership", "Staff"]
 role_weight: 90
 ---
 
-<img src="../../images/people-bonnie-obrien.jpg" alt="Bonnie O'Brien" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
+<img src="../../images/people-bonnie-obrien-2026-12.jpg" alt="Bonnie O'Brien" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Bonnie O'Brien
 

@@ -5,6 +5,11 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Data Science Services Workshop Materials"
+# Retired 2026-12-04 (Liz): written in May from older DSS pages; no counterpart
+# on live. Copy in iqss-archive/2026-12-04-dss-subpages.
+build:
+  render: never
+  list: never
 ---
 
 We offer a series of data analysis and programming workshop materials to members of the Harvard and MIT communities, as well as to the public. Each workshop is self-contained and can be studied at one's own pace.

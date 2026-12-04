@@ -5,6 +5,11 @@ layout: single-iqss
 section: technology
 source_url: https://www.iq.harvard.edu/computer-labs/printer-information
 title: Printing Information
+# Retired 2026-12-04 (Liz): lab page no longer wanted, though live still has it.
+# Copy in iqss-archive/2026-12-04-lab-pages.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Printing Information" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

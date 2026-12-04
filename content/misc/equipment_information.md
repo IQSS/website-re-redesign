@@ -4,6 +4,11 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/equipment-information
 title: Equipment Information
+# Retired 2026-12-04 (Liz): lab page no longer wanted, though live still has it.
+# Copy in iqss-archive/2026-12-04-lab-pages.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Equipment Information" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

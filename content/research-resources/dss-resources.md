@@ -5,6 +5,11 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Additional data science resources across IQSS and Harvard University"
+# Retired 2026-12-04 (Liz): written in May from older DSS pages; no counterpart
+# on live. Copy in iqss-archive/2026-12-04-dss-subpages.
+build:
+  render: never
+  list: never
 ---
 
 ## IQSS Resources

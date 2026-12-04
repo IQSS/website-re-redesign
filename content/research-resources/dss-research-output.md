@@ -5,6 +5,11 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Publications supported by Data Science Services"
+# Retired 2026-12-04 (Liz): written in May from older DSS pages; no counterpart
+# on live. Copy in iqss-archive/2026-12-04-dss-subpages.
+build:
+  render: never
+  list: never
 ---
 
 We are always very interested to hear about research that has been impacted by Data Science Services. If your work has benefited from our support, please let us know.

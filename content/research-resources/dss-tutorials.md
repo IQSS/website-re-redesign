@@ -5,6 +5,11 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Data Science Services Tutorials"
+# Retired 2026-12-04 (Liz): written in May from older DSS pages; no counterpart
+# on live. Copy in iqss-archive/2026-12-04-dss-subpages.
+build:
+  render: never
+  list: never
 ---
 
 ## LaTeX and Writing Tools

@@ -4,6 +4,11 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/privacy-insights
 title: The IQSS Privacy Insights Project
+# Retired 2026-12-04 (Liz): replaced by content/privacy-insights.md, which
+# takes over this address. Copy in iqss-archive/2026-12-04-privacy-insights.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="The IQSS Privacy Insights Project " aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

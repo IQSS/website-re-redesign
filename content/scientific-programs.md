@@ -73,8 +73,8 @@ subtitle: "IQSS scientific programs focus on areas of inquiry that are of partic
 <p>Creates technologies and related policies that balance privacy protection and society's need to collect and share sensitive information for many worthy purposes.</p>
 </div>
 <div class="card">
-<img src="../images/sp-privacy-insights.jpg" alt="Privacy Insights Project" />
-<h3>The Privacy Insights Project</h3>
+<a class="card-logo" href="{{< relref "privacy-insights" >}}"><img src="../images/sp-privacy-insights.jpg" alt="Privacy Insights Project" /></a>
+<h3><a href="{{< relref "privacy-insights" >}}">The Privacy Insights Project</a></h3>
 <p>Developing statistically valid differentially private systems, including OpenDP, that will also protect researchers and society.</p>
 </div>
 </div>

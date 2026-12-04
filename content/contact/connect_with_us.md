@@ -6,7 +6,11 @@ draft: false
 section: contact
 layout: "resource-page"
 source_url: https://www.iq.harvard.edu/connect-with-us
+url: /connect-with-us/
+# Short address (Liz, 2026-12-04); the file stays in content/contact/.
+# Both old addresses redirect here.
 aliases:
+  - /contact/connect_with_us/
   - /contact/contact/
 # Liz's photo of the Quantina (2026-12-04). The previous banner,
 # images/live/harvard-iqss/files/discussion-3.jpg, stays in the repo; the
@@ -118,7 +122,7 @@ subtitle: "Follow us on multiple platforms for the latest news on what’s happe
     margin-top: 12px;
     padding: 28px 16px;
     border-radius: 8px;
-    background: url("../../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg") center 55% / cover no-repeat;
+    background: url("../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg") center 55% / cover no-repeat;
   }
   .resource-page .cwu-logos a {
     height: 56px;
@@ -149,7 +153,7 @@ subtitle: "Follow us on multiple platforms for the latest news on what’s happe
 <h2>Find us on</h2>
 {{< social-logos >}}
 </div>
-<img class="cwu-find__photo" src="../../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg" alt="cell phone under social react and chat icons" width="239" height="360">
+<img class="cwu-find__photo" src="../images/live/2026-02/social-media-philip-oroni_2x3_unsplash.jpg" alt="cell phone under social react and chat icons" width="239" height="360">
 </div>
 
 <h2>The latest posts from IQSS</h2>

@@ -131,7 +131,7 @@ summaryLength = 40
 [[menu.main]]
   parent = "about"
   name = "Connect with Us"
-  url = "/contact/connect_with_us/"
+  url = "/connect-with-us/"
   weight = 16
 
 # "Contact" (/contact/contact/) removed from the menu 2026-12-04 (Liz): its

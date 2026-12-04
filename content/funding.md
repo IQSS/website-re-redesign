@@ -63,10 +63,15 @@ IQSS supports the research efforts of its affiliated faculty, graduate students 
 </div>
 </div>
 
-<img src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />
-
-## Make a Gift
-
-A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.
-
-<a href="../misc/support_us/" class="cta-button">Learn how <span aria-hidden="true">→</span></a>
+<div class="gift-band">
+<img class="gift-band__photo" src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />
+<div class="gift-band__veil">
+<div class="gift-band__content">
+<div class="gift-band__text">
+<h2>Make a Gift</h2>
+<p>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.</p>
+<p><a href="../misc/support_us/" class="cta-button">Learn how <span aria-hidden="true">→</span></a></p>
+</div>
+</div>
+</div>
+</div>

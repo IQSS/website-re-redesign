@@ -224,12 +224,15 @@ IQSS is comprised of faculty and students representing nearly every school withi
 
 Our philosophy: the more information we share, the better the social science research and the more likely it is that we will be able to fix some of the world's most complex social problems.
 
----
-
-<img src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />
-
-## Make a Gift
-
-A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.
-
-<a href="../misc/support_us/" class="cta-button">Learn how <span aria-hidden="true">→</span></a>
+<div class="gift-band">
+<img class="gift-band__photo" src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />
+<div class="gift-band__veil">
+<div class="gift-band__content">
+<div class="gift-band__text">
+<h2>Make a Gift</h2>
+<p>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.</p>
+<p><a href="../misc/support_us/" class="cta-button">Learn how <span aria-hidden="true">→</span></a></p>
+</div>
+</div>
+</div>
+</div>

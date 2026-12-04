@@ -1011,6 +1011,111 @@
     }
 }
 
+/* The "Make a Gift" band at the foot of Our Impact and Funding. Live stacks
+   the donate photograph above a pale blue panel; Liz asked on 2026-12-04 for
+   the photograph to sit behind the heading, text and button instead, so this
+   is the home page hero's arrangement rather than live's.
+
+   The shading is the home hero's too, and for the same reason (WCAG 1.4.3,
+   item C-05): a light even veil over the whole photograph, plus a soft dark
+   glow that sits behind the text block itself, so wherever the words land at
+   any width the darkness is under them and the rest of the photograph stays
+   bright. Keep the two in step if either is retuned.
+
+   overflow-x: clip on .rp-content is what lets the band reach the window
+   edges without raising a horizontal scrollbar. It clips at the viewport
+   edge, which leaves the colour bands below untouched -- their 100vmax
+   box-shadows were never visible past that edge either. */
+.rp-content {
+    overflow-x: clip;
+}
+
+.rp-content .gift-band {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    margin: 48px 0 0;
+    overflow: hidden;
+    background: var(--accent-dark-vibrant);
+}
+
+.rp-content .gift-band__photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 42%;
+    margin: 0;
+    border-radius: 0;
+}
+
+/* The wash: one even sheet of deep burnt orange over the whole photograph,
+   rather than the home hero pair of a black veil and a black glow behind the
+   text. Liz found that pair messy here and asked for an orange tint instead
+   (2026-12-04). #4A2002 is --orange-brand taken well down, so it reads as the
+   site orange in shadow and not as a brown cast. */
+.rp-content .gift-band__veil {
+    position: relative;
+    z-index: 1;
+    background: rgba(74, 32, 2, 0.55);
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    padding: 56px 0;
+}
+
+.rp-content .gift-band__content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.rp-content .gift-band__text {
+    position: relative;
+    max-width: 700px;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+/* White on the photograph, and no orange rule: a rule drawn across a
+   photograph reads as a scratch rather than as a heading. */
+.rp-content .gift-band__text h2 {
+    margin-top: 0;
+    color: #fff;
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* White explicitly, not inherited: .rp-content p sets its own #444, which
+   beats the colour on the block and left the sentence dark grey on a dark
+   photograph. */
+.rp-content .gift-band__text p {
+    color: #fff;
+}
+
+.rp-content .gift-band__text p:last-child {
+    margin-bottom: 0;
+}
+
+/* The button carries its own contrast (white on --orange-brand), so it needs
+   no shadow of its own. */
+.rp-content .gift-band__text a { text-shadow: none; }
+
+/* Narrow screens: a shallower band, and the wash deepens a little. The text
+   fills more of the width here, so more of it sits over the bright part of
+   the photograph. */
+@media (max-width: 767px) {
+    .rp-content .gift-band__veil {
+        min-height: 260px;
+        padding: 36px 0;
+        background: rgba(74, 32, 2, 0.62);
+    }
+}
+
 /* A full-width colour band (the box-shadow and clip-path widen it to the
    window edges without a horizontal scrollbar). band--navy (alias band--rapidpeer) is the
    site's navy (--accent-dark-vibrant, Liz 2026-11-30); content on it is

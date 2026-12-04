@@ -551,14 +551,30 @@
 
 /* Cards led by a logo (Scientific Programs). The 80px icon default squashed
    every logo into a square. Live frames each one 16:9 and contains it, so a
-   wide wordmark and a 3:2 logo both keep their own proportions. */
+   wide wordmark and a 3:2 logo both keep their own proportions.
+
+   The logo runs the full width of the card, flush with its top and side
+   edges, with none of the card's 25px padding around it (Liz, 2026-12-04):
+   the frame is pulled out by that padding and the card clips it back to the
+   rounded corners. Where the heading is a link the logo is wrapped in the
+   same link, so the picture is clickable too; a card whose heading is not a
+   link keeps a bare img, so both forms are styled here. */
+.rp-content .card-grid--logos .card {
+    overflow: hidden;
+}
+
+.rp-content .card-grid--logos .card > .card-logo,
+.rp-content .card-grid--logos .card > img {
+    display: block;
+    margin: -25px -25px 15px;
+}
+
 .rp-content .card-grid--logos .card img {
     display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 9;
     object-fit: contain;
-    margin: 0 0 15px;
     border-radius: 0;
 }
 

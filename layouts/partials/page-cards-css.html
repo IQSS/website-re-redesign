@@ -80,26 +80,35 @@
     overflow: hidden;
     background: #fff;
     border-bottom: 1px solid #f0f0f0;
-    padding: 14px;
+    /* No inset: the logo runs the full width of the card, flush with its top
+       and side edges (Liz, 2026-12-04). The card's overflow: hidden clips it
+       back to the rounded corners. */
+    padding: 0;
     box-sizing: border-box;
 }
 .page-cards .page-card__thumb,
 .page-cards .page-card__thumb .hwp-media,
 .page-cards .page-card__thumb .field--name-field-media-image,
+.page-cards .page-card__thumb .page-card__image-link,
 .page-cards .page-card__thumb picture {
     height: 100%;
 }
 .page-cards .page-card__thumb picture,
+.page-cards .page-card__thumb .page-card__image-link,
 .page-cards .page-card__thumb .field--name-field-media-image {
     display: flex;
     justify-content: center;
     align-items: center;
 }
+/* Where the heading is a link, the image is wrapped in the same link, so the
+   picture is clickable too (Liz, 2026-12-04). */
+.page-cards .page-card__thumb .page-card__image-link {
+    width: 100%;
+}
 .page-cards .page-card__thumb img {
     display: block;
     height: 100%;
-    width: auto;
-    max-width: 100%;
+    width: 100%;
     object-fit: contain;
     margin: 0;
     border-radius: 0;

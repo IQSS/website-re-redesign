@@ -42,10 +42,10 @@ page_cards: true
 <div class="page-card__image page-card__image--16-9">
 <div class="page-card__thumb">
 <div class="hwp-media hwp-media--1-1-small-scale">
-<div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
+<div class="field field--name-field-media-image field--type-image field--label-hidden"> <a class="page-card__image-link" href="https://dataverse.org/"><picture>
 <source height="240" media="all and (min-width: 0)" srcset="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" type="image/jpeg" width="360"/>
 <img alt="The Dataverse Project with 3-circle logo" height="240" loading="eager" src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" width="360"/>
-</picture>
+</picture></a>
 </div>
 </div>
 </div>
@@ -60,10 +60,10 @@ page_cards: true
 <div class="page-card__image page-card__image--16-9">
 <div class="page-card__thumb">
 <div class="hwp-media hwp-media--1-1-small-scale">
-<div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
+<div class="field field--name-field-media-image field--type-image field--label-hidden"> <a class="page-card__image-link" href="https://rapidpeer.iq.harvard.edu"><picture>
 <source height="92" media="all and (min-width: 0)" srcset="../images/live/2026-08/rapidpeer-logo-1920.png" type="image/png" width="360"/>
 <img alt="rapidPeer" height="92" loading="eager" src="../images/live/2026-08/rapidpeer-logo-1920.png" width="360"/>
-</picture>
+</picture></a>
 </div>
 </div>
 </div>
@@ -78,10 +78,10 @@ page_cards: true
 <div class="page-card__image page-card__image--16-9">
 <div class="page-card__thumb">
 <div class="hwp-media hwp-media--1-1-small-scale">
-<div class="field field--name-field-media-image field--type-image field--label-hidden"> <picture>
+<div class="field field--name-field-media-image field--type-image field--label-hidden"> <a class="page-card__image-link" href="https://opendp.org/"><picture>
 <source height="240" media="all and (min-width: 0)" srcset="../images/live/harvard-iqss/files/opendp_logo_draft4_600x400.jpg" type="image/jpeg" width="360"/>
 <img alt="OpenDP logo" height="240" loading="eager" src="../images/live/harvard-iqss/files/opendp_logo_draft4_600x400.jpg" width="360"/>
-</picture>
+</picture></a>
 </div>
 </div>
 </div>

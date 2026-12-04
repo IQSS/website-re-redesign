@@ -1021,7 +1021,9 @@
                     <a href="{{ "become-an-affiliate/" | relURL }}">Become an Affiliate</a>
                     <a href="{{ "contact/connect_with_us/" | relURL }}">Connect with Us</a>
                     <a href="{{ "opportunities/" | relURL }}">Job Opportunities</a>
-                    <a href="{{ "contact/contact/" | relURL }}">Contact</a>
+                    {{/* Contact is out of the footer as well as the menu (Liz,
+                         2026-12-04): its content is on Connect with Us, linked
+                         above, and /contact/contact/ redirects there. */}}
                 </div>
                 <div class="footer-section">
                     <h4><a href="{{ "programs-products/" | relURL }}">Programs &amp; Products</a></h4>

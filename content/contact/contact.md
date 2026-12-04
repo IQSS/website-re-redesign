@@ -4,6 +4,12 @@ draft: false
 section: contact
 source_url: https://www.iq.harvard.edu/contact
 title: Contact
+# Retired 2026-12-04 (Liz): the address and map now open Connect with Us,
+# which carries an alias so this URL redirects there.
+# Copy in iqss-archive/2026-12-04-contact-page.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Contact" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

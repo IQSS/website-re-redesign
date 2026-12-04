@@ -6,6 +6,8 @@ draft: false
 section: contact
 layout: "resource-page"
 source_url: https://www.iq.harvard.edu/connect-with-us
+aliases:
+  - /contact/contact/
 # Liz's photo of the Quantina (2026-12-04). The previous banner,
 # images/live/harvard-iqss/files/discussion-3.jpg, stays in the repo; the
 # raw May scrape of this page is in iqss-archive/2026-12-04-connect-with-us.

@@ -54,4 +54,4 @@ subtitle: "Have a question? Follow the links below to information on popular que
 </div>
 
 <h2>Still Need Help?</h2>
-<p class="button-row"><a class="button" href="{{< relref "contact/contact" >}}">Contact Us</a></p>
+<p class="button-row"><a class="button" href="{{< relref "contact/connect_with_us" >}}">Contact Us</a></p>

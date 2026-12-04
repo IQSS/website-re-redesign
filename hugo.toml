@@ -134,11 +134,8 @@ summaryLength = 40
   url = "/contact/connect_with_us/"
   weight = 16
 
-[[menu.main]]
-  parent = "about"
-  name = "Contact"
-  url = "/contact/contact/"
-  weight = 17
+# "Contact" (/contact/contact/) removed from the menu 2026-12-04 (Liz): its
+# address and map now open Connect with Us, and the old URL redirects there.
 
 # ── Programs & Products ──
 [[menu.main]]

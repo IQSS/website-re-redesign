@@ -4,8 +4,8 @@ date: 2026-05-28
 lastmod: 2026-12-04
 draft: false
 layout: "resource-page"
-hero_image: "images/affiliates.jpg"
-hero_image_alt: "iqss affiliates"
+hero_image: "images/Become%20an%20affiliate%20hero%20-%20IQSS2026-3533.jpg"
+hero_image_alt: "An IQSS mug holding IQSS pens on a table"
 source_url: https://www.iq.harvard.edu/become-an-affiliate
 ---
 

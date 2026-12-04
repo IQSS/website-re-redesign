@@ -62,7 +62,7 @@ IQSS welcomes requests from scholars who participate in the life of the Institut
 - Must have a bachelor's degree
 - Existing and ongoing collaborative relationship with a current Harvard-appointed IQSS Faculty Affiliate
 
-**How to Apply** — send to Bonnie O'Brien ([bobrien@iq.harvard.edu](mailto:bobrien@iq.harvard.edu)), Director of HR:
+**How to Apply** — send to Bonnie O'Brien ([bobrien@iq.harvard.edu](mailto:bobrien@iq.harvard.edu)), Assistant Director of Administration:
 - Request for affiliation written by and sent directly from an IQSS-affiliated Harvard Faculty Member
 - Proof of Bachelor's degree
 - Current CV
@@ -76,7 +76,7 @@ IQSS welcomes requests from scholars who participate in the life of the Institut
 - Must hold an appointment at another institution
 - Wish to spend time collaborating with Harvard colleagues while on leave
 
-**How to Apply** — send to Bonnie O'Brien ([bobrien@iq.harvard.edu](mailto:bobrien@iq.harvard.edu)), Director of HR:
+**How to Apply** — send to Bonnie O'Brien ([bobrien@iq.harvard.edu](mailto:bobrien@iq.harvard.edu)), Assistant Director of Administration:
 - Letter of support from Harvard-appointed IQSS Faculty Affiliate indicating benefit to the Faculty Affiliate and Harvard Community
 - Letter from home institution confirming current, active appointment and leave status
 {{< /accordion >}}
@@ -84,7 +84,7 @@ IQSS welcomes requests from scholars who participate in the life of the Institut
 {{< accordion title="Associates" >}}
 Unpaid affiliation with the Faculty of Arts and Sciences for individuals whose credentials and interests align with a specific institutional objective.
 
-**How to Apply** — send to Bonnie O'Brien ([bobrien@iq.harvard.edu](mailto:bobrien@iq.harvard.edu)), Director of HR:
+**How to Apply** — send to Bonnie O'Brien ([bobrien@iq.harvard.edu](mailto:bobrien@iq.harvard.edu)), Assistant Director of Administration:
 - Request for affiliation written by and sent directly from an IQSS-affiliated Harvard faculty member
 - Current CV
 - Research statement indicating project or collaborations while at Harvard

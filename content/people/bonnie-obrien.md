@@ -4,8 +4,8 @@ date: 2026-05-28
 draft: false
 layout: "resource-page"
 hero_image: ""
-subtitle: "Director of Human Resources"
-job_title: "Director of Human Resources"
+subtitle: "Assistant Director of Administration"
+job_title: "Assistant Director of Administration"
 email: "bobrien@iq.harvard.edu"
 photo: "images/people-bonnie-obrien.jpg"
 role: ["Administrative Support", "Leadership", "Staff"]
@@ -16,7 +16,7 @@ role_weight: 90
 
 ## Bonnie O'Brien
 
-**Director of Human Resources**
+**Assistant Director of Administration**
 
 {{< profile-links >}}
 

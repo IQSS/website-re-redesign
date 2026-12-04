@@ -44,12 +44,39 @@ source_url: https://www.iq.harvard.edu/data-science-services
   outline: 3px solid var(--accent-dark-vibrant);
   outline-offset: 2px;
 }
-.resource-page .dss-term-chevron {
-  display: inline-block;
-  font-size: 0.8em;
-  transition: transform .2s ease;
+/* A large chevron centred at the foot of each card (Liz, 2026-12-04): it
+   points down while the card's terms are closed and flips up when open.
+   The cards are flex columns so every chevron sits on the same line.
+   Shown only once the script is running, since without it the cards do
+   not open anything. */
+.resource-page .dss-terms-cards .card { display: flex; flex-direction: column; }
+.resource-page .dss-card-arrow { display: none; }
+.resource-page .dss-terms-cards.is-ready .dss-card-arrow {
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: auto auto 0;
+  padding-top: 18px;
+  box-sizing: content-box;
+  position: relative;
 }
-.resource-page .dss-term-toggle[aria-expanded="true"] .dss-term-chevron { transform: rotate(180deg); }
+.resource-page .dss-terms-cards.is-ready .dss-card-arrow::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  width: 14px;
+  height: 14px;
+  border-right: 3px solid var(--accent-dark-vibrant);
+  border-bottom: 3px solid var(--accent-dark-vibrant);
+  transform: rotate(45deg);
+  transition: transform .2s ease, bottom .2s ease;
+}
+.resource-page .dss-terms-cards .card.is-open .dss-card-arrow::before {
+  bottom: -2px;
+  transform: rotate(-135deg);
+}
+.resource-page .dss-terms-cards .card:hover .dss-card-arrow::before { border-color: var(--orange-brand); }
 .resource-page .dss-terms-cards .card a { position: relative; z-index: 1; }
 .resource-page .dss-terms-cards .card.is-open {
   border-color: var(--accent-dark-vibrant);
@@ -75,7 +102,7 @@ source_url: https://www.iq.harvard.edu/data-science-services
 @keyframes dss-term-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   .resource-page .dss-terms.is-ready .dss-term { animation: none; }
-  .resource-page .dss-term-chevron { transition: none; }
+  .resource-page .dss-card-arrow::before { transition: none; }
 }
 </style>
 
@@ -83,23 +110,27 @@ source_url: https://www.iq.harvard.edu/data-science-services
 <div class="card-grid card-grid--four dss-terms-cards">
 <div class="card">
 <img src="../../images/landing-service-1-consulting.png" alt="stylized lightbulb icon" />
-<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-consulting">Consulting <span class="dss-term-chevron" aria-hidden="true">▾</span></button></h3>
+<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-consulting">Consulting</button></h3>
 <p>Advice on a research problem: study design, data, code, models, results, and working with AI agents. Free for up to three hours per publication.</p>
+<span class="dss-card-arrow" aria-hidden="true"></span>
 </div>
 <div class="card">
 <img src="../../images/landing-service-2-collaboration.png" alt="doubled-up person icon" />
-<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-collaboration">Collaboration <span class="dss-term-chevron" aria-hidden="true">▾</span></button></h3>
+<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-collaboration">Collaboration</button></h3>
 <p>A data science specialist joins your project for as long as it takes and co-authors the output. $150 an hour.</p>
+<span class="dss-card-arrow" aria-hidden="true"></span>
 </div>
 <div class="card">
 <img src="../../images/landing-service-3-tool-building.png" alt="shipping box icon" />
-<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-tools">Analytical tool building <span class="dss-term-chevron" aria-hidden="true">▾</span></button></h3>
+<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-tools">Analytical tool building</button></h3>
 <p>We turn your method or analysis pipeline into documented R code, released as open source. Free for Harvard, except a flat $1,000 for HMS and MIT affiliates.</p>
+<span class="dss-card-arrow" aria-hidden="true"></span>
 </div>
 <div class="card">
 <img src="../../images/landing-service-4-training.png" alt="Training" />
-<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-training">Training <span class="dss-term-chevron" aria-hidden="true">▾</span></button></h3>
+<h3><button type="button" class="dss-term-toggle" aria-expanded="false" aria-controls="dss-term-training">Training</button></h3>
 <p>Self-paced materials from our workshops in R, Python, and Stata, and beginner's guides to the tools around them. Live workshops return in 2027. Free. <a href="https://iqss.github.io/dss-training">Training materials →</a></p>
+<span class="dss-card-arrow" aria-hidden="true"></span>
 </div>
 </div>
 
@@ -139,6 +170,7 @@ source_url: https://www.iq.harvard.edu/data-science-services
   // pair or the second pair when the cards sit two by two on phones.
   grid.appendChild(drawer);
   drawer.classList.add('is-ready');
+  grid.classList.add('is-ready');
   cards.forEach(function (c, i) { c.style.order = i * 2; });
   var openIndex = -1;
   function place() {

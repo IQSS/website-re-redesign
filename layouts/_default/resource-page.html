@@ -714,6 +714,50 @@
         margin: 0 0 20px;
     }
 }
+/* Pieces live shows around the article body, rebuilt from its page
+   components (2026-12-04): the lede above the date, call-to-action blocks,
+   link cards, photo galleries with captions, and file attachments. */
+.rp-article__body img { max-width: 100%; height: auto; }
+.rp-content .hwp-media.align-center { margin: 24px auto; text-align: center; }
+.rp-content .hwp-media.align-center img { display: inline-block; }
+.rp-article__body .rp-lede { font-size: 21px; line-height: 1.5; margin-bottom: 20px; }
+.rp-article__body .rp-lede p { font-size: inherit; }
+.rp-article__body figure { margin: 24px 0; }
+.rp-article__body figcaption { font-size: 15px; line-height: 1.45; color: #555; margin-top: 8px; }
+.rp-article__body .rp-extra { clear: both; margin-top: 32px; }
+.rp-article__body .rp-cta {
+    clear: both;
+    margin: 40px 0 8px;
+    padding: 28px 32px;
+    background: #f4f4f4;
+    border-left: 4px solid var(--orange-brand);
+}
+.rp-article__body .rp-cta h2,
+.rp-article__body .rp-cta h3 { margin: 0 0 10px; font-size: 24px; }
+.rp-article__body .rp-cta__links { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.rp-article__body .rp-cta__button {
+    display: inline-block;
+    padding: 10px 22px;
+    background: var(--orange-brand);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+.rp-article__body .rp-cta__button:hover { background: #B8460A; color: #fff; }
+.rp-article__body .rp-cta__link { font-weight: 600; }
+.rp-article__body .rp-cards-block { clear: both; margin-top: 40px; }
+.rp-article__body .rp-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.rp-article__body .rp-card { display: block; text-decoration: none; color: inherit; background: #f4f4f4; }
+.rp-article__body .rp-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin: 0; }
+.rp-article__body .rp-card__title { display: block; padding: 14px 16px; font-weight: 600; text-align: center; }
+.rp-article__body .rp-card:hover .rp-card__title { text-decoration: underline; }
+.rp-article__body .rp-gallery { clear: both; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+.rp-article__body .rp-gallery figure { margin: 0; }
+.rp-article__body .rp-gallery img { display: block; width: 100%; }
+.rp-article__body .rp-files { clear: both; margin-top: 32px; }
+.rp-article__body .rp-files ul { list-style: none; padding: 0; }
+.rp-article__body .rp-files li { margin: 0 0 8px; }
+.rp-lead__caption { font-size: 14px; color: #555; margin: 8px 0 0; }
 
 /* App-store badges side by side, as live shows them (Reserve Desk Space). */
 .rp-content .app-badges {

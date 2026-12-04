@@ -1,0 +1,16 @@
+---
+title: "Eleni Castro Shares News from the Dataverse Network"
+date: 2014-04-04
+draft: false
+layout: "resource-page"
+hero_image: ""
+subtitle: "April 04, 2014"
+source_url: https://www.iq.harvard.edu/news/eleni-castro-shares-news-dataverse-network
+news_article: true
+lead_image: "images/live/screen_shot_2013-05-17_at_4.31.29_pm_0.png"
+lead_image_alt: "screen_shot_2013-05-17_at_4.31.29_pm_0."
+latest_news: true
+---
+
+<p class="rp-dateline">April 04, 2014</p>
+<p>	IQSS Research Coordinator Eleni Castro and her colleagues on the Dataverse Network (DVN) team, <span>fresh off the launch of the Open Journal Systems project, are looking forward to the upcoming release of the new Dataverse.</span></p><p>	At the <a href="http://www.dcc.ac.uk/events/idcc14">9th International Digital Curation Conference in February</a>, <a href="https://www.iq.harvard.edu/people/eleni-castro">Eleni Castro</a> and Alex Garnett (Simon Fraser University) presented on the Sloan-funded Public Knowledge Project (PKP)-Dataverse Integration Project. Castro and Garnett demonstrated PKP's Open Journal Systems' (OJS) new Dataverse plugin that will allow authors to automatically deposit datasets and other supplementary files to Dataverse (via DVN's new Data Deposit API) when they submit a corresponding journal article in OJS. This is a reference implementation with code and documentation openly available for other repositories and journal systems to help make data sharing, citation and preservation an intrinsic and seamless part of the scholarly publication process. More information on the PKP-Dataverse collaborative project can be found at the <a href="http://projects.iq.harvard.edu/ojs-dvn">project website</a>.</p><p>	The Harvard Dataverse Network itself will also see changes in the coming months—the DVN team at IQSS is working toward the launch of Dataverse 4.0, scheduled for June 2014. Based on multiple rounds of usability testing, Castro explains, features to look forward to in the new version include:</p><ul>	<li>		Major user interface redesign with simpler workflows	</li>	<li>		Improved browse/search features	</li>	<li>		Expanded metadata to help improve discovery of datasets in social sciences and other disciplines (expanding to Biomedical and Astrophysics)	</li>	<li>		New interactive data exploration/analysis tool	</li>	<li>		Redesigned "My Account" page with "data related to you" and notifications	</li>	<li>		Tabular files support expanded to the processing of Excel and CSV files	</li>	<li>		Simplified branding for a dataverse, plus widgets to embed in any website	</li></ul><p>	Castro's work on the Dataverse 4.0 release includes coordinating, planning and implementing metadata expansion. She is currently consulting with over 12 different groups within and outside of the Harvard community, in order to gain a better perspective of the needs of different researchers and other stakeholders when they deposit and discover datasets in Dataverse.</p><p>	If you are interested in details about Dataverse 4.0 and the DVN team's many other projects, please visit the <a href="https://www.iq.harvard.edu/thedata.org/blog">Dataverse Network blog</a> for details. More information will be made available in the weeks to come.</p>

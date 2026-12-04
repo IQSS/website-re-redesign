@@ -1,19 +1,20 @@
 ---
-title: "IQSS Data Science Hosts First Dataverse Community Meeting"
-date: 2026-05-28
+title: "IQSS Data Science Hosts First Annual Dataverse Community Meeting"
+date: 2015-07-10
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 10, 2015"
 news_article: true
-lead_image: 'images/live/dataverse_project_logo_square.png'
-lead_image_alt: 'dataverse_project_logo2_1_02'
+lead_image: "images/live/dataverse_project_logo_square.png"
+lead_image_alt: "dataverse_project_logo2_1_02"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/iqss-data-science-hosts-first-annual-dataverse-community-meeting
 ---
+
 <p class="rp-dateline">July 10, 2015</p>
-
-IQSS Data Science Services hosted the inaugural Dataverse Community Meeting, bringing together repository administrators, developers, and data professionals from institutions worldwide for the first gathering centered on the Dataverse platform. This historic event marked an important milestone in the evolution of Dataverse from a Harvard project into a global open-source community, creating opportunities for knowledge sharing, collaborative problem-solving, and collective planning for the platform's future development.
-
-The first Dataverse Community Meeting featured presentations about repository implementations, technical workshops, discussions of data curation challenges, and planning sessions for future software development. Attendees shared experiences managing Dataverse repositories in diverse institutional contexts, from small university libraries to large international collaborations. The gathering enabled face-to-face connections among people who had primarily interacted through online channels, strengthening relationships and building the sense of community essential for successful open-source projects.
-
-This inaugural meeting established what has become an essential annual tradition for the Dataverse ecosystem. The success of the first gathering demonstrated strong interest in a community-driven approach to developing and sustaining research data repository infrastructure. The meeting model—combining technical content, case studies, and community building—has continued through subsequent years as the Dataverse community has grown. The 2015 event in Cambridge laid the foundation for an international network of institutions committed to collaborative development of open-source tools for research data management and sharing.
+<p>The first annual Dataverse Community Meeting June 9-11th was a success thanks to you, the Dataverse Community! Thank you to all who attended the meeting, presented, and participated in breakout sessions each afternoon.</p><p>All presentations have been posted to the Dataverse Community Meeting website and can be found by visiting the <a href="http://projects.iq.harvard.edu/dataverse-community-meeting/vocab/speakers">Speakers page</a>, the <a href="http://projects.iq.harvard.edu/dataverse-community-meeting/agenda">Agenda page</a>, or viewing them all directly on <a href="http://www.slideshare.net/datascienceiqss/presentations">Slideshare</a>. Pictures from the event have also been posted and can be seen here.</p><p>Have feedback on the Dataverse Community Meeting? Submit it to us by filling out the post <a href="https://harvard.az1.qualtrics.com/jfe/form/SV_6S7xZNmO6EbhfuJ">Dataverse Community Meeting survey</a>.</p><p>See you at the next Dataverse Community Meeting!</p><div class="hwp-media hwp-media--full-width">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">  <img src="../../images/live/harvard-iqss/files/20150611_125239_dataversecommunitymeeting2015-1800.jpg" width="1000" height="665" alt="20150611_125239_dataversecommunitymeeting2015-1800">
+</div>
+</div>
+<p><em>Originally posted in the </em><a href="http://datascience.iq.harvard.edu/blog"><em>IQSS Data Science Blog</em></a><em>.&nbsp;</em></p>

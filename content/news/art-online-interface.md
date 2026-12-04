@@ -1,58 +1,22 @@
 ---
 title: "The art of the online interface"
-date: 2026-05-28
+date: 2026-02-02
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "February 02, 2026"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/sid_logo.png'
-lead_image_alt: 'Sid Research Computing'
+lead_image_alt: "Sid Research Computing"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/2026/02/art-online-interface
 ---
 
-
-<p class="rp-byline"><em>By Colleen Walsh</em></p>
-
-<p class="rp-dateline">February 02, 2026</p>
-
-**New desktop application streamlines connection between IQSS's Dataverse and Sid**
-
-A new application called LOOP, developed at Harvard's Institute for Quantitative Social Science (IQSS), aims to simplify the workflow for researchers who want to analyze data from the Harvard Dataverse using Sid—Harvard's version of the open-source Open OnDemand dashboard that connects scholars with supercomputers.
-
-Len Wisniewski, senior director of research computing at IQSS, leads the Sid team that co-designed the LOOP application with the Dataverse team. The software targets researchers across disciplines—from political science to psychology to the physical sciences.
-
-"By simplifying the process of sharing files between Dataverse and research computing systems, researchers can then spend more time focusing on their research," Wisniewski explained. He noted that requiring extra steps to access data creates friction that discourages researchers from leveraging data sharing on Dataverse.
-
-Wisniewski described how researchers often say they are doing one task and want to move to another, but face the burden of learning an entirely separate process to access data. The goal in developing LOOP is to meet basic user requirements while avoiding unnecessary technical tasks.
-
-## The Problem LOOP Solves
-
-Previously, researchers wanting to study trends or evaluate data hosted on the Harvard Dataverse repository needed to:
-
-1. Download data onto their computers
-2. Upload it to the FASRC clusters to run analysis
-3. Download results from Sid back to their computers
-4. Upload findings back into Dataverse
-
-This four-step process required time, patience, and familiarity with both systems.
-
-## The New Workflow
-
-With LOOP, accessed via a drop-down menu from Sid, scholars can seamlessly move files between Dataverse and Sid directly from laptops, phones, desktops, tablets, or potentially even their Teslas.
-
-"That's the idea, ubiquitous computing," Wisniewski said. "You could do all your research work anytime, anywhere, even from your car while driving across the desert, as long as you have an internet connection."
-
-Wisniewski calls the single dashboard of Open OnDemand (Sid) "the holy grail of high-performance computing." High-performance computing has traditionally required users to deeply understand the complex underlying subsystems of supercomputers.
-
-"Researchers will now have this single place where they do all their research, and when they're done they can just go home," he said, rather than choreographing applications and data among multiple environments.
-
-## Beta Testing
-
-Currently in its beta phase, Wisniewski and his team are seeking volunteers to test LOOP. "We'll immediately benefit from more user experience research," he said, hoping to assess the application's usefulness and ease of use with early adopters and identify additional features users might want.
-
----
-
-*Sid is named in memory of Sidney Verba, a political science professor known for research on democratic participation and political inequality, and for his efforts unifying Harvard University Libraries and digitizing parts of their online catalogue for open access.*
-
-*The Dataverse Project was founded by IQSS Director Gary King in 2006. Its software platform provides preservation and archival infrastructure, allowing researchers to share, control, and receive recognition for their data through a web browser interface.*
+<div class="rp-lede"><p><span><strong>New desktop application streamlines connection between IQSS’s Dataverse and Sid</strong></span></p></div>
+<p class="rp-byline"><em><span>By Colleen Walsh</span></em></p><p class="rp-dateline">February 02, 2026</p><a href="https://www.iq.harvard.edu/node/1438154"><div class="align-right hwp-media hwp-media--small">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Sid Research Computing" width="360" height="201" src="../../images/live/harvard-iqss/files/sid_logo-250x250.png">
+</div>
+</div>
+</a><p><span>Life will soon be easier for researchers eager to analyze information from the Harvard Dataverse by harnessing the power of Sid, Harvard’s version of the open-source Open OnDemand dashboard that connects scholars with supercomputers, thanks to the new LOOP application being developed at Harvard’s Institute for Quantitative Social Science (IQSS).</span></p><p><a href="../../people/len-wisniewski/" title="Len Wisniewski"><span>Len Wisniewski</span></a><span>, senior director of research computing&nbsp;at IQSS, leads the </span><a href="https://www.iq.harvard.edu/roadmap-sid" title="Roadmap: Sid &amp; IQSS Research Computing "><span>Sid team</span></a><span> that co-designed the </span><a href="https://iqss.github.io/ondemand-loop/"><span>LOOP application</span></a><span> with the Dataverse team. He says the new software is aimed at helping researchers in a variety of fields—from political science to psychology to the physical sciences and beyond—to streamline their work.</span></p><p><span>“By simplifying the process of sharing files between Dataverse and research computing systems, researchers can then spend more time focusing on their research to produce better and faster research,” said Wisniewski, who noted that requiring scholars to take additional steps to access the data hampers the actual work. “Those extra steps can become a hurdle to the point where researchers just don't leverage the power of research data sharing on Dataverse.”</span></p><p><span>“We have researchers who tell us for example, ‘I am doing X, and now I want to do Y, but I have to learn a whole other process to access data to do Y,’” said Wisniewski. “So the goal when you develop this kind of product is to satisfy that kind of very basic requirement of what the user needs, and avoid unnecessary extra technical tasks.”</span></p><p><span>Saving researchers time is a key goal of the new LOOP application. In the past, those looking to study trends or evaluate research data hosted on the </span><a href="https://dataverse.harvard.edu/"><span>Harvard Dataverse</span></a><span> repository would need to first download the data onto their computers, then upload it to the </span><a href="https://www.rc.fas.harvard.edu/cluster/"><span>FASRC clusters</span></a><span>&nbsp;</span>in order to run their analysis. With their analysis complete, users would then need to download the results from Sid back to their computers, then upload the findings back into Dataverse. It was a cumbersome process requiring time, patience and awareness of both systems.</p><p>Now, with the help of this new app, that four-step progression will be streamlined by accessing the LOOP application via a drop-down menu from Sid. Scholars will be able to <span>seamlessly move files back and forth between Dataverse and Sid</span> to complete all functions directly from their laptops, phones, desktops, tablets, or possibly even their Teslas.</p><p>“That’s the idea, ubiquitous computing,” said <span>Wisniewski. “</span>You could do all your research work anytime, anywhere, even from your car while driving across the desert, as long as you have an internet connection.”</p><p><span>Wisniewski</span> calls the single dashboard of Open OnDemand (Sid) “the holy grail of high-performance computing.” High-performance computing, which includes research computing, has traditionally required users to deeply understand the complex underlying subsystems that comprise supercomputers.</p><p>“Researchers will now have this single place where they do all their research, and when they're done they can just go home, instead of having to choreograph applications and data among multiple environments. It’s a much better system that will lead to better work for everyone.”</p><p><span>Currently in its beta phase, Wisniewski and his team are looking for volunteers to help test-drive LOOP. “We'll immediately benefit from more user experience research,” said Wisniewski, who is hoping to further assess the application’s usefulness and ease of use with early adopters and determine if there are any other features users would like incorporated into the new program.&nbsp;</span></p>
+<div class="rp-cta"><h2>Join the Beta Test</h2><div class="rp-cta__intro"><p><span>Interested in contributing to the LOOP app development?&nbsp;</span></p></div><p class="rp-cta__links"><a class="rp-cta__link" href="mailto:lwisniewski@iq.harvard.edu">Contact Len Wisniewski</a></p></div>
+<div class="rp-extra"><p><em>Sid is a version of Open OnDemand developed at IQSS with the goal to unify and enhance the research computing user experience at Harvard. It is named in memory of&nbsp;</em><a href="https://www.iq.harvard.edu/roadmap-sid"><em>Sidney Verba</em></a><em>, a political science professor known for his research on democratic participation and political inequality, as well as his efforts in unifying the Harvard University Libraries and digitizing parts of their online catalogue for open access.</em></p><p>&nbsp;</p><p><em>The&nbsp;</em><a href="https://dataverse.org/"><em>Dataverse Project</em></a><em> was founded by IQSS Director Gary King in 2006. Its software platform provides a preservation and archival infrastructure, and allows researchers to share, keep control of, and get recognition for their data through an easy to access web browser interface.</em></p></div>

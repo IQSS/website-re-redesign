@@ -117,6 +117,16 @@
     object-fit: contain;
 }
 
+/* Items live shows without a picture get live's document icon instead. */
+.news-card-image--icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f1f1;
+    color: #9a9a9a;
+}
+.news-card-image--icon svg { width: 64px; height: 64px; }
+
 .news-card-body {
     padding: 20px;
     flex: 1;

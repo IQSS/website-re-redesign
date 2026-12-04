@@ -1,19 +1,15 @@
 ---
-title: "Fall Workshops from Data Science Services"
-date: 2026-05-28
+title: "Fall Workshops from Data Science Services Now Open for Registration"
+date: 2020-08-24
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "August 24, 2020"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/dss_logo_250.jpg'
-lead_image_alt: 'dss logo'
+lead_image_alt: "dss logo"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/fall-workshops-data-science-services-now-open-registration
 ---
-<p class="rp-dateline">August 24, 2020</p>
 
-IQSS Data Science Services is excited to announce a comprehensive schedule of 12 free data science workshops for the fall semester, offering Harvard researchers valuable opportunities to develop new skills and enhance their computational research capabilities. These workshops cover a diverse range of topics essential to modern quantitative research, from programming fundamentals to advanced statistical methods and specialized tools for data analysis.
-
-The fall workshop series is designed to serve researchers at various skill levels, from those just beginning to incorporate computational methods into their work to experienced practitioners looking to expand their toolkit. Topics span popular programming languages like R and Python, version control with Git, data visualization techniques, machine learning methods, text analysis, and more. Each workshop provides hands-on, practical instruction that participants can immediately apply to their own research projects. The workshops are taught by experienced data science consultants who understand the specific needs and challenges facing academic researchers.
-
-These workshops are completely free for Harvard affiliates and represent one of the many ways that IQSS supports quantitative research across the university. Whether you're working in the social sciences, humanities, public health, or any field that involves data analysis, the fall workshop series offers valuable learning opportunities. Space in these popular workshops is typically limited, so interested researchers are encouraged to register early. The full schedule and registration information are available on the IQSS Data Science Services website.
+<h4 class="rp-byline">	by Steve Worthington</h4><p class="rp-dateline">August 24, 2020</p><p>	IQSS is teaming up with HBS to host 12 free Data Science workshops this fall. Instructors from both IQSS Data Science Services (IQSS-DSS) and the Harvard Business School Research Computing Services (HBS-RCS) will lead virtual workshops on Zoom that focus on data analysis software (R, Python, and Stata), as well as other key tools (version control, SQL databases, UNIX command line). Registration is required via the Harvard Training Portal, but these workshops are free and available to anyone in the Harvard community.</p><p>	For a full list of workshops and to register, visit the IQSS-DSS website: <a href="https://www.iq.harvard.edu/data-science-services/workshop-registration">https://www.iq.harvard.edu/data-science-services/workshop-registration</a></p><p>	The DSS team at IQSS is here to assist researchers in the Harvard community working on publication research in overcoming obstacles at every stage of the research process. Please take a look at the free consulting and collaboration services we offer: <a href="https://www.iq.harvard.edu/data-science-services/services-we-offer">https://www.iq.harvard.edu/data-science-services/services-we-offer</a></p>

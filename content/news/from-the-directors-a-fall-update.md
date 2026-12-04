@@ -1,49 +1,16 @@
 ---
 title: "From the Directors: A Fall Update"
-date: 2026-05-28
+date: 2023-09-05
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 05, 2023"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/e-jackson_g-king_alt_sq.jpg'
-lead_image_alt: 'Elizabeth Jackson and Gary King'
+lead_image_alt: "Elizabeth Jackson and Gary King"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/directors-fall-update
 ---
+
 <p class="rp-dateline">September 05, 2023</p>
-
-This last year has brought a lot of exciting and transformative advancements at IQSS and across the social sciences. Here are a few highlights.
-
-## Dataverse Project
-
-The Dataverse Project continued its community growth worldwide, reaching 100 installations, thousands of dataverses, and millions of dataset downloads. IQSS is undertaking a major restructuring of the Dataverse UI as a "single-page application," which will enable custom UIs, integration with other applications, and make novel statistical innovations instantly available to users. The Dataverse Project is also part of an effort by the Office of Data Science Strategy (ODSS) at the NIH to launch a new data curation, sharing, and interoperability initiative across repositories. The team is also testing experimental code leveraging large language model (LLM) applications within Dataverse, allowing users to interact with and ask questions about Dataverse conversationally.
-
-## Peer Pre-Review Program
-
-IQSS has been expanding the Alexander and Diviya Magaro Peer Pre-Review Program—a service aimed at improving scholarship by accelerating journal submission and acceptance—by building out a multi-institutional consortium. The Weidenbaum Center on the Economy, Government, and Public Policy at Washington University in St. Louis became the first affiliate to partner with IQSS and add its own network of associate editors to the program's editorial team.
-
-## OpenDP
-
-OpenDP, a collaborative project bringing together differential privacy experts and users to produce a trustworthy repository of resources for deploying these technologies, continues to advance. It is becoming the standard body of open-source implementations of "differential privacy" algorithms usable for statistical analysis and machine learning on sensitive data. Under its leadership, differential privacy has been introduced to many companies, the 2020 US Census Data release, and consumer mobile devices.
-
-## Research Computing
-
-The research computing team has continued to partner with Faculty of Arts and Science Research Computing (FASRC) to migrate social science users to FASRC. This partnership enables social science researchers to advance complex research through access to leading-edge computing services. The IQSS team has taken main responsibility for building the UI for Harvard research computing services.
-
-## Support Services
-
-Technical and administrative teams continue offering key support services to affiliates and the broader IQSS community, including Data Science Services, Geographic Information Systems infrastructure, Sponsored Research Services, Human Resources, and Client Support Services.
-
-## Office Space
-
-Following the COVID-19 pandemic, IQSS has used new technology to open up office space for the research community. Affiliates are welcome to book desk space when available.
-
-## Looking Ahead
-
-"Our aim is to transform social science research from the art of studying the greatest problems that affect human societies to the science of understanding and solving these problems." The directors encourage social scientists to share unmet research needs or ideas for scalable solutions, and invite newcomers to join the IQSS community.
-
----
-
-**Elizabeth Jackson**, Executive Director of IQSS
-
-**Gary King**, Faculty Director of IQSS, Albert J. Weatherhead III University Professor
+<p>This last year has brought a lot of exciting and transformative advancements at IQSS and across the social sciences. Here are a few highlights.</p><p><a href="https://dataverse.org/">The Dataverse Project</a> continued its community growth worldwide (now at 100 installations, thousands of dataverses, and millions of dataset downloads). We are in the process of a major restructuring of the Dataverse UI as a “single-page application,” which will enable us and others to build their own UIs for Dataverse, allow a wide variety of other applications to be integrated into Dataverse, and make it easy to make novel statistical innovations instantly available to users of Dataverse, and further empower the community. The Dataverse Project is also part of an effort by the <a href="https://datascience.nih.gov/about/odss">Office of Data Science Strategy (ODSS)</a> at the National Institutes of Health (NIH) to launch a new data curation, sharing, and interoperability initiative in collaborative ways across repositories. Our team is also testing experimental code leveraging large language model (LLM) applications within Dataverse so that you can talk to Dataverse and ask it questions about Dataverse. Join us as we explore the possibilities and potential of these and other new technologies within Dataverse and to discover new ways to improve your data management workflow.</p><p>IQSS has also been expanding the Alexander and Diviya Magaro <a href="https://pre-review.iq.harvard.edu/index.php/iqss/AboutTheProgram">Peer Pre-Review Program</a>—a service that aims to improve scholarship by accelerating the journal submission and acceptance process—by building out a multi-institutional consortium. The Weidenbaum Center on the Economy, Government, and Public Policy at Washington University in St. Louis is <a href="https://source.wustl.edu/2023/04/washus-weidenbaum-center-joins-harvards-peer-pre-review-consortium/">the first affiliate to partner with IQSS</a> and to add its own network of associate editors to the Peer Pre-Review Program’s editorial team.&nbsp;</p><p><a href="https://opendp.org/">OpenDP</a>, a collaborative project where the community of differential privacy experts and users have come together to produce a trustworthy repository of resources for deploying these technologies to open up sensitive data for research, analysis, and decision making, continues to advance. &nbsp;OpenDP is on its way to becoming the standard body of open-source implementations of “differential privacy” algorithms that can be used for statistical analysis and machine learning on sensitive data. OpenDP is the pathway that will bring the newest developments in this rapidly advancing field to a wide array of practitioners. Under its leadership, differential privacy has been introduced to many companies, the 2020 release of US Census Data, and the cell phone in your pocket.</p><p>Our research computing team has continued to partner with the <a href="https://www.rc.fas.harvard.edu/">Faculty of Arts and Science Research Computing (FASRC)</a> team to migrate social science users to FASRC. This ongoing partnership, along with ongoing collaboration among Research Computing and Data groups across the University, will enable social science researchers to advance complex research by having access to leading edge computing services. &nbsp;Our team had taken the main responsibility for building the UI for Harvard research computing services.</p><p>Our technical and administrative teams continue to offer a range of key support services to our affiliates and broader IQSS community. From <a href="https://www.iq.harvard.edu/data-science-services">Data Science Services</a>, to <a href="https://gis.harvard.edu/about">Geographic Information Systems infrastructure</a>, to <a href="https://www.iq.harvard.edu/sponsored-research-services">Sponsored Research Services</a>, to Human Resources to <a href="https://www.iq.harvard.edu/client-support-services">Client Support Services</a>, and beyond, our team’s expertise enables academics to advance impactful social science research.</p><p>Following the COVID-19 pandemic, we have used new technology to open up our office space to share with the IQSS research community. Whether you are looking to connect with a fellow researcher or colleague, or just need a place to work for the day, we welcome affiliates of IQSS to come <a href="https://www.iq.harvard.edu/book-a-desk">join us in our office space</a> whenever you are available and there’s room.</p><p>Our aim is to transform social science research from the art of studying the greatest problems that affect human societies to the science of understanding and solving these problems. We want to hear from social scientists about unmet research needs or ideas of scalable solutions that would improve your research. If you are not already part of the IQSS community, <a href="https://www.iq.harvard.edu/become-an-affiliate">come join us</a> in accelerating and transforming social science research.</p><p><a href="../../people/elizabeth-jackson/">Elizabeth Jackson</a>, Executive Director of IQSS</p><p><a href="../../people/gary-king/">Gary King,</a>&nbsp;Faculty Director of IQSS, Albert J Weatherhead III University Professor</p>

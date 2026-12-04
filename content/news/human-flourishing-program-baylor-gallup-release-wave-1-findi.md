@@ -1,41 +1,24 @@
 ---
-title: "Human Flourishing Program, Baylor, & Gallup Release Wave 1 Findings"
-date: 2026-05-28
+title: "Human Flourishing Program, Baylor, & Gallup Release Wave 1 Findings of historic Global Flourishing Study"
+date: 2025-04-30
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 30, 2025"
 news_article: true
 lead_image: 'images/live/2025-07/Human%20Flourishing%20slide%20deck%20banner%20%5B6x5%20new%5D.jpg'
-lead_image_alt: 'Human Flourishing program seal, a tree on an open book in front of Grecian columns'
+lead_image_alt: "Human Flourishing program seal, a tree on an open book in front of Grecian columns"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/human-flourishing-program-baylor-gallup-release-wave-1-findings-historic-global
 ---
+
 <p class="rp-dateline">April 30, 2025</p>
-
-The Global Flourishing Study (GFS), a multi-year collaborative research effort conducted by the Human Flourishing Program at Harvard University, Baylor's Institute for Studies of Religion, Gallup, and the Center for Open Science, has released its First Wave findings on human flourishing. This represents one of the most comprehensive studies of human well-being ever undertaken, defining flourishing as "living in a state in which all aspects of a person's life are good."
-
-The study is led by principal investigators Tyler J. VanderWeele, Director of the Human Flourishing Program at Harvard, and Byron R. Johnson, Director of the Institute for Studies of Religion at Baylor University. It measures global flourishing across six domains: happiness and life satisfaction, physical and mental health, meaning and purpose, character and virtue, close social relationships, and financial and material stability.
-
-## Key Findings
-
-### Global Differences in Flourishing
-
-Many middle-income developing countries performed better in terms of meaning, purpose, and relationships than wealthier developed nations. Indonesia, Mexico, and the Philippines fared particularly well, while Japan, Turkey, and the United Kingdom did not score as favorably.
-
-### Younger Generations Lagging
-
-Younger people appear to be faring worse than older generations. Flourishing tends to increase with age in many countries, including Argentina, Australia, Brazil, Germany, Mexico, Spain, Sweden, the United Kingdom, and the United States. In many of these nations, the youngest age group (18–24 year olds) reported the lowest levels of flourishing.
-
-### Spirituality is a Common Contributor
-
-Across nearly all countries studied, religious service attendance appears to be an important element related to flourishing, with especially strong associations even in the most secular societies.
-
-## Open Data and Longitudinal Design
-
-The data is freely available to the public through the Center for Open Science. The principal investigators invite open dialogue and active contributions from the global research community and satellite locations. Beyond this First Wave, the GFS will continue tracking the same cohort over the course of five years.
-
-## Study Scope and Methodology
-
-The release of these findings represents more than four years of collaboration among over 40 leading experts who surveyed 200,000 research participants across more than 20 geographically and culturally diverse populations spanning all six populated continents. Countries included: Argentina, Australia, Brazil, China (Hong Kong), Egypt, Germany, India, Indonesia, Israel, Japan, Kenya, Mexico, Nigeria, the Philippines, Poland, Turkey, South Africa, Spain, Sweden, Tanzania, the United Kingdom, and the United States.
-
-This $43.4 million initiative is supported by a consortium of funders including the John Templeton Foundation, Templeton Religion Trust, Templeton World Charity Foundation, Fetzer Institute, Paul Foster Family Foundation, Wellbeing for Planet Earth Foundation, Well Being Trust, and David & Carol Myers Foundation.
+<div class="align-right hwp-media hwp-media--small">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Human Flourishing Program crest" width="360" height="360" src="../../images/live/human_flourishing_round_seal_logo_h_rez.png">
+</div>
+</div>
+<p>The Global Flourishing Study (GFS), a multi-year collaborative research study carried out by the Human Flourishing Program at Harvard University, Baylor’s Institute for Studies of Religion, Gallup and the Center for Open Science, revealed its First Wave findings on human flourishing, results from one of the most comprehensive studies of human well-being ever undertaken. The findings paint a picture of flourishing today which is defined as “living in a state in which all aspects of a person’s life are good.”</p><p>GFS, led by principal investigators Tyler J. VanderWeele, Director of the Human Flourishing Program at Harvard University and Byron R. Johnson, Director of the Institute for Studies of Religion at Baylor University, measures global human flourishing across six domains including happiness and life satisfaction, physical and mental health, meaning and purpose, character and virtue, close social relationships, and financial and material stability. The study seeks to not only understand and map flourishing, but also to address a surge of interest in the questions around what leads to human flourishing – not only among social scientists but increasingly among policymakers and business leaders.</p><p>“The Global Flourishing Study expands our knowledge of the distribution and determinants of well-being, effectively creating an epidemiology of flourishing and thus providing foundational knowledge for the promotion of flourishing,” said VanderWeele. “We believe understanding human flourishing can fundamentally change the way we live and how we interact.”</p><div class="align-right hwp-media hwp-media--medium">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Smiling man with logo and name of Global Flourishing Study" width="720" height="720" src="../../images/live/harvard-iqss/files/gfs-social-portrait2.jpg">
+</div>
+</div>
+<h2>Key Findings</h2><h3><strong>Global Differences in Flourishing</strong></h3><p>The study saw that many middle-income developing countries were doing better in terms of meaning, purpose and relationships than the richer developed world. Countries like Indonesia, Mexico, and the Philippines fared particularly well while other nearby countries like Japan, Turkey, and the United Kingdom did not.</p><h3><strong>Younger Generations Lagging</strong></h3><p>The study revealed that younger people appear to be not doing as well as older people when compared to the generations that came before them. Flourishing tends to increase with age in many countries including Argentina, Australia, Brazil, Germany, Mexico, Spain, Sweden, the United Kingdom, and the United States. And in many the youngest age-group (18-24 year olds) reported the lowest.</p><h3><strong>Spirituality is a Common Contributor</strong></h3><p>Across almost all countries, religious service attendance appears to be an important element related to flourishing, with especially strong associations even in the most secular societies.</p><p>To ensure that this work goes beyond the Harvard-Baylor teams, the data is also freely available to the public through the Center for Open Science and the principal investigators invite open dialogue around flourishing and seek out active contributions from the community and from research satellite locations around the globe. In addition, beyond the intensive gathering of this First Wave data, GFS will continue tracking the same cohort of people as they go about their lives over the course of five years.</p><p>“By inviting dialogue and contributions, this initiative becomes a working lab focused on flourishing,” said Johnson. “With so much tension and uncertainty across the globe, flourishing is something we can all come together on. By focusing on this collectively, we can work towards ways to improve economic development, reduce conflicts and help communities and countries rediscover their true meaning and purpose.”</p><p>The release of these findings culminates more than four years of collaboration and exploration among more than 40 leading experts surveying 200,000 research participants across 20+ geographically and culturally perse populations from across the globe. These experts span the disciplines of sociology, psychology, epidemiology, economics, education, statistics, history, philosophy, and theology. This $43.4 million initiative is being supported by a consortium of funders including the John Templeton Foundation, the Templeton Religion Trust, the Templeton World Charity Foundation, the Fetzer Institute, the Paul Foster Family Foundation, the Wellbeing for Planet Earth Foundation, Well Being Trust, and the David &amp; Carol Myers Foundation.</p><h2>About the Global Flourishing Study</h2><p>The <a href="https://globalflourishingstudy.com/">Global Flourishing Study</a> is a longitudinal panel study of over 200,000 participants in 22 countries, spanning all six populated continents, with nationally representative sampling, and intended annual longitudinal panel data collection for five years. The study is being carried out in collaboration between scholars at the <a href="https://hfh.fas.harvard.edu/">Human Flourishing Program</a>&nbsp;at Harvard and Baylor’s <a href="https://www.baylorisr.org/">Institute for Studies of Religion</a>, and in partnership with Gallup and the Center for Open Science, with data collection coordinated by Gallup.</p><p>The survey – which includes a rich set of questions on well-being along with demographic, social, economic, political, religious, personality, childhood, community, health and character-based questions – panels inpiduals from Argentina, Australia, Brazil, China (Hong Kong), Egypt, Germany, India, Indonesia, Israel, Japan, Kenya, Mexico, Nigeria, the Philippines, Poland, Turkey, South Africa, Spain, Sweden, Tanzania, the United Kingdom, and the United States. These countries were selected in consultation with Gallup to maximize coverage of the world’s population, to ensure geographic, cultural, and religious persity, and in consideration of existing data collection infrastructure and feasibility.</p><p>For more information on the Global Flourishing Study and its initial findings go to: <a href="https://globalflourishingstudy.com/">https://globalflourishingstudy.com/</a></p><p>&nbsp;</p><p><em>Founded in 2016, the&nbsp;</em><a href="https://hfh.fas.harvard.edu/"><em>Human Flourishing Program</em></a><em>&nbsp;at Harvard’s Institute for Quantitative Social Science&nbsp;aims to study and promote human flourishing, and to develop systematic approaches to the synthesis of knowledge across disciplines. The program’s research contributes to the broad question of how knowledge from the quantitative social sciences can be integrated with that of the humanities on questions of human flourishing and how best to carry out this synthesis of knowledge across disciplines.&nbsp;</em></p>

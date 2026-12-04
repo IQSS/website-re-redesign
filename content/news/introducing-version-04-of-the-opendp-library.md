@@ -1,19 +1,15 @@
 ---
 title: "Introducing Version 0.4 of the OpenDP Library"
-date: 2026-05-28
+date: 2021-12-17
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 17, 2021"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg'
-lead_image_alt: 'Open DP logo with starburst icon and name'
+lead_image_alt: "Open DP logo with starburst icon and name"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/introducing-version-04-opendp-library
 ---
-<p class="rp-dateline">December 17, 2021</p>
 
-The OpenDP Project is pleased to announce the release of version 0.4 of the OpenDP Library, introducing important new measurements and significant floating point improvements that enhance both the functionality and reliability of the differential privacy toolkit. This release represents substantial progress toward making differential privacy practical and trustworthy for protecting sensitive data in real-world applications.
-
-Version 0.4 expands the library's capabilities with additional measurements that enable new types of differentially private analyses. These new statistical tools provide data practitioners with more options for extracting insights from sensitive datasets while maintaining rigorous privacy guarantees. The floating point improvements address critical technical challenges in implementing differential privacy algorithms, ensuring that computations maintain accuracy and reliability even when dealing with numerical precision issues that can arise in complex calculations.
-
-The floating point enhancements are particularly important for building trustworthy differential privacy systems, as even small numerical errors can potentially compromise privacy guarantees. By carefully addressing these technical details, OpenDP aims to provide implementations that practitioners can confidently deploy in production systems handling sensitive data. The release continues OpenDP's trajectory toward becoming the standard open-source toolkit for differential privacy, combining mathematical rigor with practical usability to enable responsible data analysis and sharing across sectors.
+<h5 class="rp-byline">	by the OpenDP Team</h5><p class="rp-dateline">December 17, 2021</p><p>	We're pleased to release version 0.4 of the OpenDP Library. Highlights include several new measurements and transformations, improved floating point handling, and general code cleanup. The full list of changes can be found in the <a href="https://github.com/opendp/opendp/blob/main/CHANGELOG.md#040---2021-12-10">CHANGELOG</a>. It's available now on <a href="https://pypi.org/project/opendp/">PyPI</a>, <a href="https://crates.io/crates/opendp">crates.io</a>, and <a href="https://github.com/opendp/opendp">GitHub</a>. &nbsp;As always, we look forward to receiving your feedback, which you can provide through our <a href="https://github.com/opendp/opendp/discussions">GitHub discussion groups</a> or the #lib-support channel in the <a href="https://opendp.slack.com/join/shared_invite/zt-zw7o1k2s-dHg8NQE8WTfAGFnN_cwomA#/shared-invite/email">OpenDP Slack workspace</a>.</p><p>	We are currently accepting applications to the OpenDP Visiting Fellows Program in Summer, 2022. &nbsp;Please see <a href="https://opendp.org/blog/introducing-version-04-opendp-library">the OpenDP website </a>for more details.</p>

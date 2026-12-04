@@ -1,72 +1,31 @@
 ---
-title: "Powerful computing in comfortable surroundings: the IQSS Computer Labs"
-date: 2026-05-28
+title: "Powerful computing in comfortable surroundings: the IQSS Computer Labs welcome all of Harvard"
+date: 2023-05-24
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 24, 2023"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/computer-lab_2023sq.jpg'
-lead_image_alt: 'Mac Pro in the Knafel computer lab'
+lead_image_alt: "Mac Pro in the Knafel computer lab"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/powerful-computing-comfortable-surroundings-iqss-computer-labs-welcomes-all
 ---
 
-
-<p class="rp-byline"><strong>by Danielle Benaroche Gottesman</strong></p>
-
-<p class="rp-dateline">May 24, 2023</p>
-
-Nestled within Harvard's Knafel Building—known primarily for government and international studies—is a high-end computing refuge. It's always open and filled with cutting-edge technology and software.
-
-"Most computer labs have gray walls and feel very plain," says IQSS Computer Lab Manager Randy Kiessig. "We have a colorful atmosphere, beautiful wood desks, and the winter garden—which feels a lot like a coffee shop."
-
-Students have long benefited from on-campus computer labs, but pandemic-era lifestyle changes shifted user habits toward personal computer use in isolated spaces. The labs aim to meet the full spectrum of needs for Harvard students, staff, and faculty, offering both pleasing and practical environments for focused work.
-
-Open to anyone with a Harvard ID card, as well as MIT-affiliated patrons, the Lab features the most powerful computers on campus. Kiessig describes it as "the only [computer] Lab available to *everyone* at Harvard." The labs see graduate students, medical school students, GSD students, and government students at all hours.
-
-"The top two ways people hear about us are from walking in," Kiessig says, "or they'll hear from friends about how good a lab it is." The labs are open 24 hours a day, staffed in person and online.
-
-## The Four Labs
-
-The facility includes four fully functioning labs:
-
-- **Concourse Lab**
-- **K301**
-- **Computer Training Lab**
-- **Government Computer Lab** (for government graduate students)
-
-Each offers varying capabilities with access to specialized equipment exceeding typical personal computers. The labs house powerful workstations with a minimum of 32GB of memory, two TB SSD hard drives, specialized software, and large monitors—all maintained by trained Harvard IT professionals. On-site technical support staff helps users troubleshoot issues and answer questions.
-
-## Collaborative and Quiet Spaces
-
-The labs offer quiet areas (such as the Fung Library) for solo projects as well as collaborative spaces. From the winter meditation garden in the atrium to the K301 Lab, users can convene in various areas for group projects or research brainstorming.
-
-## Security and Connectivity
-
-The labs provide fast, reliable internet essential for processing large files or significant data. Security is taken seriously—lab computers are protected by antivirus software, and Harvard's network provides additional security measures. Photography, video, and audio recording devices are not permitted, ensuring users' content is safeguarded.
-
-## Specialized Equipment
-
-The labs feature a high-velocity scanner that can process thousands of pages in minutes with OCR capability scanning into 15 languages to create searchable PDFs.
-
-Notable machines include:
-
-- **Mac Pro**: 28-core Intel machine with 192 GB of RAM and a 32" Apple Pro Display XDR
-- **AMD Ryzen Threadripper PRO**: 24 cores and 128 GB of memory
-- **Dell workstation**: specialized video card for statistical work with a 45" display
-
-Printing is available in each lab for anyone with a University Crimson Print account, in various size and color formats.
-
-## User-Friendly Features
-
-"We have standing desks, and a docking station just for iPads," says Kiessig. Users can also connect their own PCs to larger monitors with external keyboards and ethernet access.
-
-Kiessig notes that "The STATA package (statistical analysis software) that would take two days to run on a laptop will run in 30 minutes on our Mac Pro," which he describes as the only computer of its kind accessible to everyone on campus.
-
-## Additional Resources
-
-The labs offer items for checkout including overhead projectors, a Yeti USB microphone for recording podcasts and interviews, and as Kiessig puts it, "pretty much every kind of cable and converter you would ever need."
-
-Intangible benefits include increased productivity, comfort, convenience, and consistent structure for organized workflow.
-
-"We try to be open to what people need and are always implementing feedback. If we can, we do," Kiessig added. "Like all of Harvard, we want it to feel like a safe space to work and study in, and everyone should feel comfortable here."
+<h4 class="rp-byline">by Danielle Benaroche&nbsp;Gottesman<br>&nbsp;</h4><p class="rp-dateline">May 24, 2023</p><p>Nestled within the bustling atmosphere of Harvard’s Knafel Building—a site largely known for government and international studies—is a high-end refuge humming with a buzz of its own. The best part? It’s always open, and it’s filled with some of the most cutting-edge technology and software available.&nbsp;</p><p>“Most computer labs have gray walls and feel very plain,” says IQSS Computer Lab Manager <a href="https://www.iq.harvard.edu/people/rand-kiessig">Randy Kiessig</a>, who manages the medley of computer labs located in CGIS Knafel building. “We have a colorful atmosphere, beautiful wood desks, and the winter garden—which feels a lot like a coffee shop.”</p><p>Students have long taken advantage of the benefits on-campus computer labs provide, making it a great investment for those needing to access technological resources; but with the lifestyle changes that the pandemic brought, user habits shifted to making do with personal computer use, in often-insular spaces. Esthetically and practically, the labs aim to meet the spectrum of needs aligned with Harvard students, staff, and faculty. Indeed, one can easily find amid the various Labs a pleasing and practical place to focus and achieve work-related goals.&nbsp;</p><div class="align-left hwp-media hwp-media--small">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Wall monitor in lab with headline that says " width="360" height="240" src="../../images/live/harvard-iqss/files/knafel-computer-lab_2023.jpeg">
+</div>
+</div>
+<p>Open to anyone with a Harvard ID card, as well as MIT-affiliated patrons, the Lab boasts the most powerful computers on campus and is “the only [computer] Lab available to <em>everyone </em>at Harvard,” says Lab Manager Rand Kiessig. “We see a lot of grad students, medical school students, GSD (Graduate School of Design) students, and government students, at all times of the day and night,” says Kiessig, who emphasized that with the quantity of desks, quiet space, and high-powered machines, the Labs are an ideal place for a wide range of users with varied needs.&nbsp;<br>“The top two ways people hear about us are from walking in,” he says, “or they’ll hear from friends about how good a lab it is. <a href="https://www.iq.harvard.edu/computer-lab-services/hours-location">We're open 24 hours a day</a>, staffed in person and online; and we are here to help whatever people need to get done faster.”</p><p>With four fully functioning labs—the <a href="https://www.iq.harvard.edu/computer-lab-services/concourse-computer-lab">Concourse Lab</a>, room <a href="https://www.iq.harvard.edu/computer-lab-services/k301-computer-lab">K301</a>, the <a href="https://www.iq.harvard.edu/computer-lab-services/computer-training-lab">Computer Training Lab</a>, and the <a href="https://www.iq.harvard.edu/computer-lab-services/government-grad-student-computer-lab">Government Computer Lab</a> (for government graduate students)—each of which offers varying capabilities, there exists access to specialized equipment that tends to exceed what most personal computers do or contain. The Labs house powerful workstations, each with a minimum of 32GB of memory, and two TB SSD hard drives, specialized software, and large monitors, all maintained to peak standards by trained Harvard IT professionals. The on-site technical support staff is available to help users troubleshoot issues and answer questions, which can be especially useful for people who are not as comfortable with technology, or who need assistance with specific software and hardware required for assignments.</p><p>The IQSS Labs offer not only a number of quiet areas (such as the Fung Library) conducive to solo projects, they also include collaborative spaces. From the comfortable and open winter meditation garden in the atrium to the K301 Lab, users can convene in any number of Lab areas. This can be particularly useful for students working on group projects or for faculty needing to brainstorm and problem solve across research-related endeavors.&nbsp;</p><div class="hwp-media hwp-media--medium">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Computers in the K301 lab" width="720" height="480" src="../../images/live/harvard-iqss/files/knafel-computer-lab-k301_2023.jpeg">
+</div>
+</div>
+<p><br><em>K301 Lab</em></p><p>The fast, reliable internet connection within the Labs is another must for processing large files or significant amounts of data and utilizing online resources; and because security is an element that the IQSS staff take seriously, the handling of sensitive data within the Labs is met with utmost respect. The IQSS Lab is a secure environment, which is essential for dealing with projects involving confidential information. The lab computers are protected by antivirus software, and Harvard’s network provides additional security measures to ensure that work is safe from potential cyber threats. To that end, photography as well as video and audio recording devices are not permitted, so that and groups and individuals using the IQSS Labs can do so with the ease of knowing their content is safeguarded.&nbsp;</p><div class="align-right hwp-media hwp-media--small">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Concourse lab with Mac Pro in foreground" width="360" height="240" src="../../images/live/harvard-iqss/files/knafel-computer-lab-mac-pro_2023.jpeg">
+</div>
+</div>
+<p>“We also have a <a href="https://www.iq.harvard.edu/computer-lab-services/scanners">high-velocity scanner</a> that allows the scanning of thousands of pages in minutes, and also OCR (optical character recognition) that can scan into 15 languages, recognize the letters, and create a searchable PDF,” says Kiessig. His mission is to make sure that the lab exists to benefit all, and that, with “several ultra-powerful computers, including the Mac Pro [that has a 28-core intel machine, with 192 gigs of ram and a 32” Apple Pro display XDR]. The AMD Ryzen Threadripper PRO [with 24 cores and 128 gigs of memory] will help with whatever anyone needs to get done faster. For people doing certain kinds of statistical work, the video card on the Dell makes it happen,” he says, and the 45” display offers an added bonus. Likewise, with <a href="https://www.iq.harvard.edu/computer-labs/printer-information">printing capabilities in each lab</a>, accessible to anyone who has a University Crimson Print account, users can take advantage of a range in size and color formats according to their needs.&nbsp;</p><p>The user-friendliness of the Lab works to cater to all computing styles and user preferences as well. “We have standing desks, and a docking station just for iPads,” says Kiessig. And for those looking to hook up their own PC to a larger monitor, that can be easily facilitated, along with use of an external keyboard and ethernet.</p><p>Students curious about the lab will likely find themselves drawn to any of the four IQSS Computer Labs to find the most up-to-date hardware and software, including powerful processors, high-quality monitors, and specialized software atypical to personal computers. For example, says Kiessig, “The STATA package (statistical analysis software) that would take two days to run on a laptop will run in 30 minutes on our Mac Pro, which is the only computer of its kind accessible to everyone on campus.” Working in the Labs allows users to more easily complete assignments, conduct research, and complete on any number projects with greater ease, while obtaining guidance and potentially gleaning new skills in the process.</p><div class="hwp-media hwp-media--medium">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Rows of stations in the Knafel Concourse computer lab" width="720" height="480" src="../../images/live/harvard-iqss/files/knafel-computer-lab-rows-2_2023.jpeg">
+</div>
+</div>
+<p><br><em>Concourse Lab</em></p><p>Overall, the IQSS Computer Labs are a great and open resource offering a number of tangible benefits, including <a href="https://www.iq.harvard.edu/computer-lab-services/loaner-equipment">items that can be checked out</a>, such as overhead projectors for presentations, a Yeti USB microphone for recording podcasts and interviews, and according to Kiessig, “pretty much every kind of cable and converter you would ever need.” The intangible benefits of using the Labs run the gamut and include increased productivity, as well as comfort and convenience while creating consistent structure, routine, and organized workflow.</p><p>“We try to be open to what people need and are always implementing feedback. If we can, we do,” he added. “Like all of Harvard, we want it to feel like a safe space to work and study in, and everyone should feel comfortable here."</p><p>&nbsp;</p>

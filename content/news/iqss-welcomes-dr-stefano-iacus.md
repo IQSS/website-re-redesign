@@ -1,19 +1,20 @@
 ---
-title: "IQSS Welcomes Dr. Stefano Iacus"
-date: 2026-05-28
+title: "IQSS Welcomes Dr. Stefano Iacus as New Senior Research Scientist and Director of Data Science and Product Research"
+date: 2022-05-09
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "May 09, 2022"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/stefano-iacus_2022-a.png'
-lead_image_alt: 'Stefano Iacus'
+lead_image_alt: "Stefano Iacus"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/iqss-welcomes-dr-stefano-iacus-new-senior-research-scientist-and-director-data
 ---
+
 <p class="rp-dateline">May 09, 2022</p>
-
-The Institute for Quantitative Social Science is delighted to welcome Dr. Stefano Iacus as Senior Research Scientist, bringing extensive expertise in computational statistics, time series analysis, and statistical software development to IQSS's research and methodological innovation initiatives. Dr. Iacus's arrival strengthens IQSS's capacity to support cutting-edge quantitative research and advance the development of statistical tools used by scholars worldwide.
-
-Dr. Iacus joins IQSS with an impressive background spanning academic research, open-source software development, and practical applications of statistical methods to real-world problems. His expertise in simulation-based inference, computational methods, and statistical software has contributed to major research computing projects and the development of widely used R packages. His work bridges theoretical statistics and applied data science, making sophisticated methods accessible to researchers across disciplines.
-
-At IQSS, Dr. Iacus will contribute to multiple initiatives including research computing infrastructure, statistical methodology development, and collaboration with faculty and students on computationally intensive research projects. His appointment reflects IQSS's commitment to maintaining world-class expertise in quantitative methods and providing Harvard researchers with access to cutting-edge statistical and computational support. The IQSS community looks forward to the contributions Dr. Iacus will make to advancing quantitative social science research and methodology.
+<p>	Data scientist and statistician Dr. Stefano Iacus will join the Institute for Quantitative Social Science&nbsp;in the roles of Senior Research Scientist and Director of Data Science and Product Research. Iacus will serve as a key advisor and intellectual leader on the Institute’s research agenda and the strategic direction for IQSS’ research software products and services, as well as represent the Institute externally in University, national, and international collaborative projects.</p><p>	In 1999 Iacus started his academic career at the University of Milan (Italy), where he became full professor of statistics in 2015, and also where he founded the Data Science Lab and served as its director. Since 2019, he has also served at the Joint Research Centre of the European Commission, where he led the team that explores new sources of data and exploits their advantages over traditional official statistical data, to support policymaking during crisis periods and refine preparedness measures. Since 2006, he has had a recurring visiting professor position at the University of Tokyo (Japan).&nbsp;</p><p>	Iacus’ accomplishments extend beyond academia. During the COVID-19 pandemic, he managed a large scale business-to-government project for the European Commission, producing insights for policy-making using data from mobile network operators covering most European Union member states. In 2012, he co-founded a data science firm, Voices from the Blogs, that specialized in social media analysis and big data analytics. In 2017, he co-founded a second startup in the field of quantitative finance. Iacus has published several books, many scientific articles, and a variety of open-source software products in a number of fields including causal inference, sentiment analysis, inference for stochastic processes, computational statistics, and quantitative finance. His work is widely cited across scholarly fields.</p><p>	</p><div class="hwp-media hwp-media--medium">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Stefano Iacus standing at Harvard's Johnston Gate" width="616" height="411" src="../../images/live/harvard-iqss/files/stefano_iacus_johnston_gate_2022_crop.jpg">
+</div>
+</div>
+<p>	“Stefano will help us refine and incorporate the principles of open science, data science, and corresponding technical advancements into our tools and projects, as well as contribute to the slate of federal and foundation-funded research that underpins IQSS’ work,” IQSS director Gary King said of Iacus. “We look forward to welcoming him to the IQSS community.”</p><p>	Iacus received his bachelor’s degree in statistics, magna cum laude, in 1995 at the Sapienza University of Rome (Italy). He completed his PhD in statistics at the University of Padua (Italy) in 1998, and his PhD in mathematics in 1999 at the Le Mans University (France).</p><p>	Founded in 2005, the Institute for Quantitative Social Science (IQSS) is Harvard University's largest social science research center. IQSS has helped to create numerous programs, centers, and initiatives that continue to operate within the Institute, across the University, and as independent nonprofits and commercial firms outside of Harvard. IQSS is home to programs that include the Center for Geographic Analysis, the Human Flourishing Program, and Social Science One, and it has launched open-source software and platforms such as Dataverse, OpenScholar, and OpenDP.<br>&nbsp;</p>

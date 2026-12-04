@@ -1,19 +1,16 @@
 ---
-title: "Update on IQSS and Microsoft OpenDP Collaboration"
-date: 2026-05-28
+title: "Update on the Collaboration between Harvard’s Institute for Quantitative Social Science and Microsoft to Develop Open Source Differential Privacy Software"
+date: 2020-06-24
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "June 24, 2020"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg'
-lead_image_alt: 'Open DP logo with starburst icon and name'
+lead_image_alt: "Open DP logo with starburst icon and name"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/update-collaboration-between-harvard%E2%80%99s-institute-quantitative-social-science-and
 ---
+
 <p class="rp-dateline">June 24, 2020</p>
-
-IQSS and Microsoft provided an update on their collaboration to develop open-source tools for differential privacy, enabling researchers to discover insights while protecting data. The partnership combines Harvard's theoretical expertise with Microsoft's engineering resources.
-
-The update details progress on the OpenDP platform, which provides verified privacy guarantees for data analysis. The collaboration has produced both a software library (the OpenDP Library) and research advancing the theoretical foundations of privacy-preserving computation.
-
-This ongoing partnership represents a model for how academic institutions and technology companies can work together on problems of shared interest. For IQSS, it advances the mission of enabling data-intensive social science; for Microsoft, it supports the development of privacy technologies that can be deployed across their products and services.
+<p>	In September 2019, Harvard’s Institute for Quantitative Social Science <a href="../harvard-iqss-and-microsoft-announce-major-opendp-collaborati/">announced</a> a large-scale collaboration with Microsoft to develop open source tools for differential privacy. The promise of differential privacy is that researchers can discover patterns in data while simultaneously providing mathematical privacy guarantees for survey respondents and others whose information may be represented in the data. We are excited by our progress and write today to report on several lines of substantial progress.</p><p>	First, we are announcing Microsoft’s <a href="https://blogs.microsoft.com/on-the-issues/author/jkahan/">grant</a> of a royalty-free license for its differential privacy patents to the world through <a href="https://projects.iq.harvard.edu/opendp">OpenDP</a>. OpenDP—which is being incubated by Harvard’s <a href="http://privacytools.seas.harvard.edu/">Privacy Tools</a> and <a href="https://www.iq.harvard.edu/privacy-insights">Privacy Insights</a> projects (at <a href="http://seas.harvard.edu/">SEAS</a> and <a href="https://www.iq.harvard.edu/">IQSS</a>), with generous support from the Sloan Foundation—is an effort to engage a community of collaborators across academia, industry, and government to create trustworthy open source software, free to all. This is a significant contribution to the world and our work, not the least of which is because the Microsoft Research Silicon Valley lab was the birthplace of differential privacy a decade and a half ago.</p><p>	Second, we have released, with Microsoft, OpenDP’s first <a href="https://opendifferentialprivacy.github.io/">end-to-end operational differential privacy system</a>. This software is usable for certain low-risk applications with a trusted analyst now and we expect it to grow and improve over time as we see how it operates in the field. It will be adapted to integrate with the OpenDP Commons that we collectively build over the coming months. OpenDP has a long road ahead of it, but this is an important step.</p><p>	And finally, along with these developments, we have joined our workstreams so that the IQSS-Microsoft collaboration and our OpenDP project are now merging into one powerful force, <a href="https://projects.iq.harvard.edu/opendp">the broader OpenDP community</a>. This community already includes hundreds of participants who attended our recent <a href="https://projects.iq.harvard.edu/opendp/events">OpenDP Conference</a>.&nbsp; We continue to build out its committees and foster stronger ties with researchers across the landscape of industry, academia, and government.</p><p>	We look forward to building out this industry-academic collaboration, modeling it in other projects we develop, and seeing what we do together next.</p><p>	–<a href="http://gking.harvard.edu">Gary King</a>, Director Institute for Quantitative Social Science, Harvard University</p>

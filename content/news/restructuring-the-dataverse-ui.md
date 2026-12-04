@@ -1,19 +1,16 @@
 ---
 title: "Restructuring the Dataverse UI"
-date: 2026-05-28
+date: 2022-11-04
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "November 04, 2022"
 news_article: true
-lead_image: 'images/live/dataverse_project_logo_square.png'
-lead_image_alt: 'dataverse_project_logo2_1_02'
+lead_image: "images/live/dataverse_project_logo_square.png"
+lead_image_alt: "dataverse_project_logo2.png"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/restructuring-dataverse-ui-single-page-application
 ---
+
 <p class="rp-dateline">November 04, 2022</p>
-
-The Dataverse Project has announced ambitious plans to fundamentally restructure the platform's user interface, transforming it into an API-first architecture that will provide greater flexibility, improved performance, and better support for diverse use cases. This significant architectural evolution represents a major investment in the long-term sustainability and extensibility of the Dataverse platform, positioning it to meet the evolving needs of research data repositories for years to come.
-
-The move to an API-first architecture involves separating the user interface from the backend data and business logic, creating clean interfaces that allow for multiple front-end implementations. This approach enables institutions to customize their Dataverse interfaces more extensively while still benefiting from core platform capabilities. It also facilitates the development of specialized interfaces for specific communities or workflows, mobile applications, and integration with other tools and systems. The architectural change will make Dataverse more adaptable to different institutional contexts and research domain requirements.
-
-This restructuring project will unfold over multiple release cycles, ensuring stability for existing installations while progressively introducing new capabilities. The Dataverse development team is working closely with the community to ensure the transition preserves existing functionality while opening new possibilities for innovation. The API-first approach aligns with modern web development practices and positions Dataverse to take advantage of emerging technologies. Repository administrators and developers interested in the technical details of this evolution can follow progress through the Dataverse community channels and technical documentation.
+<h4>from the Dataverse Blog<br>&nbsp;</h4><p>We are seriously considering a major change to the architecture of Dataverse to make it an API-first application, allowing for a more modern web interface and a more modular backend. In particular, we plan to transform the Dataverse UI into a&nbsp;<a href="https://en.wikipedia.org/wiki/Single-page_application">Single Page Application</a>. We would love to receive your feedback on the document we have prepared and titled&nbsp;<a href="https://docs.google.com/document/d/1B1nPh9WD0AlgL8uSM6AeyntEniCNdjumDuyH32VKwDI/edit?usp=sharing">Restructuring the Dataverse UI as a Single-Page Application</a>.</p><p>The best way to give feedback is to leave your comments on&nbsp;<a href="https://docs.google.com/document/d/1B1nPh9WD0AlgL8uSM6AeyntEniCNdjumDuyH32VKwDI/edit?usp=sharing">the document itself</a>&nbsp;as we are posting this to different channels.</p><p>The deadline for feedback is November 20th at 12am EST. Thanks in advance for your comments!</p><p><em>You can stay up to date on Dataverse news by following the </em><a href="https://dataverse.org/blog"><em>Dataverse Blog</em></a><em>.</em></p><p>&nbsp;</p>

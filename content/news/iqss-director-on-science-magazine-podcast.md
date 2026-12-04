@@ -1,19 +1,16 @@
 ---
 title: "IQSS Director on Science Magazine Podcast"
-date: 2026-05-28
+date: 2017-11-14
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "November 14, 2017"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/gary_king_01.jpg'
-lead_image_alt: 'Gary King'
+lead_image_alt: "Gary King"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/iqss-director-science-magazine-podcast
 ---
+
 <p class="rp-dateline">November 14, 2017</p>
-
-IQSS Director Gary King appeared on the Science Magazine podcast to discuss his research on media influence on public discourse and how new data sources and computational methods are transforming understanding of how information spreads and shapes public opinion. The conversation explored King's pioneering work analyzing large-scale social media data to understand patterns of censorship, propaganda, and information manipulation, particularly in authoritarian contexts where traditional research methods face significant barriers.
-
-During the podcast, King discussed how computational social science methods enable researchers to study phenomena that were previously impossible to observe at scale. His research on Chinese social media censorship, for example, revealed unexpected patterns about what types of content governments suppress and why, findings that emerged only through analyzing millions of social media posts. The conversation highlighted both the opportunities and challenges of using massive digital data sources to understand social and political processes.
-
-The Science Magazine podcast provides a prestigious platform for communicating cutting-edge research to scientific audiences and the broader public. King's appearance reflects IQSS's leadership in developing and applying innovative methods to important questions about democracy, information, and governance. The discussion illustrated how quantitative social science can provide empirical insights into pressing contemporary challenges including disinformation, media manipulation, and the role of digital platforms in shaping political discourse. The podcast helps disseminate IQSS research beyond academic audiences, contributing to broader public understanding of these critical issues.
+<p>	Gary King recently sat down for a podcast interview to discuss his recent work with IQSS affiliates Benjamin Schneer and Ariel White on the influence of news media on US public discourse in political and policy-related topics.<a href="../../people/gary-king/">King</a>, Director of IQSS, spoke with&nbsp;Sarah Crespi on&nbsp;the Science Magazine Podcast about his work with <a href="https://coss.fsu.edu/polisci/node/90">Schneer </a>and <a href="https://polisci.mit.edu/people/ariel-white">White </a>on the study&nbsp;detailed in their recent paper, "How the news media activate public expression and influence national agendas." In their experiment, King, Schneer, and White sought to measure the effect that news and social media have on nationwide discourse in the US on policy and politics. In the interview, King explains how the research team worked in cooperation with journalists to study the effects of real-world articles, in order to "make our study as realistic as possible." What he and his co-authors have built, he explains, "is not only&nbsp;science article, but a platform on which we can run other experiments."</p><p>	Gary King's appearance on the Science Magazine Podcast <a href="https://www.sciencemag.org/podcast/randomizing-news-science-transplanting-genetically-engineered-skin-and-ethics-experimental">Gary King's appearance on the Science Magazine Podcast </a>.</p><p>	His paper, co-authored with Benjamin Schneer and Ariel White, <a href="http://science.sciencemag.org/content/358/6364/776.full">can be found here</a>.</p>

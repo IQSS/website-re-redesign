@@ -1,0 +1,16 @@
+---
+title: "Qualitative Social Science @ Harvard: Knowledge Production and Community"
+date: 2012-02-28
+draft: false
+layout: "resource-page"
+hero_image: ""
+subtitle: "February 28, 2012"
+source_url: https://www.iq.harvard.edu/news/qualitative-social-science-harvard-knowledge-production-and-community
+news_article: true
+lead_image: "images/live/harvard-iqss/files/huqualhomeimage.jpg"
+lead_image_alt: "huqualhomeimage."
+latest_news: true
+---
+
+<p class="rp-dateline">February 28, 2012</p>
+<p>	We would like to invite you to the upcoming conference "<a href="http://projects.iq.harvard.edu/qualitative/announcements/conference-program-qualitative-social-scienceharvard-knowledge-production-and-communit">Qualitative Social Science @ Harvard: Knowledge Production and Community,</a>" which will be held at CGIS and at the Center for European Studies on March 1st and 2nd.</p><p>	Organized by Qualitative Social Science at Harvard Faculty Project and funded by the Provost Office, this conference aims to strengthen the large but dispersed community of Harvard researchers using qualitative and mixed methods. A dozen faculty will reflect on how they have put together their main research projects, the challenges they have encountered, how they have resolved them, and more generally, on their personal use of qualitative and mixed methods in the production of social knowledge. Our goal are community building, helping faculty gain greater familiarity with the work conducted by their colleagues across various schools, and teaching graduate students about the craft of qualitative and mixed methods analysis across disciplines and research topics.</p><p>	The conference will open with a keynote address by Professor Robert Darnton on Thursday, March 1st at 4pm (Tsai Audirotium, CGIS South, 1730 Cambridge St.), followed by a reception. On Friday March 2nd, we will meet at the Center for European Studies (27 Kirkland St. to hear from Professors Anne Becker (HMS), Neil Brenner (HSD), Liz Cohen (FAS, history, and Radcliffe), Bob Eccles (HBS), Noah Feldman (HLS), Peter Dobkin Hall (KSG), Lawrence Ralph (FAS, anthropology), Julie Reuben (GSE), Prerna Singh (FAS, government), Vish Viswanath (HSPH), Mary Waters (FAS, sociology) and Malika Zeghal (FAS, Near Eastern Studies). See the attached program for details.</p><p>	Started three years ago, the Qualitative Social science @ Harvard Faculty Project aims to improve the research and training in qualitative methods across all of the Harvard schools. Our past activities have included conducting a survey of faculty and graduate student needs in qualitative and mixed methods training, offering advanced and introductory courses in qualitative methods (in collaboration with Institute for Quantitative Social Science (IQSS)), creating a webinar on a popular software for content analysis, Atlas.ti (also with IQSS), circulating information about talks and course offerings via our website, coordinating various talks and other events, and more generally, building a community of qualitative and mixed methods social scientists at Harvard. See <a href="http://projects.iq.harvard.edu/qualitative/home">http://projects.iq.harvard.edu/qualitative/home</a> for more information. To add your name on our email list, please contact Kyoko Sato at <a href="mailto:ksato@fas.harvard.edu">ksato@fas.harvard.edu</a>.</p>

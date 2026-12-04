@@ -1,46 +1,21 @@
 ---
 title: "Memorious: Building Infinite Memory with AI"
-date: 2026-05-28
+date: 2025-09-25
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 25, 2025"
 news_article: true
 lead_image: 'images/live/2025-09/Memorious%20logo%203x2.jpg'
-lead_image_alt: 'Memorious logo'
+lead_image_alt: "Memorious logo"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/2025/09/memorious-building-infinite-memory-ai
 ---
+
 <p class="rp-dateline">September 25, 2025</p>
-
-Forgetting is universal—conversations, names, moments all slip away. But what if it were optional? That's the ambitious vision behind [Memorious](http://memorious.io/), a company founded by Spandan Madan and Gabriel Kreiman at Harvard. Their goal is to reinvent human memory using AI, building tools that allow people to recall experiences, conversations, and information instantly without searching or prompting.
-
-## From Research to Reality
-
-The science powering Memorious originates from Gabriel's lab at Harvard. As a Professor of Neuroscience and AI at Harvard Medical School, Gabriel has spent decades researching how the brain encodes and retrieves memory. His lab's findings formed the technological foundation for the company. He partnered with Spandan Madan, a Harvard Computer Science PhD with extensive machine learning experience from Microsoft, Adobe, and IIT. Together they recognized the chance to merge neuroscience and AI to create what they term "Ambient Intelligence."
-
-Memorious builds a "Memorome" for each user—an organized record of all memories drawn from conversations, documents, photos, and location data. The system resurfaces memories contextually and in real time, mimicking the human brain but with perfect recall.
-
-## Shaped by Customers
-
-With backing from the IQSS Startup Foundry, the founders dove into customer discovery. Mentors and experienced operators guided them through early-stage company building. They interviewed over 50 potential users, including older adults dealing with memory loss, project managers handling complex information, and AI developers interested in agents with human-like memory. They encountered both urgency and opportunity. Older adults described being "desperate" for help, while professionals saw clear value in tools preserving organizational knowledge.
-
-These insights shaped their consumer iOS app (now in beta) and inspired an enterprise API for memory extraction and retrieval. They're collaborating with design partners to identify new, memory-native workflows that existing AI models cannot address.
-
-## Getting Down to Business
-
-As first-time founders, Spandan and Gabriel had world-class research credentials but limited business training. The Startup Foundry introduced them to commercialization—teaching them to frame their story for investors, design products for real users, and navigate go-to-market strategy. Mentorship from seasoned entrepreneurs helped them refine pitches and build scalable business models.
-
-## Building Momentum
-
-Memorious quickly attracted investor confidence. The team closed a $3M pre-seed round led by Mayfield Fund, with additional top Silicon Valley investors. They're now scaling their engineering team, advancing enterprise partnerships, and moving toward their vision of augmenting human cognition with infinite memory.
-
-Gabriel states: "The IQSS Startup Foundry has played a transformative role in our journey from day zero. We found a family of knowledgeable experts with in-depth expertise whose enthusiasm, camaraderie, and rigor helped us navigate the key challenges."
-
----
-
-*The IQSS Startup Foundry offers startup resources, support, and networks to social scientists at any Harvard school interested in commercializing research with an aspiring entrepreneur.*
-
-**Related:**
-- [Neru Health: From Sleep Challenges to Scaling Chronic Care](../neru-health-startup/)
-- [Building terraFlow: From Lab to Venture-Backed Startup](../terraflow-startup/)
-- [From Harvard Research to National Security: The Story of Thresher](../thresher-national-security/)
+<p dir="ltr"><span>Forgetting is a universally human experience—whether it’s conversations, names, or moments—we all forget. But what if forgetting were optional, and humans could have perfect, infinite memory? This might sound like science fiction, but that’s the bold vision behind&nbsp;</span><a href="http://memorious.io/"><span>Memorious</span></a><span>, a company founded by Spandan Madan and Gabriel Kreiman at Harvard. Their mission is to reinvent human memory with AI, creating tools that let people recall experiences, conversations, and information instantly—without searching or prompting.</span></p><div class="align-center hwp-media hwp-media--small">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="Memorious logo" width="360" height="67" src="../../images/live/2025-09/memorious-logo.png">
+</div>
+</div>
+<h3 dir="ltr"><strong>From Research to Reality</strong></h3><p dir="ltr"><span>The science driving Memorious comes directly from Gabriel’s lab at Harvard. A Professor of Neuroscience and AI at Harvard Medical School, Gabriel has spent decades studying how the brain encodes and retrieves memory. His lab’s discoveries laid the foundation for the company’s technology. He teamed up with Spandan Madan, a Harvard Computer Science PhD with deep experience in machine learning from roles at Microsoft, Adobe, and IIT. Together, they saw the opportunity to combine neuroscience and AI to build what they call “Ambient Intelligence.”</span></p><p dir="ltr"><span>Memorious creates a “Memorome” for each user—an organized record of all your memories drawn from conversations, documents, photos, and location data. This allows the system to resurface memories contextually and in real time, much like the human brain, but with perfect recall.</span></p><h3 dir="ltr"><strong>Shaped by Customers</strong></h3><p dir="ltr"><span>With support from the IQSS Startup Foundry, Spandan and Gabriel immersed themselves in customer discovery. Guided by mentors and experienced operators, they worked through several elements of early-stage company building. Through their customer discovery work, interviewing over 50 potential users, from older adults coping with memory loss, to project managers juggling complex information, and AI developers interested in building agents with human-like memory. They heard both urgency and opportunity. Older adults described being “desperate” for help, while professionals saw clear value in tools that could preserve organizational knowledge.</span></p><p dir="ltr"><span>These insights guided the development of their consumer iOS app, now available in beta, and also inspired an enterprise API for memory extraction and retrieval. They are working closely with design partners to identify new, memory-native workflows which cannot be tackled with existing AI models from OpenAI, Anthropic, or Gemini.&nbsp;</span></p><h3><strong>Getting Down to Business</strong></h3><p dir="ltr"><span>As first-time founders, Spandan and Gabriel brought world-class research experience but little business training. The Startup Foundry gave them their introduction to commercialization—teaching them how to frame their story for investors, design products and experiences for real users, and navigate a go-to-market strategy. With mentorship from seasoned entrepreneurs and industry experts, they learned to do everything from refining pitches to building scalable business models.</span></p><h3 dir="ltr"><strong>Building Momentum</strong></h3><p dir="ltr"><span>Backed by this foundation, Memorious quickly gained investor confidence. The team closed a $3M pre-seed round led by Mayfield Fund, alongside other top Silicon Valley investors. With this support, they are scaling their engineering team, advancing their enterprise partnerships, and moving closer to their vision of augmenting human cognition by endowing humans with infinite memory.</span></p><p><span>Gabriel shares: "The IQSS Startup Foundry has played a transformative role in our journey from day zero. From educating me in the basics of how to go from research results to building a business strategy and plan, to making connections, to helping through multiple rounds of revising our pitch, I found a family of knowledgeable experts with in-depth expertise. Their enthusiasm, camaraderie, and rigor helped us navigate the key challenges and provided inspiration throughout the way."</span></p><h3 dir="ltr"><strong>Looking Ahead</strong></h3><p dir="ltr"><span>The story of Memorious shows what happens when groundbreaking research meets entrepreneurial guidance. With strong Harvard roots, innovative technology, and early market validation, Memorious is on a path to transform how people and organizations remember.</span></p>
+<div class="rp-cta"><div class="rp-cta__intro"><p>The IQSS Startup Foundry provides startup resources, support, and networks to social scientists at any Harvard school who are interested in working with an aspiring entrepreneur to explore commercializing research.</p></div><p class="rp-cta__links"><a class="rp-cta__button" href="https://www.iq.harvard.edu/iqss-startup-foundry-stories">Read more success stories</a></p></div>

@@ -1,19 +1,16 @@
 ---
 title: "OpenDP Seeks Interviewees for Software Study"
-date: 2026-05-28
+date: 2022-07-12
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "July 12, 2022"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/opendp_logo_square.png'
-lead_image_alt: 'Open DP logo with starburst icon and name'
+lead_image_alt: "Open DP logo with starburst icon and name"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/opendp-seeks-interviewees-software-study
 ---
+
 <p class="rp-dateline">July 12, 2022</p>
-
-The OpenDP Project is seeking data analysts, researchers, and data professionals to participate in a software usability study focused on DP Creator, an innovative application designed to make differential privacy more accessible to practitioners without deep technical expertise in privacy mathematics. This research study aims to gather valuable feedback that will shape the development of tools that enable broader adoption of privacy-preserving data analysis methods.
-
-DP Creator represents an important step toward democratizing differential privacy by providing intuitive interfaces for creating differentially private analyses without requiring users to understand the underlying mathematical complexities. The software study will involve testing the application with realistic data analysis tasks, providing feedback on the user interface and workflow, and sharing insights about how differential privacy tools can better serve the needs of working data analysts. Participants' experiences and suggestions will directly inform ongoing development to make the tool more effective and user-friendly.
-
-This call for participants reflects OpenDP's commitment to building practical, usable tools that bring the benefits of differential privacy to a wide range of organizations and use cases. Data analysts from academic research, government agencies, healthcare organizations, and private sector companies are all encouraged to consider participating. The study provides an opportunity to contribute to the future of privacy-preserving data analysis while gaining early exposure to emerging technologies that may become increasingly important in data practice. Interested individuals can find more information about participation requirements and how to volunteer on the OpenDP website.
+<p>OpenDP is&nbsp;looking for data analysts and data managers to participate in testing the DP Creator application via an online interview. The software uses “differential privacy,” a concept not yet widely-known beyond data privacy experts.</p><p><a href="https://opendp.org/">OpenDP</a>, a joint project incubated by IQSS with the Harvard School of Engineering and Applied Sciences,&nbsp;is an effort to build a trustworthy suite of open-source privacy-protective tools in order to enable academic, government, and industry, institutions to safely and confidently share sensitive data that supports scientifically oriented research and exploration in the public interest.&nbsp;</p><p><strong>The objectives</strong> of the study are:</p><ol><li>To investigate the suitability and effectiveness of our proposed explanations in conveying differential privacy (DP) to potential users, and</li><li>To explore users’ perceptions, understanding, and experience of the different steps of the DP Creator tool including how the tool may be used to reach their data analysis goals as well as the problems they may encounter.</li></ol><p><strong>To be eligible to participate</strong> in the study, you must be at least 18 years old and be located in the United States at the time of the interview; participants should&nbsp;<em>not</em>&nbsp;be experienced with differential privacy.</p><p>The interview will take place over Zoom and is estimated to last about 75 minutes.</p><p>For more information on the study and how to participate, visit the <a href="https://sites.harvard.edu/opendp-study/">OpenDP User Study page</a>. For more information on OpenDP, visit <a href="https://opendp.org/">opendp.org</a>.</p>

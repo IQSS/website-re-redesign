@@ -1,39 +1,21 @@
 ---
 title: "Building terraFlow: How an Idea in the Lab Grew Into a Venture-Backed Startup"
-date: 2026-05-28
+date: 2025-09-18
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "September 18, 2025"
 news_article: true
 lead_image: 'images/live/2025-09/terraflow-logo-black_bkgd.png'
-lead_image_alt: 'terra Flow logo'
+lead_image_alt: "terra Flow logo"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/2025/09/building-terraflow-how-idea-lab-grew-venture-backed-startup
 ---
+
 <p class="rp-dateline">September 18, 2025</p>
-
-Dan Freeman, a Harvard PhD student in Biology and Biomedical Sciences, had prior experience with single-cell technology and pharma trials. Convinced there was a better approach, he began experimenting with artificial intelligence and arrived at his breakthrough concept. His vision involved using AI to accelerate drug discovery, and he had developed an early prototype. What he needed was guidance on commercialization—identifying customers, refining his pitch, and building a business plan. The IQSS Startup Foundry provided that support.
-
-terraFlow emerged from a straightforward but bold premise: merging pharmaceutical companies' internal data with the enormous body of scientific literature to identify biologically meaningful biomarkers. In drug development, these signals can determine whether a trial fails or produces a life-saving therapy. Freeman's technology aimed to accelerate that process by analyzing millions of research papers and connecting them to patient outcomes.
-
-## Learning to Speak the Language of Customers
-
-Through the Startup Foundry, Dan worked with industry, technology, and business experts. He learned to pivot from discussing algorithmic sophistication to articulating the problems his tool solved for pharma scientists and executives. Structured customer discovery exercises helped him book more conversations, improve his questions, and reshape his messaging. As he recalls: "The question isn't just what the AI can do, but how it helps someone hit their clinical milestones faster."
-
-## From Pitch to Pre-Seed Success
-
-The narrative refinement paid dividends. With a sharpened story and coaching from Foundry mentors, Freeman pitched investors and closed a $750,000 pre-seed round, with $600,000 coming from Boston-based Underscore VC. The capital provided 18 months of runway tied to three milestones: launching terraFlow 2.0, closing enterprise deals, and reaching positive cash flow.
-
-The company debuted at the international CYTO conference in Edinburgh, where Dan and his team unveiled terraFlow 2.0 to an audience of scientists and industry leaders. Shortly after, the startup began piloting its AI with AstraZeneca, Vertex, Regeneron, Boehringer Ingelheim, and Eli Lilly. By the following quarter, terraFlow had doubled its active demos, deployed its platform inside AstraZeneca's clinical trial datasets, and built a sales pipeline exceeding $600,000.
-
-## Turning Science into Impact
-
-terraFlow also reinforced its competitive moat by mining 100,000 scientific papers (targeting one million), filing two U.S. patents, and establishing itself as an industry player. Alongside customer calls and enterprise pilots, Dan pitched on larger stages—most notably at Harvard Business School's Shark Tank, where he faced off against Kevin O'Leary, "Mr. Wonderful."
-
-The path from idea to venture-backed company is seldom linear. For Dan, the Foundry's mentors and experts served as a compass through early uncertainty: helping him listen to customers, craft a compelling story, and build investor confidence. Today, with institutional backing, industry pilots, and growing ARR, terraFlow demonstrates that combining science, storytelling, and support can transform a bold idea into a company capable of changing how drugs are developed.
-
-Dan explains: "The Startup Foundry helped me connect the dots. I had the science, but they showed me how to shape it into something customers wanted."
-
----
-
-*The IQSS Startup Foundry provides startup resources, support, and networks to social scientists at any Harvard school who are interested in working with an aspiring entrepreneur to explore commercializing research.*
+<div class="align-right hwp-media hwp-media--small">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="terra Flow logo" width="360" height="240" src="../../images/live/2025-09/terraflow-logo-black_bkgd.png">
+</div>
+</div>
+<p>Dan Freeman, a Harvard PhD student in Biology and Biomedical Sciences, had worked with single-cell technology and pharma trials before and knew there had to be a better way. Fluent in technology development and fascinated with the power of artificial intelligence (AI), Dan started experimenting when he hit his aha moment. His vision for using AI to accelerate drug discovery had an early prototype and a powerful idea. Now what he needed was clarity about how to take this research and find the commercializing path—his customers, his pitch, and his business plan forward. That’s where the Startup Foundry came in.</p><p><a href="https://terraflow.app/"><span>terraFlow</span></a><span> was born from a simple but ambitious premise: combine pharmaceutical companies’ internal data with the vast ocean of scientific literature to uncover biologically meaningful biomarkers. In drug development, these signals can mean the difference between a failed trial and a life-saving therapy. Freeman’s technology promised to speed up that process by mining millions of research papers and linking them to patient outcomes.</span></p><h3><strong>Learning to Speak the Language of Customers</strong></h3><p>During his time with the <a href="https://www.iq.harvard.edu/startup-foundry" title="The IQSS Startup Foundry [old]">Startup Foundry</a>, Dan was able to take advantage of working with industry, technology, and business experts. He learned to shift from talking about the brilliance of the algorithm to the problems it solved for scientists and executives inside big pharma. Through structured exercises in customer discovery, Dan began booking more conversations, asking better questions, and reshaping how he described terraFlow. “The question isn’t just what the AI can do,” he recalls, “but how it helps someone hit their clinical milestones faster.”</p><h3><strong>From Pitch to Pre-Seed Success</strong></h3><p>The storytelling work paid off. Armed with a sharper narrative and coaching from Foundry mentors, Freeman pitched investors and closed a $750,000 pre-seed round, including $600,000 from Boston-based Underscore VC. The funding provided 18 months of runway and set three clear milestones: launch terraFlow 2.0, close enterprise deals, and reach positive cash flow.</p><p>The company’s debut came at the international CYTO conference in Edinburgh, where Dan and his team unveiled terraFlow 2.0 to a hall filled with scientists and industry leaders. Soon after, the startup was piloting its AI with AstraZeneca, Vertex, Regeneron, Boehringer Ingelheim, and Eli Lilly. By the following quarter, terraFlow had doubled its active demos, deployed its platform inside AstraZeneca’s clinical trial datasets, and grown a sales pipeline worth more than $600,000.</p><h3><strong>Turning Science into Impact</strong></h3><p>Meanwhile, terraFlow strengthened its moat: mining 100,000 scientific papers (on the way to one million), filing two U.S. patents, and establishing itself as an industry player. Alongside the grind of customer calls and enterprise pilots, Dan found himself pitching on bigger stages—most memorably at Harvard Business School’s Shark Tank, where he went toe to toe with Kevin O’Leary, “Mr. Wonderful.”</p><p>The journey from idea to venture-backed company is rarely linear. For Dan, the Foundry mentors and experts offered a compass in the early fog: helping him listen to customers, tell a resonant story, and build investor confidence. Today, with institutional backing, industry pilots, and growing ARR, terraFlow is proving that the right combination of science, storytelling, and support can turn a bold idea into a company with the power to change how drugs are developed.</p><p>Dan explains, “The Startup Foundry helped me connect the dots. I had the science, but they showed me how to shape it into something customers wanted and investors could get behind—and I got to do it alongside a community of mentors and experts who really cared about helping me succeed.”</p>
+<div class="rp-cta"><div class="rp-cta__intro"><p>The IQSS Startup Foundry provides startup resources, support, and networks to social scientists at any Harvard school who are interested in working with an aspiring entrepreneur to explore commercializing research.</p></div><p class="rp-cta__links"><a class="rp-cta__button" href="https://www.iq.harvard.edu/iqss-startup-foundry-stories">Read more success stories</a></p></div>

@@ -1,19 +1,16 @@
 ---
 title: "Registration is Open for the Winter 2022 GIS Institute"
-date: 2026-05-28
+date: 2021-10-25
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 25, 2021"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/jeff_blossom_training_square.png'
-lead_image_alt: 'Computer lab training session'
+lead_image_alt: "Computer lab training session"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/registration-open-winter-2022-gis-institute
 ---
+
 <p class="rp-dateline">October 25, 2021</p>
-
-Harvard's Center for Geographic Analysis is pleased to announce that registration is now open for the Winter 2022 GIS Institute, a comprehensive two-week intensive training course that provides participants with foundational and advanced skills in geographic information systems and spatial analysis. This immersive program is designed for graduate students, postdoctoral researchers, faculty members, and professionals who want to incorporate spatial analysis into their research or professional practice.
-
-The GIS Institute offers structured, hands-on instruction covering essential GIS concepts, software tools, and analytical techniques. Participants learn to work with spatial data, create compelling maps, perform sophisticated geographic analyses, and integrate GIS methods into research workflows. The intensive format allows for deep engagement with the material, progressing from fundamental concepts to advanced applications over the two-week period. Expert instructors from the Center for Geographic Analysis provide personalized guidance, helping participants overcome learning challenges and connect GIS methods to their specific research questions.
-
-This training opportunity is particularly valuable for researchers whose work involves spatial dimensions—whether analyzing demographic patterns, environmental systems, political geography, historical change, or any phenomenon that varies across space. The skills gained during the Institute enable participants to ask and answer spatially-informed research questions with rigor and sophistication. The Winter 2022 offering provides an ideal opportunity to develop these valuable capabilities during the academic break. Interested individuals are encouraged to review the curriculum details and register early, as spaces in this popular program are limited.
+<p>	Twice a year in January and June, the CGA offers a two-week intensive training course in geographic information systems (GIS), designed for Harvard graduate students, post-doctoral fellows, faculty, and other researchers who want to learn spatial analysis and apply GIS methods in their research.</p><p>	Through the program's nine days, participants will be introduced to:</p><ul>	<li>		Geographic information science and technology	</li>	<li>		Spatial data development, management, and manipulation; spatial analysis concepts, tools, and procedures	</li>	<li>		Hands-on use of ArcGIS and similar software	</li>	<li>		Tours of GIS resources on campus, guest speakers from diverse disciplines introducing research with GIS in their fields,&nbsp;and	</li>	<li>		One-on-one consultation and step-by-step guidance through the participants’ individual projects. The last day of the program will be devoted to project presentations.	</li></ul><p>	The next offering on January 4th–14th 2022 will be the first time we resume in-class teaching after three virtual sessions in the past year and a half. There are still a few seats available. The application deadline is <strong>Friday, Oct&nbsp;29</strong>.</p><p>	To apply, please visit <a href="https://gis.harvard.edu/event/gis-institute-winter-2022">https://gis.harvard.edu/event/gis-institute-winter-2022</a>.</p><p>	&nbsp;</p><p>	For questions, please contact Wendy Guan at&nbsp;<a href="mailto:wguan@cga.harvard.edu">wguan@cga.harvard.edu</a>.</p><p>	&nbsp;</p><p>	&nbsp;</p>

@@ -1,39 +1,20 @@
 ---
 title: "A New Industry-Academic Initiative at IQSS"
-date: 2026-05-28
+date: 2025-04-16
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 16, 2025"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/iqss_logo_3x2.jpg'
-lead_image_alt: 'IQSS logo'
+lead_image_alt: "IQSS logo"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/new-industry-academic-initiative-iqss
 ---
+
 <p class="rp-dateline">April 16, 2025</p>
-
-IQSS has announced a new initiative designed to transform academic social science research into market-ready startup ventures. The new industry-academic connections being built will help social scientists increase scholarship impact, harvest data and resources from the commercial world for research, and enable universities and businesses to learn from each other more effectively.
-
-As part of this effort, IQSS welcomes the "Startup Foundry" (with a new name to be chosen soon), which has been moved from its previous home at Harvard Business School. The initiative is led by its director and newest IQSS team member, Debi Kleiman, and is supported by contributors Kelly and Carla Kimball.
-
-## Social Science Startups
-
-While numerous natural science faculty create commercial startups, very few social science faculty have taken advantage of such opportunities. IQSS aims to change this and thereby improve academic social science, advance industry-academic collaboration, and create substantial public good. Social science research, including behavioral science innovations, lies at the heart of some of the largest tech companies and other businesses.
-
-The goal of social science research is to create, preserve, and disseminate knowledge about people and society. In recent decades, quantitative social sciences have shifted from studying phenomena to solving problems, making discoveries, designing public policies, and developing innovative methods that turn qualitative information into quantitative insights.
-
-Industry collaborations can unlock vast datasets, knowledge, and expertise. Both sectors possess complementary resources: "industries and governments now hold the majority of the world's data about the people we study, while the academy develops the pathbreaking methods to analyze them." Establishing this information flow greatly increases the potential for success on both sides.
-
-## Building on Proven Success
-
-The Startup Foundry, in just its first year and a half, has already helped stand up nine new ventures from research labs across Harvard, with five "graduating" to the next stage of their entrepreneurial journey. Examples include:
-
-- One startup received a $3M grant and joined the top startup accelerator program in San Francisco
-- Another closed an $800K venture capital round
-- A third now has a multi-million dollar pipeline of hospital contracts that will increase maternal health outcomes
-
-IQSS also has a long history of incubating research projects that outgrow their roots. Some have become larger research projects, external nonprofits, centers at IQSS or other parts of Harvard, and about a dozen have become successful companies. IQSS hopes to formalize and build on these efforts in collaboration with the Harvard Office of Technology Development (OTD) and other key stakeholders across the University.
-
-## Get Involved
-
-Faculty founders interested in exploring new ventures and other types of industry collaboration are encouraged to contact Debi Kleiman at dkleiman@iq.harvard.edu.
+<p>To: IQSS Community<br>From: Gary King, Director of IQSS<br>Re: A New Industry-Academic Initiative at IQSS</p><div class="align-right hwp-media hwp-media--small">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">    <img alt="two orange rings interlocked and stacked vertically with the text IQSS" width="360" height="360" src="../../images/live/iqss-square-logo_transparent.png">
+</div>
+</div>
+<p>We are excited to announce a new IQSS initiative designed to transform academic social science research into market-ready startup ventures. The new industry-academic connections we are building will help social scientists increase the impact of their scholarship; harvest data, knowledge, and other resources from the commercial world for research; and enable the university and commercial sectors to learn from each other faster and more effectively.</p><p>As part of this effort, we are thrilled to welcome to the IQSS community the "Startup Foundry" (with a new name to be chosen soon!), which we have just moved from its previous home at the Harvard Business School; its director and newest IQSS team member, Debi Kleiman; and especially the generous support from our visionary contributors, Kelly and Carla Kimball.</p><p>To join other faculty founders exploring the creation of new ventures and other types of industry collaboration, please contact Debi.&nbsp;</p><h2>Social Science Startups</h2><p>Although numerous faculty in the natural sciences create commercial startups, very few social science faculty have taken advantage of such opportunities. We aim to change this – and thus improve academic social science, advance industry-academic collaboration, and create substantial public good. Social science research, including behavioral science innovations, lie at the heart of some of the largest tech companies and other businesses, many of which now use our innovations and hire our students.&nbsp;</p><p>The goal of social science research is to create, preserve, and disseminate knowledge about people and society. In recent decades, the quantitative social sciences have been moving from studying phenomena to solving problems, making discoveries, designing new public policies, and developing innovative methods that turn qualitative information into quantitative insights. Working closely with industry is one of the best ways of accomplishing these academic goals. Industry collaborations can unlock vast datasets, knowledge, and expertise; improve academic work; and create substantial public good. Both sectors possess complementary resources: industries and governments now hold the majority of the world's data about the people we study, while the academy develops the pathbreaking methods to analyze them. Establishing this flow of information greatly increases the potential for success on both sides.</p><h2>Building on Proven Success</h2><p>The Startup Foundry, which we are moving from HBS, has, in just its first year and a half, already helped stand up nine new ventures from research labs across Harvard, with five "graduating" to the next stage of their entrepreneurial journey. Here are a few examples: One startup received a $3M grant and joined the top startup accelerator program in San Francisco; another closed an $800K venture capital round. A third now has a multi-million dollar pipeline of hospital contracts that will increase maternal health outcomes.</p><p>IQSS also has a long history of incubating research projects that outgrow their roots. Some have become larger research projects, some external nonprofits, some centers at IQSS or at other parts of Harvard, and about a dozen have become successful companies. We hope to formalize and build on these efforts in collaboration with the Harvard Office of Technology Development (OTD) and other key stakeholders across the University.</p><h2>Get Involved</h2><ul><li>We are now offering support to interested faculty. If you have ideas or need advice on industry engagement, please contact Debi.</li><li>Help us rename the initiative: Submit suggestions to Debi (<a href="mailto:dkleiman@iq.harvard.edu">dkleiman@iq.harvard.edu</a>) by April 23rd, with prizes for the winner!</li><li>Contact Debi if you're interested in contributing to discussions about program design or effective faculty engagement.</li></ul><p>Please let me know if you have any questions.</p><p>Gary King</p><p>Director, Institute for Quantitative Social Science<br><a href="mailto:king@harvard.edu">king@harvard.edu</a></p><p>&nbsp;</p>

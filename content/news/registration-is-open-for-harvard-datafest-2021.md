@@ -1,19 +1,16 @@
 ---
 title: "Registration is open for Harvard DataFest 2021"
-date: 2026-05-28
+date: 2020-12-18
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "December 18, 2020"
 news_article: true
 lead_image: 'images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg'
-lead_image_alt: 'iqss_square_logo_no_text.'
+lead_image_alt: "iqss_square_logo_no_text."
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/registration-open-harvard-datafest-2021
 ---
+
 <p class="rp-dateline">December 18, 2020</p>
-
-Harvard's Institute for Quantitative Social Science is excited to announce that registration is now open for Harvard DataFest 2021, an intensive bootcamp designed to help researchers develop, refine, and advance their research projects through hands-on learning and collaborative problem-solving. This immersive event brings together graduate students, postdoctoral researchers, and faculty members working across the social sciences to tackle methodological challenges and accelerate their scholarly work.
-
-DataFest provides participants with concentrated time to work on their research while accessing expert guidance on quantitative methods, computational tools, and data management strategies. The bootcamp format combines structured workshops on specific technical topics with dedicated project time where attendees can apply new skills to their own research questions. Experienced instructors and peer participants create a collaborative learning environment where researchers can troubleshoot challenges, discover new approaches, and make meaningful progress on projects that might otherwise stall due to technical obstacles.
-
-The event is particularly valuable for researchers who need focused time away from regular responsibilities to push projects forward, learn new methodological techniques, or overcome specific analytical hurdles. Whether you're working with survey data, administrative records, textual corpora, or experimental datasets, DataFest offers tools and expertise to enhance your research. The 2021 virtual format ensures accessibility for researchers regardless of location while maintaining the intensive, productive atmosphere that makes DataFest such a valuable experience. Registration details and program information are available on the IQSS website.
+<p>	We are excited to announce that registration is now open for Harvard DataFest 2021.</p><p>	A collaboration among several Harvard institutions and organized by IQSS, <a href="https://projects.iq.harvard.edu/datafest2021">DataFest </a>is a&nbsp;bootcamp that provides support to participants as they develop their own research project focusing on COVID-19. Each day will cover key parts of the research data lifecycle (data acquisition, cleaning, visualization, analysis, and dissemination) and highlight best practices.&nbsp;</p><p>	The upcoming Harvard DataFest will be held remotely on <strong>January 19-22, 2021</strong>&nbsp;beginning with a keynote speech from IQSS faculty affiliate <a href="../../people/latanya-sweeney/">Latanya Sweeney</a>.&nbsp;</p><p>	To see the full program and to register, please visit the Harvard DataFest website:&nbsp;<a href="https://projects.iq.harvard.edu/datafest2021">https://projects.iq.harvard.edu/datafest2021</a></p>

@@ -1,19 +1,20 @@
 ---
 title: "Dataverse Software 6.6 Release"
-date: 2026-05-28
+date: 2025-04-18
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "April 18, 2025"
 news_article: true
 lead_image: 'images/live/dataverse_project_logo_square.png'
-lead_image_alt: 'Dataverse Project logo'
+lead_image_alt: "Dataverse Project logo"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/dataverse-software-66-release
 ---
+
 <p class="rp-dateline">April 18, 2025</p>
-
-The Dataverse Project announces the release of version 6.6, delivering important bug fixes and new features that continue to advance the platform's capabilities as the world's most widely adopted open-source research data repository software. This release reflects the collaborative efforts of the global Dataverse community, combining contributions from developers at institutions worldwide to improve functionality, stability, and user experience.
-
-Version 6.6 introduces features that enhance both researcher and administrator workflows. Improvements to data management capabilities make it easier to organize, describe, and share research datasets according to community standards and funder requirements. Enhanced search and discovery features help users find relevant data more efficiently, while new APIs and integration points support more sophisticated connections with institutional systems and research tools. Administrative enhancements provide repository managers with improved monitoring, reporting, and configuration options to tailor their Dataverse installations to local needs.
-
-Bug fixes in this release address issues reported by the active user community, resolving problems that affected specific use cases and improving overall system stability. Performance optimizations ensure the platform continues to scale effectively as data collections grow and usage increases. Repository administrators are encouraged to review the detailed release notes and plan their upgrades to take advantage of these improvements. The continued evolution of Dataverse reinforces its role as essential infrastructure for open science, supporting thousands of researchers worldwide in sharing and preserving their scholarly data.
+<div class="align-right hwp-media hwp-media--full-width">
+<div class="field field--name-field-media-image field--type-image field--label-hidden">  <img src="../../images/live/dataverse_project_logo_square.png" width="500" height="500" alt="Dataverse Project logo">
+</div>
+</div>
+<p>Dataverse 6.6 is now available, with several important bug fixes and new features.</p><h2><strong>Bug fixes</strong></h2><p>Dataverse 6.6 fixes the following bugs, including:</p><ul><li>A bug which causes users of the Anonymous Review URL to have some metadata of published datasets withheld has been fixed. See&nbsp;<a href="https://github.com/IQSS/dataverse/issues/11202">#11202</a>&nbsp;and&nbsp;<a href="https://github.com/IQSS/dataverse/pull/11164">#11164</a>.</li><li>On the Advanced Search page, the metadata fields are now displayed in the correct order as defined in the TSV file via the displayOrder value, making the order the same as when you view or edit metadata. Note that fields that are not defined in the TSV file, like the "Persistent ID" and "Publication Date", will be displayed at the end. See&nbsp;<a href="https://github.com/IQSS/dataverse/issues/11272">#11272</a>&nbsp;and&nbsp;<a href="https://github.com/IQSS/dataverse/pull/11279">#11279</a>.</li><li>The file page version table now shows whether a file has been replaced. See&nbsp;<a href="https://github.com/IQSS/dataverse/issues/11142">#11142</a>&nbsp;and&nbsp;<a href="https://github.com/IQSS/dataverse/pull/11145">#11145</a>.</li><li>The OpenAIRE metadata export format can now correctly process one or multiple productionPlaces as geolocation. See&nbsp;<a href="https://github.com/IQSS/dataverse/issues/9546">#9546</a>&nbsp;and&nbsp;<a href="https://github.com/IQSS/dataverse/pull/11194">#11194</a></li></ul><h2><strong>New features</strong></h2><p>New release 6.6 features include:</p><ul><li>Payara and Solr infrastructure updates</li><li>Metadata fields can be "display on create" per collection</li><li>Support for ORCIDs linked to accounts</li><li>Version notes</li><li>Harvesting from DataCite</li><li>Citations using Citation Style Language (CSL)</li><li>License metadata enhancements</li><li>New metadata blocks for 3D objects and archival purposes</li><li>Metadata fields now support range searches (dates, integers, etc.)</li><li>More accurate search highlighting</li><li>Collections can be moved by using the superuser dashboard</li></ul><p>Thanks to all community members who contributed code, suggestions, bug reports, and other assistance across the project.</p><p>For a complete list of code changes in this release, see the GitHub 6.6&nbsp;<a href="https://github.com/IQSS/dataverse/releases/tag/v6.6">Milestone</a>.&nbsp;</p><p><a href="https://github.com/IQSS/dataverse/releases/tag/v6.6">View release details and upgrade instructions here</a>.</p>

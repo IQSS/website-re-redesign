@@ -1,39 +1,17 @@
 ---
 title: "From Harvard Research to National Security Innovation: The Story of Thresher"
-date: 2026-05-28
+date: 2025-10-09
 draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "October 09, 2025"
 news_article: true
 lead_image: 'images/live/2025-10/Two-Six-Tech-Products-M3-Logo-and-Text%20sq2.jpg'
-lead_image_alt: 'Two Six M3 logo'
+lead_image_alt: "Two Six M3 logo"
 latest_news: true
+source_url: https://www.iq.harvard.edu/news/2025/10/harvard-research-national-security-innovation-story-thresher
 ---
+
 <p class="rp-dateline">October 09, 2025</p>
-
-In 2015, Weatherhead University Professor Gary King co-founded Thresher, a company born from his academic research at Harvard's Institute for Quantitative Social Science (IQSS).
-
-Thresher's origins trace back to two groundbreaking research programs. The first focused on censorship and fabrication of Chinese social media posts, conducted with then graduate students Patrick Lam (now at Airbnb), Jennifer Pan (now professor at Stanford), and Molly Roberts (now professor at UCSD). While analyzing data from an earlier startup, Crimson Hexagon (now Brandwatch), King and his collaborators discovered a method to download Chinese social media content before it could be censored by the government. This serendipitous finding gave them access to the entire corpus of posts Chinese citizens were not allowed to read, becoming the foundation for deeper analysis of online information manipulation.
-
-The second research program improved automated text analysis. Together, these innovations positioned Thresher to combine signal-rich data, novel quantitative methods, and world-class qualitative expertise to help government and corporate leaders understand China, even when signals had been censored, fabricated, or obscured.
-
-Unlike many startups, Thresher was bootstrapped and profitable from day one, and the team deliberately turned down all outside investment offers. This independence enabled rapid growth, fidelity to its mission, and the simultaneous advancement of scholarly research while developing tools at the intersection of technology, social science, and security.
-
-In May 2022, Thresher was acquired by Two Six Technologies, a national security technology firm backed by the Carlyle Group. Following the acquisition, Thresher's core technology was rebranded as the Media Manipulation Monitor (M3) and added to Two Six's suite of advanced data and cyber capabilities.
-
-Today, M3 continues the work begun at IQSS: detecting, analyzing, and contextualizing manipulation of online information at scale and using it as a unique window into what otherwise secretive authoritarian leaders are planning.
-
-Reflecting on the journey, Professor King emphasizes the importance of commercial pathways for social science:
-
-> "Working closely with industry is one of the best ways of accomplishing the goals of academia. Commercializing research opens incredible opportunities for academics, unlocking vast datasets, enabling stronger science, and generating public good that universities alone can't always achieve."
-
-For King, Thresher's sale was not just a business milestone but another proof of concept: that social science research, when paired with entrepreneurial execution, can meaningfully shape industries and strengthen democratic resilience.
-
----
-
-*The IQSS Startup Foundry provides startup resources, support, and networks to social scientists at any Harvard school interested in working with an aspiring entrepreneur to explore commercializing research.*
-
-**Related:**
-- [Memorious: Building Infinite Memory with AI](../memorious-building-infinite-memory/)
-- [Neru Health: From Sleep Challenges to Scaling Chronic Care](../neru-health-startup/)
+<h2 dir="ltr"><strong>From Harvard Research to National Security Innovation: The Story of Thresher</strong></h2><p dir="ltr"><span>In 2015, Weatherhead University Professor&nbsp;</span><a href="http://gking.harvard.edu"><span>Gary King</span></a><span> co-founded a company that would bridge the worlds of academia and industry. That company was Thresher, a venture born out of his academic research at Harvard’s Institute for Quantitative Social Science (IQSS).</span></p><p dir="ltr"><span>The origins of Thresher trace back to two groundbreaking research programs. The first focused on censorship and fabrication of Chinese social media posts, conducted with then graduate students </span><a href="https://www.linkedin.com/in/pkphlam/"><span>Patrick Lam</span></a><span> (now at Airbnb), </span><a href="https://politicalscience.stanford.edu/people/jennifer-pan"><span>Jennifer Pan</span></a><span> (now professor at Stanford), and </span><a href="https://polisci.ucsd.edu/people/faculty/faculty-directory/currently-active-faculty/roberts-profile.html"><span>Molly Roberts</span></a><span> (now professor at UCSD). In the process of analyzing data from an earlier startup, Crimson Hexagon (now Brandwatch), King and his collaborators discovered a way to download Chinese social media content before it could be censored by the government. This serendipitous finding, giving them access to the entire corpus of posts the Chinese people could not read because they were not allowed to, became the foundation for deeper analysis of how information was manipulated online. It also enabled Thresher to understand the interests and accurately predict the actions of the Chinese leaders before anyone else.</span></p><p dir="ltr"><span>The second research program improved automated text analysis. Together, these innovations positioned Thresher to combine “signal-rich data, novel quantitative methods, and world-class qualitative expertise” to help government and corporate leaders understand China, even when the signals they needed had been censored, fabricated, or obscured.</span></p><p dir="ltr"><span>Unlike many startups, Thresher was bootstrapped and profitable from day one, and the team deliberately turned down all outside investment offers. This independence enabled the team to grow rapidly, stay true to its mission, and simultaneously advance scholarly research while developing tools at the intersection of technology, social science, and security.</span></p><p dir="ltr"><span>In May 2022, Thresher’s story entered a new chapter. The company was acquired by </span><a href="https://twosixtech.com/"><span>Two Six Technologies</span></a><span>, a national security technology firm backed by the Carlyle Group. Following the acquisition, Thresher’s core technology was rebranded as the&nbsp;</span><a href="https://twosixtech.com/products/m3/"><span>Media Manipulation Monitor (M3)&nbsp;</span></a><span>and added to Two Six’s suite of advanced data and cyber capabilities.</span></p><p dir="ltr"><span>Today, M3 continues the work that began at IQSS: detecting, analyzing, and contextualizing manipulation of online information at scale and using it as a unique window to what otherwise secretive authoritarian leaders are planning. As Two Six Technologies describes it, M3 is designed to “deliver unique insights into foreign disinformation and censorship campaigns,” equipping decision makers with the intelligence they need to respond to rapidly evolving information environments.</span></p><p dir="ltr"><span>Reflecting on the journey from academic research to impactful startup, Professor King emphasizes the importance of commercial pathways for social science:</span></p><p dir="ltr"><em>“Working closely with industry is one of the best ways of accomplishing the goals of academia. Commercializing research opens incredible opportunities for academics, unlocking vast datasets, enabling stronger science, and generating public good that universities alone can’t always achieve.”</em></p><p dir="ltr"><span>For King, the sale of Thresher was not just a business milestone but another proof of concept: that social science research, when paired with entrepreneurial execution, can meaningfully shape industries and strengthen democratic resilience.</span></p><p dir="ltr"><span>From Harvard to the national security frontlines, Thresher’s story is a testament to the power of academic innovation—an idea sparked in a research program, refined through real-world application, and scaled through industry to create lasting impact. See&nbsp;</span><a href="https://docs.google.com/document/d/1kP1960J0NUuaoEFIakXK5p98xFEz13QvEdpwGh_n5aM/edit?tab=t.0"><span>King's tweet stream</span></a><span>, posted at the time of the acquisition.</span></p>
+<div class="rp-cta"><div class="rp-cta__intro"><p>The IQSS Startup Foundry provides startup resources, support, and networks to social scientists at any Harvard school who are interested in working with an aspiring entrepreneur to explore commercializing research.</p></div><p class="rp-cta__links"><a class="rp-cta__button" href="https://www.iq.harvard.edu/iqss-startup-foundry-stories">Read more success stories</a></p></div>

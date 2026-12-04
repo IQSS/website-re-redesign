@@ -3,8 +3,10 @@ title: "Our Impact"
 date: 2026-05-28
 draft: false
 layout: "resource-page"
-hero_image: "images/impact-banner.jpg"
-hero_image_alt: "people talking"
+# Liz's photo through the CGIS skylight (2026-12-04), under the name she
+# gave it. The previous banner, images/impact-banner.jpg, stays in the repo.
+hero_image: "images/Our Impact hero IQSS2026-3267.jpg"
+hero_image_alt: "view through a window of a blue sky and clouds reflected on the windows of the CGIS Knafel Building"
 subtitle: "IQSS encourages and allows researchers to think more expansively and take on projects that would otherwise have been impossible."
 ---
 

@@ -7,7 +7,7 @@ article_count: 340
 ---
 
 <div class="news-grid">
-<a href="dataverse-project-launches-redesigned-website/" class="news-card" aria-label="Dataverse Project launches redesigned website â November 09, 2026">
+<a href="dataverse-project-launches-redesigned-website/" class="news-card" aria-label="Dataverse Project launches redesigned website — November 09, 2026">
 <div class="news-card-image"><img class="graphic" style="--w:117.45%;--h:117.45%;--l:-8.72%;--t:-9.60%" src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 09, 2026</div>
@@ -16,7 +16,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="looking-back-cgas-20th-anniversary-conference/" class="news-card" aria-label="Looking Back on CGA’s 20th Anniversary Conference â November 05, 2026">
+<a href="looking-back-cgas-20th-anniversary-conference/" class="news-card" aria-label="Looking Back on CGA’s 20th Anniversary Conference — November 05, 2026">
 <div class="news-card-image"><img src="../images/live/2026-11/CGA%20conference%202026%20Peter%20Bol%20speaking_J%20Blossom%20photog.png" alt="Peter Bol addresses the conference audience" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 05, 2026</div>
@@ -25,8 +25,8 @@ article_count: 340
 </div>
 </a>
 
-<a href="why-courts-sometimes-undermine-democracy/" class="news-card" aria-label="Why Courts Sometimes Undermine Democracy â October 29, 2026">
-<div class="news-card-image"><img src="../images/live/2026-11/justice-scale-nellie-adamyan-unsplash.jpg" alt="Close-up of scales of justice with a broken chain" /></div>
+<a href="why-courts-sometimes-undermine-democracy/" class="news-card" aria-label="Why Courts Sometimes Undermine Democracy — October 29, 2026">
+<div class="news-card-image"><img style="object-position: 50% 95%" src="../images/live/2026-11/justice-scale-nellie-adamyan-unsplash.jpg" alt="Close-up of scales of justice with a broken chain" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 29, 2026</div>
 <div class="news-card-title">Why Courts Sometimes Undermine Democracy</div>
@@ -34,7 +34,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://current.fas.harvard.edu/stories/researchers-employ-radical-data-transparency-2026-midterm-forecasts" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="FAS Current: Researchers employ radical data transparency in 2026 midterm forecasts â October 23, 2026 (opens in new tab)">
+<a href="https://current.fas.harvard.edu/stories/researchers-employ-radical-data-transparency-2026-midterm-forecasts" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="FAS Current: Researchers employ radical data transparency in 2026 midterm forecasts — October 23, 2026 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:97.95%;--h:91.35%;--l:1.51%;--t:4.20%" src="../images/live/2026-10/electit%20house%20map%202026.png" alt="US Congressional district election map" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 23, 2026</div>
@@ -43,7 +43,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://gking.harvard.edu/electit/#ours_race_rcp_pace-history_err-hist_rp-expected" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="ElectIt: November 2026 Election Forecast â October 16, 2026 (opens in new tab)">
+<a href="https://gking.harvard.edu/electit/#ours_race_rcp_pace-history_err-hist_rp-expected" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="ElectIt: November 2026 Election Forecast — October 16, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2026-10/voting-ballot-silhouette_element5-unsplash.jpg" alt="silhouette of a hand placing a ballot into a ballot box" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 16, 2026</div>
@@ -52,7 +52,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-software-612-release/" class="news-card" aria-label="Dataverse Software 6.12 Release â September 28, 2026">
+<a href="dataverse-software-612-release/" class="news-card" aria-label="Dataverse Software 6.12 Release — September 28, 2026">
 <div class="news-card-image"><img class="graphic" style="--w:117.45%;--h:117.45%;--l:-8.72%;--t:-9.60%" src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 28, 2026</div>
@@ -61,7 +61,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cgis-knafel-k301-computer-lab/" class="news-card" aria-label="CGIS Knafel K301 Computer Lab â August 25, 2026">
+<a href="cgis-knafel-k301-computer-lab/" class="news-card" aria-label="CGIS Knafel K301 Computer Lab — August 25, 2026">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/knafel-computer-lab-k301_2023.jpg" alt="Computers in the K301 lab" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 25, 2026</div>
@@ -70,7 +70,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="scale-iqss-numbers/" class="news-card" aria-label="The Scale of IQSS: By the Numbers â August 17, 2026">
+<a href="scale-iqss-numbers/" class="news-card" aria-label="The Scale of IQSS: By the Numbers — August 17, 2026">
 <div class="news-card-image"><img class="graphic" style="--w:93.48%;--h:93.35%;--l:4.00%;--t:0.80%" src="../images/live/2026-08/IQSS%20logo%20with%20graph.jpg" alt="IQSS logo on a blue-tinted line graph background" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 17, 2026</div>
@@ -79,7 +79,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="directors-harvard-workforce-planning/" class="news-card" aria-label="From the Directors: Harvard Workforce Planning â August 12, 2026">
+<a href="directors-harvard-workforce-planning/" class="news-card" aria-label="From the Directors: Harvard Workforce Planning — August 12, 2026">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/dl1_8376-2.jpg" alt="Downward view of CGIS Knafel's spiral staircase" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 12, 2026</div>
@@ -88,7 +88,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nature-index-ranks-harvard-1-social-science-research-highlighting-iqss/" class="news-card" aria-label="Nature Index Ranks Harvard #1 in Social Science Research, Highlighting IQSS â July 16, 2026">
+<a href="nature-index-ranks-harvard-1-social-science-research-highlighting-iqss/" class="news-card" aria-label="Nature Index Ranks Harvard #1 in Social Science Research, Highlighting IQSS — July 16, 2026">
 <div class="news-card-image"><img class="graphic" style="--w:100.55%;--h:100.55%;--l:-0.36%;--t:-0.46%" src="../images/live/2026-07/nature%20logo.jpg" alt="Nature journal logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 16, 2026</div>
@@ -97,7 +97,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://current.fas.harvard.edu/stories/mahzarin-banaji-gregory-nagy-named-great-immigrants-great-americans" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Mahzarin Banaji honored among Carnegie Foundation's &quot;Great Immigrants&quot; â July 07, 2026 (opens in new tab)">
+<a href="https://current.fas.harvard.edu/stories/mahzarin-banaji-gregory-nagy-named-great-immigrants-great-americans" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Mahzarin Banaji honored among Carnegie Foundation's &quot;Great Immigrants&quot; — July 07, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2026-07/Mahzarin%20Banaji%202026%20%5B2520x3780%5D.jpg" alt="Mahzarin Banaji" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 07, 2026</div>
@@ -106,7 +106,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-going-global/" class="news-card" aria-label="Dataverse Going Global: Expanding an International Data‑Sharing Community â June 29, 2026">
+<a href="dataverse-going-global/" class="news-card" aria-label="Dataverse Going Global: Expanding an International Data‑Sharing Community — June 29, 2026">
 <div class="news-card-image"><img src="../images/live/2026-06/DCM2026-0524%20Dataverse%20community.jpg" alt="Overhead outdoor view of the gathered attendees of the Dataverse Community Meeting 2026" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 29, 2026</div>
@@ -115,7 +115,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2026/06/20-societal-problems-20-solutions/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Using analytics and AI to protect sensitive personal data â June 04, 2026 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2026/06/20-societal-problems-20-solutions/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Using analytics and AI to protect sensitive personal data — June 04, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/gary-king-2018.jpg" alt="Gary King" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 04, 2026</div>
@@ -124,7 +124,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2026/05/lessons-from-ancient-modern-quantum-worlds/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Losing Our Education â May 29, 2026 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2026/05/lessons-from-ancient-modern-quantum-worlds/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Losing Our Education — May 29, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2026-05/Andrew%20ODonohue%202026.jpg" alt="Andrew O'Donohue" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 29, 2026</div>
@@ -133,7 +133,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="class-2026-iqss-whats-next/" class="news-card" aria-label="Class of 2026 at IQSS: What's Next? â May 26, 2026">
+<a href="class-2026-iqss-whats-next/" class="news-card" aria-label="Class of 2026 at IQSS: What's Next? — May 26, 2026">
 <div class="news-card-image"><img src="../images/live/graduation-cap-with-gold-tassle_sq.jpg" alt="Closeup of graduation cap" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 26, 2026</div>
@@ -142,7 +142,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-honors-staff-service-milestones/" class="news-card" aria-label="IQSS Honors Staff Service Milestones â May 12, 2026">
+<a href="iqss-honors-staff-service-milestones/" class="news-card" aria-label="IQSS Honors Staff Service Milestones — May 12, 2026">
 <div class="news-card-image"><img src="../images/live/2026-05/Service%20awardees%202026%20group%201b.jpg" alt="Staff honorees holding their service certificates, two seated in front and 5 standing behind them" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 12, 2026</div>
@@ -151,7 +151,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://salatainstitute.harvard.edu/on-data-centers-local-vibes-matter-more-than-electricity-prices-poll/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="On data centers, local vibes matter more than electricity prices – poll â April 27, 2026 (opens in new tab)">
+<a href="https://salatainstitute.harvard.edu/on-data-centers-local-vibes-matter-more-than-electricity-prices-poll/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="On data centers, local vibes matter more than electricity prices – poll — April 27, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ansolabehere_stephen_2x3_ratio_large.png" alt="ansolabehere_stephen_2x3_ratio_large.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 27, 2026</div>
@@ -160,7 +160,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://gis.harvard.edu/call-papers-2026-cga-conference" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Call for Papers: 2026 CGA Conference â April 13, 2026 (opens in new tab)">
+<a href="https://gis.harvard.edu/call-papers-2026-cga-conference" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Call for Papers: 2026 CGA Conference — April 13, 2026 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:98.46%;--h:98.54%;--l:2.42%;--t:0.61%" src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 13, 2026</div>
@@ -169,7 +169,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://globalflourishingstudy.com/article/the-data-is-available-waves-1-and-2-of-the-global-flourishing-study-are-now-free-to-the-public/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Waves 1 and 2 of the Global Flourishing Study Are Now Open to the Public â April 10, 2026 (opens in new tab)">
+<a href="https://globalflourishingstudy.com/article/the-data-is-available-waves-1-and-2-of-the-global-flourishing-study-are-now-free-to-the-public/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Waves 1 and 2 of the Global Flourishing Study Are Now Open to the Public — April 10, 2026 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:107.15%;--h:90.47%;--l:-3.35%;--t:4.42%" src="../images/live/2026-04/Global%20Flourishing%20Study%20landscape_0.jpg" alt="Global Flourishing Study logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 10, 2026</div>
@@ -178,7 +178,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2026/04/how-forgiving-can-improve-well-being/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="How forgiving can improve well-being â April 08, 2026 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2026/04/how-forgiving-can-improve-well-being/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="How forgiving can improve well-being — April 08, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2026-04/Gazette_040126_Richard_Cowden.jpg" alt="Richard Cowden stands outside under the Human Flourishing Program sign" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 08, 2026</div>
@@ -187,7 +187,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="forgotten-graves-new-lens-colonial-slavery/" class="news-card" aria-label="Forgotten Graves: A New Lens on Colonial Slavery â April 03, 2026">
+<a href="forgotten-graves-new-lens-colonial-slavery/" class="news-card" aria-label="Forgotten Graves: A New Lens on Colonial Slavery — April 03, 2026">
 <div class="news-card-image"><img src="../images/live/2026-04/Jason%20and%20Joseph%20Lamson_burial%20ground%20feature%202026.jpg" alt="Jason Ur kneels next to the headstone of Joseph Lamson" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 03, 2026</div>
@@ -196,7 +196,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://dataverse.org/news/2026/03/dataverse-software-610-release" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Dataverse Software 6.10 Release â March 19, 2026 (opens in new tab)">
+<a href="https://dataverse.org/news/2026/03/dataverse-software-610-release" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Dataverse Software 6.10 Release — March 19, 2026 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:117.45%;--h:117.45%;--l:-8.72%;--t:-9.60%" src="../images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" alt="The Dataverse Project with 3-circle logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 19, 2026</div>
@@ -205,7 +205,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://dukescorner.libsyn.com/site/bob-treacy-from-the-factory-floor-to-harvard-and-30-years-of-java" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Bob Treacy: From the Factory Floor to Harvard and 30 Years of Java â March 17, 2026 (opens in new tab)">
+<a href="https://dukescorner.libsyn.com/site/bob-treacy-from-the-factory-floor-to-harvard-and-30-years-of-java" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Bob Treacy: From the Factory Floor to Harvard and 30 Years of Java — March 17, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-10/Bob-Treacy_2025.jpg" alt="Robert Treacy" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 17, 2026</div>
@@ -214,7 +214,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://i-guide.io/spatial-ai-challenge-2025-26-accepted-projects/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="CGA Project Selected for NSF Challenge â March 02, 2026 (opens in new tab)">
+<a href="https://i-guide.io/spatial-ai-challenge-2025-26-accepted-projects/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="CGA Project Selected for NSF Challenge — March 02, 2026 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:98.46%;--h:98.54%;--l:2.42%;--t:0.61%" src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 02, 2026</div>
@@ -223,7 +223,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/newsplus/pope-leo-xiv-names-epidemiology-professor-human-flourishing-expert-to-vatican-advisory-group/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Pope Leo XIV names epidemiology professor, human flourishing expert to Vatican advisory group â February 20, 2026 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/newsplus/pope-leo-xiv-names-epidemiology-professor-human-flourishing-expert-to-vatican-advisory-group/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Pope Leo XIV names epidemiology professor, human flourishing expert to Vatican advisory group — February 20, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2026-02/gazette_Tyler_Vanderweele_Isolation_NS_415.jpg" alt="Tyler VanderWeele" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 20, 2026</div>
@@ -232,7 +232,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2026/02/preserving-learning-in-the-age-of-ai-shortcuts/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="&quot;Harvard Thinking&quot; - Preserving learning in the age of AI shortcuts â February 18, 2026 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2026/02/preserving-learning-in-the-age-of-ai-shortcuts/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="&quot;Harvard Thinking&quot; - Preserving learning in the age of AI shortcuts — February 18, 2026 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:92.00%;--h:91.42%;--l:4.00%;--t:4.29%" src="../images/live/2026-02/Harvard%20Thinking%20Podcast_banner.jpg" alt="Harvard Thinking podcast banner" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 18, 2026</div>
@@ -241,7 +241,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://dcm2026.com/registration/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Register Early for the Dataverse Community Meeting 2026 â February 16, 2026 (opens in new tab)">
+<a href="https://dcm2026.com/registration/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Register Early for the Dataverse Community Meeting 2026 — February 16, 2026 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2026-02/Dataverse%20Community%20Meeting%202026%20graphic.png" alt="Linear illustration of the Barcelona skyline" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 16, 2026</div>
@@ -250,7 +250,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="art-online-interface/" class="news-card" aria-label="The art of the online interface â February 02, 2026">
+<a href="art-online-interface/" class="news-card" aria-label="The art of the online interface — February 02, 2026">
 <div class="news-card-image"><img class="graphic" style="--w:92.00%;--h:77.09%;--l:4.00%;--t:11.45%" src="../images/live/harvard-iqss/files/sid_logo.png" alt="Sid Research Computing" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 02, 2026</div>
@@ -259,7 +259,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/12/why-self-appraisals-may-not-be-best-way-to-judge-job-performance/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Why self-appraisals may not be best way to judge job performance â December 17, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/12/why-self-appraisals-may-not-be-best-way-to-judge-job-performance/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Why self-appraisals may not be best way to judge job performance — December 17, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-12/Iris-Bohnet_2023.jpg" alt="Iris Bohnet" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 17, 2025</div>
@@ -268,7 +268,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/12/science-needs-contrarians-and-contrarians-need-support/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Science needs contrarians, and contrarians need support â December 10, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/12/science-needs-contrarians-and-contrarians-need-support/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Science needs contrarians, and contrarians need support — December 10, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-12/Gazette_Richard_McNally.jpg" alt="Richard McNally at work in his office" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 10, 2025</div>
@@ -277,7 +277,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-2026-training-schedule/" class="news-card" aria-label="Explore the CGA's 2026 Training Schedule â December 08, 2025">
+<a href="cga-2026-training-schedule/" class="news-card" aria-label="Explore the CGA's 2026 Training Schedule — December 08, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:98.46%;--h:98.54%;--l:2.42%;--t:0.61%" src="../images/live/2025-12/CGA_logo_2025%202x3.png" alt="Center for Geographic Analysis logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 08, 2025</div>
@@ -286,7 +286,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://cbdb.hsites.harvard.edu/making-historical-figure-search-500x-faster" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Making Historical Figure Search 500X Faster â December 01, 2025 (opens in new tab)">
+<a href="https://cbdb.hsites.harvard.edu/making-historical-figure-search-500x-faster" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Making Historical Figure Search 500X Faster — December 01, 2025 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:97.18%;--h:145.77%;--l:1.41%;--t:-22.40%" src="../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 01, 2025</div>
@@ -295,7 +295,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://opendp.org/2025/11/25/launching-the-differential-privacy-deployments-registry/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Launching the Differential Privacy Deployments Registry â November 25, 2025 (opens in new tab)">
+<a href="https://opendp.org/2025/11/25/launching-the-differential-privacy-deployments-registry/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Launching the Differential Privacy Deployments Registry — November 25, 2025 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:108.49%;--h:108.49%;--l:-4.25%;--t:-4.19%" src="../images/live/harvard-iqss/files/opendp_logo_600x400_2024.jpg" alt="OpenDP logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 25, 2025</div>
@@ -304,7 +304,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://www.grid.harvard.edu/mind-2-market" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Mind2Market Demo Day â November 24, 2025 (opens in new tab)">
+<a href="https://www.grid.harvard.edu/mind-2-market" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Mind2Market Demo Day — November 24, 2025 (opens in new tab)">
 <div class="news-card-image"><img class="graphic" style="--w:176.76%;--h:91.44%;--l:-34.60%;--t:5.85%" src="../images/live/2025-12/Mind2Market%20Demo%20Day%202025.jpg" alt="Mind2Market Demo Day. The future of AI isn't theoretical, it's pitching live." /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 24, 2025</div>
@@ -313,7 +313,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/11/is-ai-dulling-our-minds/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Is AI dulling our minds? â November 13, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/11/is-ai-dulling-our-minds/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Is AI dulling our minds? — November 13, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-11/Dan-Levy_med.jpg" alt="Dan Levy" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 13, 2025</div>
@@ -322,7 +322,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://www.cos.io/gfs-wave-data" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Global Flourishing Study Wave 2 Extended Datasets Available Now â November 03, 2025 (opens in new tab)">
+<a href="https://www.cos.io/gfs-wave-data" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Global Flourishing Study Wave 2 Extended Datasets Available Now — November 03, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/global-flourishing-3x2_febsocial-data_now_available.jpg" alt="Global Flourishing Study logo and smiling woman with message, &quot;Data Now Available&quot;" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 03, 2025</div>
@@ -331,7 +331,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="neru-health-startup/" class="news-card" aria-label="Neru Health – From Sleep Challenges to Scaling Chronic Care with AI â October 24, 2025">
+<a href="neru-health-startup/" class="news-card" aria-label="Neru Health – From Sleep Challenges to Scaling Chronic Care with AI — October 24, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:111.49%;--h:106.98%;--l:-5.15%;--t:2.18%" src="../images/live/2025-10/neru-logo-ex.png" alt="Neru Health logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 24, 2025</div>
@@ -340,7 +340,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="thresher-national-security/" class="news-card" aria-label="From Harvard Research to National Security Innovation: The Story of Thresher â October 09, 2025">
+<a href="thresher-national-security/" class="news-card" aria-label="From Harvard Research to National Security Innovation: The Story of Thresher — October 09, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:149.59%;--h:224.39%;--l:-25.17%;--t:-61.63%" src="../images/live/2025-10/Two-Six-Tech-Products-M3-Logo-and-Text%20sq2.jpg" alt="Two Six M3 logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 09, 2025</div>
@@ -349,7 +349,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/09/what-science-says-about-moms-happiness-advice/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="What science says about Mom’s happiness advice â September 29, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/09/what-science-says-about-moms-happiness-advice/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="What science says about Mom’s happiness advice — September 29, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-09/Daniel-Gilbert_2025_Gazette_ExtensionDeanLecture.jpg" alt="Daniel Gilbert giving a lecture" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 29, 2025</div>
@@ -358,7 +358,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="memorious-building-infinite-memory/" class="news-card" aria-label="Memorious: Building Infinite Memory with AI â September 25, 2025">
+<a href="memorious-building-infinite-memory/" class="news-card" aria-label="Memorious: Building Infinite Memory with AI — September 25, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:93.72%;--h:93.72%;--l:3.14%;--t:4.49%" src="../images/live/2025-09/Memorious%20logo%203x2.jpg" alt="Memorious logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 25, 2025</div>
@@ -367,7 +367,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/09/turns-out-two-parent-households-are-no-fix-for-racial-inequality/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Turns out two-parent households are no fix for racial inequality â September 22, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/09/turns-out-two-parent-households-are-no-fix-for-racial-inequality/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="Turns out two-parent households are no fix for racial inequality — September 22, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-09/Christina-Cross_2025_Gazette.jpg" alt="Christina Cross" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 22, 2025</div>
@@ -376,7 +376,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="terraflow-startup/" class="news-card" aria-label="Building terraFlow: How an Idea in the Lab Grew Into a Venture-Backed Startup â September 18, 2025">
+<a href="terraflow-startup/" class="news-card" aria-label="Building terraFlow: How an Idea in the Lab Grew Into a Venture-Backed Startup — September 18, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:100.36%;--h:100.36%;--l:-0.18%;--t:-0.18%" src="../images/live/2025-09/terraflow-logo-black_bkgd.png" alt="terra Flow logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 18, 2025</div>
@@ -385,7 +385,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/09/how-to-regulate-artificial-intelligence-ai/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="How to regulate AI â September 15, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/09/how-to-regulate-artificial-intelligence-ai/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="How to regulate AI — September 15, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-09/Gazette_David%20Y%20Yang.jpg" alt="David Y Yang" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 15, 2025</div>
@@ -394,7 +394,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dsm-recognizes-moral-injury/" class="news-card" aria-label="DSM recognizes moral injury, thanks to Human Flourishing Program research â September 11, 2025">
+<a href="dsm-recognizes-moral-injury/" class="news-card" aria-label="DSM recognizes moral injury, thanks to Human Flourishing Program research — September 11, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:127.78%;--h:159.72%;--l:-13.89%;--t:-29.86%" src="../images/live/2025-07/Human%20Flourishing%20slide%20deck%20banner%20%5B6x5%20new%5D.jpg" alt="Human Flourishing program seal, a tree on an open book in front of Grecian columns" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 11, 2025</div>
@@ -403,7 +403,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/08/in-touch-with-our-emotions-finally/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="In touch with our emotions, finally â August 19, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/08/in-touch-with-our-emotions-finally/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="In touch with our emotions, finally — August 19, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-08/GZ-072225_Risk-Lerner_0152_0.jpg" alt="Jennifer Lerner smiles at the camera as she leans on the back of a chair" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 19, 2025</div>
@@ -412,7 +412,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="https://news.harvard.edu/gazette/story/2025/07/ai-leaps-from-math-dunce-to-whiz/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="AI leaps from math dunce to whiz â July 23, 2025 (opens in new tab)">
+<a href="https://news.harvard.edu/gazette/story/2025/07/ai-leaps-from-math-dunce-to-whiz/" target="_blank" rel="noopener noreferrer" class="news-card" aria-label="AI leaps from math dunce to whiz — July 23, 2025 (opens in new tab)">
 <div class="news-card-image"><img src="../images/live/2025-07/gazette_Michael_Brenner_3x2.jpg" alt="Michael Brenner in front of a chalkboard covered in mathematical equations" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 23, 2025</div>
@@ -421,7 +421,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="an-amazing-2025-dataverse-community-meeting/" class="news-card" aria-label="An Amazing 2025 Dataverse Community Meeting â July 16, 2025">
+<a href="an-amazing-2025-dataverse-community-meeting/" class="news-card" aria-label="An Amazing 2025 Dataverse Community Meeting — July 16, 2025">
 <div class="news-card-image"><img src="../images/live/2025-07/Dataverse%202025%20group_0.jpg" alt="Dataverse team poses in a UNC lobby" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 16, 2025</div>
@@ -430,7 +430,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="whats-next-for-this-years-graduating-iqss-affiliates/" class="news-card" aria-label="What's Next for This Year's Graduating IQSS Affiliates â May 23, 2025">
+<a href="whats-next-for-this-years-graduating-iqss-affiliates/" class="news-card" aria-label="What's Next for This Year's Graduating IQSS Affiliates — May 23, 2025">
 <div class="news-card-image"><img src="../images/live/graduation-cap-with-gold-tassle_sq.jpg" alt="Closeup of graduation cap" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 23, 2025</div>
@@ -439,7 +439,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="human-flourishing-program-baylor-gallup-release-wave-1-findi/" class="news-card" aria-label="Human Flourishing Program, Baylor, &amp; Gallup Release Wave 1 Findings of historic Global Flourishing Study â April 30, 2025">
+<a href="human-flourishing-program-baylor-gallup-release-wave-1-findi/" class="news-card" aria-label="Human Flourishing Program, Baylor, &amp; Gallup Release Wave 1 Findings of historic Global Flourishing Study — April 30, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:127.78%;--h:159.72%;--l:-13.89%;--t:-29.86%" src="../images/live/2025-07/Human%20Flourishing%20slide%20deck%20banner%20%5B6x5%20new%5D.jpg" alt="Human Flourishing program seal, a tree on an open book in front of Grecian columns" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 30, 2025</div>
@@ -448,7 +448,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-software-66-release/" class="news-card" aria-label="Dataverse Software 6.6 Release â April 18, 2025">
+<a href="dataverse-software-66-release/" class="news-card" aria-label="Dataverse Software 6.6 Release — April 18, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 18, 2025</div>
@@ -457,7 +457,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="a-new-industry-academic-initiative-at-iqss/" class="news-card" aria-label="A New Industry-Academic Initiative at IQSS â April 16, 2025">
+<a href="a-new-industry-academic-initiative-at-iqss/" class="news-card" aria-label="A New Industry-Academic Initiative at IQSS — April 16, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:97.47%;--h:97.43%;--l:1.13%;--t:-2.76%" src="../images/live/harvard-iqss/files/iqss_logo_3x2.jpg" alt="IQSS logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 16, 2025</div>
@@ -466,7 +466,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-celebrates-20-years/" class="news-card" aria-label="IQSS Celebrates 20 years â April 16, 2025">
+<a href="iqss-celebrates-20-years/" class="news-card" aria-label="IQSS Celebrates 20 years — April 16, 2025">
 <div class="news-card-image"><img src="../images/live/iqss-20th-anniversary_4.jpg" alt="IQSS 20th anniversary cake" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 16, 2025</div>
@@ -475,7 +475,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="james-robins-recognized-with-copss-distinguished-achievement/" class="news-card" aria-label="James Robins Recognized with COPSS Distinguished Achievement Award â March 24, 2025">
+<a href="james-robins-recognized-with-copss-distinguished-achievement/" class="news-card" aria-label="James Robins Recognized with COPSS Distinguished Achievement Award — March 24, 2025">
 <div class="news-card-image"><img src="../images/live/james-robins.jpg" alt="James Robins" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 24, 2025</div>
@@ -484,7 +484,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="peer-pre-review-is-now-rapidpeer/" class="news-card" aria-label="Peer Pre-Review is now rapidPeer â March 10, 2025">
+<a href="peer-pre-review-is-now-rapidpeer/" class="news-card" aria-label="Peer Pre-Review is now rapidPeer — March 10, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:99.55%;--h:149.32%;--l:-0.23%;--t:-26.09%" src="../images/live/rapidpeer_all_in_one_sq.jpg" alt="Rapid Peer logo, with tagline that says Expert feedback, fast and free" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 10, 2025</div>
@@ -493,7 +493,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="a-love-of-learning-and-helping-others-succeed-wendy-guan-ret/" class="news-card" aria-label="A Love of Learning and Helping Others Succeed: Wendy Guan, CGA Executive Director, Retires â February 27, 2025">
+<a href="a-love-of-learning-and-helping-others-succeed-wendy-guan-ret/" class="news-card" aria-label="A Love of Learning and Helping Others Succeed: Wendy Guan, CGA Executive Director, Retires — February 27, 2025">
 <div class="news-card-image"><img src="../images/live/wendy-guan_2023_01.png" alt="Wendy Guan" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 27, 2025</div>
@@ -502,7 +502,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="call-for-proposals-dataverse-community-meeting-2025/" class="news-card" aria-label="Call for Proposals: Dataverse Community Meeting 2025 â February 18, 2025">
+<a href="call-for-proposals-dataverse-community-meeting-2025/" class="news-card" aria-label="Call for Proposals: Dataverse Community Meeting 2025 — February 18, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 18, 2025</div>
@@ -511,7 +511,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-welcomes-dr-rachel-franklin-executive-director/" class="news-card" aria-label="CGA Welcomes New Executive Director Dr. Rachel Franklin â February 10, 2025">
+<a href="cga-welcomes-dr-rachel-franklin-executive-director/" class="news-card" aria-label="CGA Welcomes New Executive Director Dr. Rachel Franklin — February 10, 2025">
 <div class="news-card-image"><img src="../images/live/rachel-franklin_2025sq.jpeg" alt="Rachel Franklin" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 10, 2025</div>
@@ -520,7 +520,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-welcomes-new-executive-director-dr-rachel-franklin/" class="news-card" aria-label="CGA Welcomes New Executive Director Dr. Rachel Franklin â February 10, 2025">
+<a href="cga-welcomes-new-executive-director-dr-rachel-franklin/" class="news-card" aria-label="CGA Welcomes New Executive Director Dr. Rachel Franklin — February 10, 2025">
 <div class="news-card-image"><img src="../images/live/2025-02/rachel-franklin_2025_3x2.jpg" alt="Headshot of Rachel Franklin" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 10, 2025</div>
@@ -529,7 +529,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-65-is-here/" class="news-card" aria-label="Dataverse 6.5 is here! â January 22, 2025">
+<a href="dataverse-65-is-here/" class="news-card" aria-label="Dataverse 6.5 is here! — January 22, 2025">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 22, 2025</div>
@@ -538,7 +538,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="tracking-the-american-electorate-the-cooperative-election-st/" class="news-card" aria-label="Tracking the American electorate: the Cooperative Election Study â October 25, 2024">
+<a href="tracking-the-american-electorate-the-cooperative-election-st/" class="news-card" aria-label="Tracking the American electorate: the Cooperative Election Study — October 25, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:65.22%;--h:92.00%;--l:17.39%;--t:4.00%" src="../images/live/ces_logo_rgb_1.jpg" alt="CES logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 25, 2024</div>
@@ -547,7 +547,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="the-enigma-of-the-undecided-voter/" class="news-card" aria-label="The Enigma of the Undecided Voter â October 07, 2024">
+<a href="the-enigma-of-the-undecided-voter/" class="news-card" aria-label="The Enigma of the Undecided Voter — October 07, 2024">
 <div class="news-card-image"><img src="../images/live/ballot-box-voter_3x2_getty-images-lpyzxwo91f0-unsplash.jpg" alt="Close-up of a person about to drop a voting ballot into a ballot box at a polling place" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 07, 2024</div>
@@ -556,7 +556,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-software-64-release/" class="news-card" aria-label="Dataverse Software 6.4 Release â October 07, 2024">
+<a href="dataverse-software-64-release/" class="news-card" aria-label="Dataverse Software 6.4 Release — October 07, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 07, 2024</div>
@@ -565,7 +565,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="2024-opendp-community-meeting---recap-and-survey/" class="news-card" aria-label="2024 OpenDP Community Meeting - Recap and Survey â September 23, 2024">
+<a href="2024-opendp-community-meeting---recap-and-survey/" class="news-card" aria-label="2024 OpenDP Community Meeting - Recap and Survey — September 23, 2024">
 <div class="news-card-image"><img src="../images/live/copy_of_img_2129.jpg" alt="Conference attendees at a break table holding up copies of Hands-On Differential Privacy" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 23, 2024</div>
@@ -574,7 +574,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="beyond-100-installations-dataverses-growth-and-global-role-i/" class="news-card" aria-label="Beyond 100 Installations: Dataverse's Growth and Global Role in Research Data Sharing â September 09, 2024">
+<a href="beyond-100-installations-dataverses-growth-and-global-role-i/" class="news-card" aria-label="Beyond 100 Installations: Dataverse's Growth and Global Role in Research Data Sharing — September 09, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 09, 2024</div>
@@ -583,7 +583,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="where-to-next-outgoing-iqss-graduate-affiliates-share-plans/" class="news-card" aria-label="Where to Next? Outgoing IQSS graduate affiliates share plans â May 20, 2024">
+<a href="where-to-next-outgoing-iqss-graduate-affiliates-share-plans/" class="news-card" aria-label="Where to Next? Outgoing IQSS graduate affiliates share plans — May 20, 2024">
 <div class="news-card-image"><img src="../images/live/graduation-cap-with-gold-tassle_sq.jpg" alt="Closeup of graduation cap" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 20, 2024</div>
@@ -592,7 +592,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="is-the-two-parent-family-the-great-equalizer/" class="news-card" aria-label="Is the Two-Parent Family the Great Equalizer? â May 17, 2024">
+<a href="is-the-two-parent-family-the-great-equalizer/" class="news-card" aria-label="Is the Two-Parent Family the Great Equalizer? — May 17, 2024">
 <div class="news-card-image"><img src="../images/live/family-board-game_national-cancer-institute-unsplash_sq.jpg" alt="family playing Monopoly in a living room" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 17, 2024</div>
@@ -601,7 +601,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="jeff-frieden-traded-to-new-york-celebrating-30-years-at-harv/" class="news-card" aria-label="Jeff Frieden Traded to New York! Celebrating 30 Years at Harvard â May 17, 2024">
+<a href="jeff-frieden-traded-to-new-york-celebrating-30-years-at-harv/" class="news-card" aria-label="Jeff Frieden Traded to New York! Celebrating 30 Years at Harvard — May 17, 2024">
 <div class="news-card-image"><img src="../images/live/jeff-frieden_2024.jpg" alt="Jeff Frieden" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 17, 2024</div>
@@ -610,7 +610,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-62-is-now-available/" class="news-card" aria-label="Dataverse 6.2 is now available â May 06, 2024">
+<a href="dataverse-62-is-now-available/" class="news-card" aria-label="Dataverse 6.2 is now available — May 06, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:148.71%;--h:223.06%;--l:-24.35%;--t:-61.83%" src="../images/live/dataverse_logo_square_extra_whitespace.png" alt="Dataverse logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 06, 2024</div>
@@ -619,7 +619,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-geospatial-infrastructure-enhancement/" class="news-card" aria-label="CGA: Geospatial Infrastructure Enhancement â April 30, 2024">
+<a href="cga-geospatial-infrastructure-enhancement/" class="news-card" aria-label="CGA: Geospatial Infrastructure Enhancement — April 30, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:96.23%;--h:144.35%;--l:2.08%;--t:-22.25%" src="../images/live/nerc_logo_sq.jpg" alt="NERC logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 30, 2024</div>
@@ -628,7 +628,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="announcing-opendp-library-09/" class="news-card" aria-label="Announcing OpenDP Library 0.9 â April 12, 2024">
+<a href="announcing-opendp-library-09/" class="news-card" aria-label="Announcing OpenDP Library 0.9 — April 12, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 12, 2024</div>
@@ -637,7 +637,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="harvesting-data-from-the-field-to-the-cloud-the-2024-dataver/" class="news-card" aria-label="Harvesting Data From the Field to the Cloud: The 2024 Dataverse Community Meeting â March 28, 2024">
+<a href="harvesting-data-from-the-field-to-the-cloud-the-2024-dataver/" class="news-card" aria-label="Harvesting Data From the Field to the Cloud: The 2024 Dataverse Community Meeting — March 28, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 28, 2024</div>
@@ -646,7 +646,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="preparing-the-next-steps-and-the-next-generation-latanya-swe/" class="news-card" aria-label="Preparing the Next Steps and the Next Generation: Latanya Sweeney's Data Privacy Lab and Public Interest Tech Lab â March 15, 2024">
+<a href="preparing-the-next-steps-and-the-next-generation-latanya-swe/" class="news-card" aria-label="Preparing the Next Steps and the Next Generation: Latanya Sweeney's Data Privacy Lab and Public Interest Tech Lab — March 15, 2024">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/latanya-sweeney_hks_1022_074_kayana-szymczak.jpg" alt="close-up of Latanya Sweeney teaching a class" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 15, 2024</div>
@@ -655,7 +655,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="revolutionizing-research-through-ai-powered-data-sharing-and/" class="news-card" aria-label="Revolutionizing Research through AI-Powered Data Sharing and Curation â February 14, 2024">
+<a href="revolutionizing-research-through-ai-powered-data-sharing-and/" class="news-card" aria-label="Revolutionizing Research through AI-Powered Data Sharing and Curation — February 14, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:148.71%;--h:223.06%;--l:-24.35%;--t:-61.83%" src="../images/live/dataverse_logo_square_extra_whitespace.png" alt="Dataverse logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 14, 2024</div>
@@ -664,7 +664,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="global-flourishing-study-releases-wave-one-open-research-dat/" class="news-card" aria-label="Global Flourishing Study Releases Wave One Open Research Data â February 13, 2024">
+<a href="global-flourishing-study-releases-wave-one-open-research-dat/" class="news-card" aria-label="Global Flourishing Study Releases Wave One Open Research Data — February 13, 2024">
 <div class="news-card-image"><img class="graphic" style="--w:61.29%;--h:92.00%;--l:19.35%;--t:4.00%" src="../images/live/human_flourishing_round_seal_logo_h_rez.png" alt="Human Flourishing Program crest" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 13, 2024</div>
@@ -673,7 +673,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-61-is-here/" class="news-card" aria-label="Dataverse 6.1 is Here â December 20, 2023">
+<a href="dataverse-61-is-here/" class="news-card" aria-label="Dataverse 6.1 is Here — December 20, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 20, 2023</div>
@@ -682,7 +682,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-science-services-at-iqss-harnessing-data-interpretation/" class="news-card" aria-label="Data Science Services at IQSS: Harnessing Data Interpretation for Academic Advancement â November 20, 2023">
+<a href="data-science-services-at-iqss-harnessing-data-interpretation/" class="news-card" aria-label="Data Science Services at IQSS: Harnessing Data Interpretation for Academic Advancement — November 20, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/laptop-group_mimi-thian-zkbzlifgkgw-unsplash_crop.jpg" alt="Closeup of multiple people interacting with a laptop" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 20, 2023</div>
@@ -691,7 +691,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="2023-opendp-community-meeting-recap/" class="news-card" aria-label="2023 OpenDP Community Meeting Recap â November 06, 2023">
+<a href="2023-opendp-community-meeting-recap/" class="news-card" aria-label="2023 OpenDP Community Meeting Recap — November 06, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/opendp_swag_2023sq2.jpg" alt="Stack of round stickers with OpenDP logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 06, 2023</div>
@@ -700,7 +700,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="kenneth-shepsle-awarded-william-h-riker-prize/" class="news-card" aria-label="Kenneth Shepsle Awarded William H. Riker Prize â October 20, 2023">
+<a href="kenneth-shepsle-awarded-william-h-riker-prize/" class="news-card" aria-label="Kenneth Shepsle Awarded William H. Riker Prize — October 20, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ken-shepsle_headshot-office_crop.jpg" alt="Ken Shepsle" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 20, 2023</div>
@@ -709,7 +709,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-60-has-arrived/" class="news-card" aria-label="Dataverse 6.0 has arrived! â October 02, 2023">
+<a href="dataverse-60-has-arrived/" class="news-card" aria-label="Dataverse 6.0 has arrived! — October 02, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 02, 2023</div>
@@ -718,7 +718,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="announcing-opendp-library-08/" class="news-card" aria-label="Announcing OpenDP Library 0.8 â September 11, 2023">
+<a href="announcing-opendp-library-08/" class="news-card" aria-label="Announcing OpenDP Library 0.8 — September 11, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 11, 2023</div>
@@ -727,7 +727,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-highway-a-trailblazing-journey-into-trucking/" class="news-card" aria-label="Data Highway: A Trailblazing Journey into Trucking â September 06, 2023">
+<a href="data-highway-a-trailblazing-journey-into-trucking/" class="news-card" aria-label="Data Highway: A Trailblazing Journey into Trucking — September 06, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:96.96%;--h:145.45%;--l:-0.96%;--t:-24.96%" src="../images/live/harvard-iqss/files/axle1-truck-data_sq.jpg" alt="illustration of a truck with connected icons representing vehicle and driver information" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 06, 2023</div>
@@ -736,7 +736,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="from-the-directors-a-fall-update/" class="news-card" aria-label="From the Directors: A Fall Update â September 05, 2023">
+<a href="from-the-directors-a-fall-update/" class="news-card" aria-label="From the Directors: A Fall Update — September 05, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/e-jackson_g-king_alt_sq.jpg" alt="Elizabeth Jackson and Gary King" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 05, 2023</div>
@@ -745,7 +745,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-software-514-release/" class="news-card" aria-label="Dataverse Software 5.14 Release â August 28, 2023">
+<a href="dataverse-software-514-release/" class="news-card" aria-label="Dataverse Software 5.14 Release — August 28, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 28, 2023</div>
@@ -754,7 +754,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="newspaper-endorsements-and-the-importance-of-candidate-quali/" class="news-card" aria-label="Newspaper Endorsements and the Importance of Candidate Quality in Politics â August 14, 2023">
+<a href="newspaper-endorsements-and-the-importance-of-candidate-quali/" class="news-card" aria-label="Newspaper Endorsements and the Importance of Candidate Quality in Politics — August 14, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/kevin-deluca_2023.png" alt="Kevin DeLuca" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 14, 2023</div>
@@ -763,7 +763,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="register-now-for-the-2023-opendp-community-meeting/" class="news-card" aria-label="Register now for the 2023 OpenDP Community Meeting â August 04, 2023">
+<a href="register-now-for-the-2023-opendp-community-meeting/" class="news-card" aria-label="Register now for the 2023 OpenDP Community Meeting — August 04, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 04, 2023</div>
@@ -772,7 +772,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="twitter-sentiment-geographical-index/" class="news-card" aria-label="Twitter Sentiment Geographical Index digs through social media posts to look at regional moods and well-being â July 17, 2023">
+<a href="twitter-sentiment-geographical-index/" class="news-card" aria-label="Twitter Sentiment Geographical Index digs through social media posts to look at regional moods and well-being — July 17, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:61.33%;--h:92.00%;--l:19.33%;--t:4.00%" src="../images/live/harvard-iqss/files/emoji-network_alex-shuper_square.jpg" alt="Multicolored emojis connected by network lines on a dark field" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 17, 2023</div>
@@ -781,7 +781,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="announcing-the-2023-opendp-community-meeting/" class="news-card" aria-label="Announcing the 2023 OpenDP Community Meeting â July 07, 2023">
+<a href="announcing-the-2023-opendp-community-meeting/" class="news-card" aria-label="Announcing the 2023 OpenDP Community Meeting — July 07, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 07, 2023</div>
@@ -790,7 +790,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="now-announcing-the-opendp-library-07/" class="news-card" aria-label="Now Announcing the OpenDP Library 0.7 â June 12, 2023">
+<a href="now-announcing-the-opendp-library-07/" class="news-card" aria-label="Now Announcing the OpenDP Library 0.7 — June 12, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 12, 2023</div>
@@ -799,7 +799,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-publishes-houghton-library-saef-data-collection/" class="news-card" aria-label="Dataverse Publishes Houghton Library's Slavery, Abolition, Emancipation, and Freedom Data Collection â June 07, 2023">
+<a href="dataverse-publishes-houghton-library-saef-data-collection/" class="news-card" aria-label="Dataverse Publishes Houghton Library's Slavery, Abolition, Emancipation, and Freedom Data Collection — June 07, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/black-congressmen-1872_currier-ives_houghton-library_3x2.jpg" alt="19th-century engraving print of seven black men, five of whom are seated" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 07, 2023</div>
@@ -808,7 +808,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="travel-time-estimation-for-geospatial-big-data/" class="news-card" aria-label="Travel Time Estimation for Geospatial Big Data: A case study of healthcare accessibility in the USA â June 06, 2023">
+<a href="travel-time-estimation-for-geospatial-big-data/" class="news-card" aria-label="Travel Time Estimation for Geospatial Big Data: A case study of healthcare accessibility in the USA — June 06, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:93.40%;--h:76.59%;--l:4.00%;--t:11.71%" src="../images/live/harvard-iqss/files/cga_od-pairs-samples-spaial_2023-06-06.png" alt="Plot map of the US; legend includes Pediatric Hospitals, ZIP Code Population Centroids, and OD Pairs" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 06, 2023</div>
@@ -817,7 +817,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="powerful-computing-in-comfortable-surroundings-the-iqss-comp/" class="news-card" aria-label="Powerful computing in comfortable surroundings: the IQSS Computer Labs welcome all of Harvard â May 24, 2023">
+<a href="powerful-computing-in-comfortable-surroundings-the-iqss-comp/" class="news-card" aria-label="Powerful computing in comfortable surroundings: the IQSS Computer Labs welcome all of Harvard — May 24, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/computer-lab_2023sq.jpg" alt="Mac Pro in the Knafel computer lab" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 24, 2023</div>
@@ -826,7 +826,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="where-to-now-outgoing-iqss-graduate-affiliates-share-their-n/" class="news-card" aria-label="Where to now? Outgoing IQSS graduate affiliates share their next steps â May 23, 2023">
+<a href="where-to-now-outgoing-iqss-graduate-affiliates-share-their-n/" class="news-card" aria-label="Where to now? Outgoing IQSS graduate affiliates share their next steps — May 23, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/cgis_stairs_600x400_dl1_8376-2.jpg" alt="Downward view of CGIS Knafel's spiral staircase" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 23, 2023</div>
@@ -835,7 +835,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-dataverse-joins-nih-funded-collaboration-on-climate-cha/" class="news-card" aria-label="IQSS Dataverse joins NIH-funded collaboration on climate change and health â May 18, 2023">
+<a href="iqss-dataverse-joins-nih-funded-collaboration-on-climate-cha/" class="news-card" aria-label="IQSS Dataverse joins NIH-funded collaboration on climate change and health — May 18, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/haze-crowd_kris-unsplash_crop.jpg" alt="People scattered across a very hazy space" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 18, 2023</div>
@@ -844,7 +844,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-welcomes-washu-into-magaro-peer-pre-review-consortium/" class="news-card" aria-label="IQSS Welcomes WashU into Magaro Peer Pre-Review Consortium â April 19, 2023">
+<a href="iqss-welcomes-washu-into-magaro-peer-pre-review-consortium/" class="news-card" aria-label="IQSS Welcomes WashU into Magaro Peer Pre-Review Consortium — April 19, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:65.12%;--h:97.68%;--l:17.44%;--t:0.07%" src="../images/live/iqss-square-logo_transparent.png" alt="two orange rings interlocked and stacked vertically with the text IQSS" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 19, 2023</div>
@@ -853,7 +853,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="crime-and-police-reform-in-americadoes-politics-matter/" class="news-card" aria-label="Crime and Police Reform In America—Does Politics Matter? â April 03, 2023">
+<a href="crime-and-police-reform-in-americadoes-politics-matter/" class="news-card" aria-label="Crime and Police Reform In America—Does Politics Matter? — April 03, 2023">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/blm-protestor-georgia_square.jpg" alt="Police officer confronts BLM protester in Georgia in 2020" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 03, 2023</div>
@@ -862,7 +862,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-develops-rinx-open-source-solution-for-big-raster-datase/" class="news-card" aria-label="CGA develops RINX: An Open-Source Solution for Information Extraction from Big Raster Datasets â March 27, 2023">
+<a href="cga-develops-rinx-open-source-solution-for-big-raster-datase/" class="news-card" aria-label="CGA develops RINX: An Open-Source Solution for Information Extraction from Big Raster Datasets — March 27, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:70.84%;--h:106.27%;--l:14.17%;--t:-8.30%" src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 27, 2023</div>
@@ -871,7 +871,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="visiting-seoul-national-university-for-dataverse/" class="news-card" aria-label="Visiting Seoul National University for Dataverse â March 03, 2023">
+<a href="visiting-seoul-national-university-for-dataverse/" class="news-card" aria-label="Visiting Seoul National University for Dataverse — March 03, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 03, 2023</div>
@@ -880,7 +880,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="new-r-package-clarify/" class="news-card" aria-label="New R Package {clarify}: Software for Interpreting and Presenting Statistical Results â January 27, 2023">
+<a href="new-r-package-clarify/" class="news-card" aria-label="New R Package {clarify}: Software for Interpreting and Presenting Statistical Results — January 27, 2023">
 <div class="news-card-image"><img class="graphic" style="--w:124.66%;--h:186.99%;--l:-11.33%;--t:-41.63%" src="../images/live/harvard-iqss/files/dss_logo_250.jpg" alt="dss logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 27, 2023</div>
@@ -889,7 +889,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="save-the-date-2023-dataverse-community-meeting/" class="news-card" aria-label="Save the Date: 2023 Dataverse Community Meeting â December 19, 2022">
+<a href="save-the-date-2023-dataverse-community-meeting/" class="news-card" aria-label="Save the Date: 2023 Dataverse Community Meeting — December 19, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 19, 2022</div>
@@ -898,7 +898,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-releases-twitter-sentiment-geographical-index/" class="news-card" aria-label="CGA releases Twitter Sentiment Geographical Index (TSGI) â November 21, 2022">
+<a href="cga-releases-twitter-sentiment-geographical-index/" class="news-card" aria-label="CGA releases Twitter Sentiment Geographical Index (TSGI) — November 21, 2022">
 <div class="news-card-image"><img src="../images/live/2025-07/tsgi_banner_3x2.jpg" alt="illustrations of figures using phones with expressive smiling and frowning emoticons over their heads" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 21, 2022</div>
@@ -907,7 +907,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="opendp-library-06-is-now-available/" class="news-card" aria-label="OpenDP Library 0.6 is Now Available â November 09, 2022">
+<a href="opendp-library-06-is-now-available/" class="news-card" aria-label="OpenDP Library 0.6 is Now Available — November 09, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 09, 2022</div>
@@ -916,7 +916,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="restructuring-the-dataverse-ui/" class="news-card" aria-label="Restructuring the Dataverse UI â November 04, 2022">
+<a href="restructuring-the-dataverse-ui/" class="news-card" aria-label="Restructuring the Dataverse UI — November 04, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 04, 2022</div>
@@ -925,7 +925,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="streamlining-the-publication-process-with-magaro-peer-pre-re/" class="news-card" aria-label="Streamlining the Publication Process with the Magaro Peer Pre-Review Program â November 01, 2022">
+<a href="streamlining-the-publication-process-with-magaro-peer-pre-re/" class="news-card" aria-label="Streamlining the Publication Process with the Magaro Peer Pre-Review Program — November 01, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ppr_banner_image.jpg" alt="taking notes on paper" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 01, 2022</div>
@@ -934,7 +934,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-software-512-release/" class="news-card" aria-label="Dataverse Software 5.12 Release â October 17, 2022">
+<a href="dataverse-software-512-release/" class="news-card" aria-label="Dataverse Software 5.12 Release — October 17, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 17, 2022</div>
@@ -943,7 +943,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="from-the-directors-an-update-on-dataverse/" class="news-card" aria-label="From the Directors: An Update on Dataverse â October 11, 2022">
+<a href="from-the-directors-an-update-on-dataverse/" class="news-card" aria-label="From the Directors: An Update on Dataverse — October 11, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/e-jackson_g-king_sq.jpg" alt="Composit image of Elizabeth Jackson and Gary King" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 11, 2022</div>
@@ -952,7 +952,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="announcing-opendp-library-05/" class="news-card" aria-label="Announcing OpenDP Library 0.5 â September 23, 2022">
+<a href="announcing-opendp-library-05/" class="news-card" aria-label="Announcing OpenDP Library 0.5 — September 23, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 23, 2022</div>
@@ -961,7 +961,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="join-dataverse-for-the-grei-collaborative-webinar-series/" class="news-card" aria-label="Join Dataverse for the GREI Collaborative Webinar Series â August 29, 2022">
+<a href="join-dataverse-for-the-grei-collaborative-webinar-series/" class="news-card" aria-label="Join Dataverse for the GREI Collaborative Webinar Series — August 29, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 29, 2022</div>
@@ -970,7 +970,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-software-5111-release/" class="news-card" aria-label="Dataverse Software 5.11.1 Release â August 08, 2022">
+<a href="dataverse-software-5111-release/" class="news-card" aria-label="Dataverse Software 5.11.1 Release — August 08, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 08, 2022</div>
@@ -979,7 +979,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="opendp-seeks-interviewees-for-software-study/" class="news-card" aria-label="OpenDP Seeks Interviewees for Software Study â July 12, 2022">
+<a href="opendp-seeks-interviewees-for-software-study/" class="news-card" aria-label="OpenDP Seeks Interviewees for Software Study — July 12, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:92.39%;--h:138.58%;--l:3.81%;--t:-19.29%" src="../images/live/harvard-iqss/files/opendp_logo_square.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 12, 2022</div>
@@ -988,7 +988,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-welcomes-new-executive-director-elizabeth-jackson/" class="news-card" aria-label="IQSS Welcomes New Executive Director Elizabeth Jackson â June 24, 2022">
+<a href="iqss-welcomes-new-executive-director-elizabeth-jackson/" class="news-card" aria-label="IQSS Welcomes New Executive Director Elizabeth Jackson — June 24, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/elizabeth-jackson_headshot_27june2022_300x300_cropped.jpg" alt="elizabeth-jackson_headshot_27june2022_300x300_cropped.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 24, 2022</div>
@@ -997,7 +997,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-co-hosts-comparative-politics-and-formal-theory-confere/" class="news-card" aria-label="IQSS Co-Hosts Comparative Politics and Formal Theory Conference â June 23, 2022">
+<a href="iqss-co-hosts-comparative-politics-and-formal-theory-confere/" class="news-card" aria-label="IQSS Co-Hosts Comparative Politics and Formal Theory Conference — June 23, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/cpft_2022_poster_session_square.jpg" alt="Conference poster session" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 23, 2022</div>
@@ -1006,7 +1006,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="registration-open-for-the-8th-annual-dataverse-community-mee/" class="news-card" aria-label="Registration Open for the 8th Annual Dataverse Community Meeting â May 27, 2022">
+<a href="registration-open-for-the-8th-annual-dataverse-community-mee/" class="news-card" aria-label="Registration Open for the 8th Annual Dataverse Community Meeting — May 27, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_community_meeting_2_01.jpg" alt="dataverse_community_meeting" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 27, 2022</div>
@@ -1015,7 +1015,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="harvard-climate-justice-design-fellowship-announces-inaugura/" class="news-card" aria-label="Harvard Climate Justice Design Fellowship Announces Inaugural Fellows Cohort â May 16, 2022">
+<a href="harvard-climate-justice-design-fellowship-announces-inaugura/" class="news-card" aria-label="Harvard Climate Justice Design Fellowship Announces Inaugural Fellows Cohort — May 16, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:63.08%;--h:94.13%;--l:18.55%;--t:3.24%" src="../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 16, 2022</div>
@@ -1024,7 +1024,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-welcomes-dr-stefano-iacus/" class="news-card" aria-label="IQSS Welcomes Dr. Stefano Iacus as New Senior Research Scientist and Director of Data Science and Product Research â May 09, 2022">
+<a href="iqss-welcomes-dr-stefano-iacus/" class="news-card" aria-label="IQSS Welcomes Dr. Stefano Iacus as New Senior Research Scientist and Director of Data Science and Product Research — May 09, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/stefano-iacus_2022-a.png" alt="Stefano Iacus" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 09, 2022</div>
@@ -1033,7 +1033,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="affiliate-spotlight-jacob-brown/" class="news-card" aria-label="Affiliate Spotlight: Jacob Brown â May 05, 2022">
+<a href="affiliate-spotlight-jacob-brown/" class="news-card" aria-label="Affiliate Spotlight: Jacob Brown — May 05, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/jacob_brown_2022.png" alt="Jacob Brown" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 05, 2022</div>
@@ -1042,7 +1042,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="community-announcement-new-space-arrangements-at-iqss/" class="news-card" aria-label="Community Announcement: New Space Arrangements at IQSS â April 15, 2022">
+<a href="community-announcement-new-space-arrangements-at-iqss/" class="news-card" aria-label="Community Announcement: New Space Arrangements at IQSS — April 15, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/cgis_stairs_600x400_dl1_8376-2.jpg" alt="Downward view of CGIS Knafel's spiral staircase" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 15, 2022</div>
@@ -1051,7 +1051,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="pacss-2022-call-for-proposals/" class="news-card" aria-label="PaCSS 2022: Call for Proposals â April 14, 2022">
+<a href="pacss-2022-call-for-proposals/" class="news-card" aria-label="PaCSS 2022: Call for Proposals — April 14, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/david_lazer_1.jpg" alt="david_lazer" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 14, 2022</div>
@@ -1060,7 +1060,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-geographic-insights-lab-launches-initiative-with-indian-/" class="news-card" aria-label="CGA's Geographic Insights Lab Launches Flagship Initiative with Indian Government â March 07, 2022">
+<a href="cga-geographic-insights-lab-launches-initiative-with-indian-/" class="news-card" aria-label="CGA's Geographic Insights Lab Launches Flagship Initiative with Indian Government — March 07, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:93.44%;--h:140.16%;--l:3.28%;--t:-19.97%" src="../images/live/harvard-iqss/files/gil-full-logo-sq.png" alt="Geographic Insights logo with words Population, Precision, Policy" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 07, 2022</div>
@@ -1069,7 +1069,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="affiliate-spotlight-maria-ballesteros/" class="news-card" aria-label="Affiliate Spotlight: María Ballesteros â February 28, 2022">
+<a href="affiliate-spotlight-maria-ballesteros/" class="news-card" aria-label="Affiliate Spotlight: María Ballesteros — February 28, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ballesteros_m_2020_0.jpg" alt="Maria Ballesteros under an autumn tree" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 28, 2022</div>
@@ -1078,7 +1078,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-launches-climate-justice-design-fellowship-program/" class="news-card" aria-label="IQSS launches Harvard’s Climate Justice Design Fellowship program â February 22, 2022">
+<a href="iqss-launches-climate-justice-design-fellowship-program/" class="news-card" aria-label="IQSS launches Harvard’s Climate Justice Design Fellowship program — February 22, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:63.08%;--h:94.13%;--l:18.55%;--t:3.24%" src="../images/live/harvard-iqss/files/climate_justice_design_fellowship_logo_sq.png" alt="Climate Justice Design Fellowship logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 22, 2022</div>
@@ -1087,7 +1087,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="future-of-media-project-who-owns-canadian-news-media/" class="news-card" aria-label="From the Future of Media Project: Who Owns Canadian News Media? â February 22, 2022">
+<a href="future-of-media-project-who-owns-canadian-news-media/" class="news-card" aria-label="From the Future of Media Project: Who Owns Canadian News Media? — February 22, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/canadian-trucker-protest_naomi-mckinney-1zl16crlnv0-unsplash.jpg" alt="Line of Canadian trucks on the road, with banners on their fronts that say &quot;FREEDOM&quot;" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 22, 2022</div>
@@ -1096,7 +1096,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="introducing-extraordinary-claims-extraordinary-evidence/" class="news-card" aria-label="Introducing Extraordinary Claims, Extraordinary Evidence â February 07, 2022">
+<a href="introducing-extraordinary-claims-extraordinary-evidence/" class="news-card" aria-label="Introducing Extraordinary Claims, Extraordinary Evidence — February 07, 2022">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ecee-hero-2.jpg" alt="close up of hands on printed graphs and charts" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 07, 2022</div>
@@ -1105,7 +1105,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-joins-nih-in-increasing-access-to-biomedical-data/" class="news-card" aria-label="Dataverse Joins NIH in Increasing Access to Biomedical Data â January 26, 2022">
+<a href="dataverse-joins-nih-in-increasing-access-to-biomedical-data/" class="news-card" aria-label="Dataverse Joins NIH in Increasing Access to Biomedical Data — January 26, 2022">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 26, 2022</div>
@@ -1114,7 +1114,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-software-59-release/" class="news-card" aria-label="Dataverse Software 5.9 Release â January 10, 2022">
+<a href="dataverse-software-59-release/" class="news-card" aria-label="Dataverse Software 5.9 Release — January 10, 2022">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">January 10, 2022</div>
@@ -1123,7 +1123,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="introducing-version-04-of-the-opendp-library/" class="news-card" aria-label="Introducing Version 0.4 of the OpenDP Library â December 17, 2021">
+<a href="introducing-version-04-of-the-opendp-library/" class="news-card" aria-label="Introducing Version 0.4 of the OpenDP Library — December 17, 2021">
 <div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 17, 2021</div>
@@ -1132,7 +1132,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="douglas-richardson-awarded-lifetime-achievement-honors/" class="news-card" aria-label="Douglas Richardson Awarded Lifetime Achievement Honors â December 15, 2021">
+<a href="douglas-richardson-awarded-lifetime-achievement-honors/" class="news-card" aria-label="Douglas Richardson Awarded Lifetime Achievement Honors — December 15, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/doug_richardson_sq_2021.jpg" alt="Douglas Richardson" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 15, 2021</div>
@@ -1141,7 +1141,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="the-community-that-makes-the-center-the-whiteboards-of-iqss/" class="news-card" aria-label="The Community that Makes the Center: the Whiteboards of IQSS' Corridors â November 24, 2021">
+<a href="the-community-that-makes-the-center-the-whiteboards-of-iqss/" class="news-card" aria-label="The Community that Makes the Center: the Whiteboards of IQSS' Corridors — November 24, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/gary-king-2018.jpg" alt="Gary King" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 24, 2021</div>
@@ -1150,7 +1150,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="affiliate-spotlight-sascha-riaz/" class="news-card" aria-label="Affiliate Spotlight: Sascha Riaz â November 19, 2021">
+<a href="affiliate-spotlight-sascha-riaz/" class="news-card" aria-label="Affiliate Spotlight: Sascha Riaz — November 19, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/sascha_riaz_2019_sq.jpg" alt="Sascha Riaz" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 19, 2021</div>
@@ -1159,7 +1159,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="human-flourishing-program-launches-global-flourishing-study/" class="news-card" aria-label="Human Flourishing Program Launches the Global Flourishing Study with Baylor University Researchers â November 01, 2021">
+<a href="human-flourishing-program-launches-global-flourishing-study/" class="news-card" aria-label="Human Flourishing Program Launches the Global Flourishing Study with Baylor University Researchers — November 01, 2021">
 <div class="news-card-image"><img class="graphic" style="--w:61.29%;--h:92.00%;--l:19.35%;--t:4.00%" src="../images/live/human_flourishing_round_seal_logo_h_rez.png" alt="Human Flourishing Program crest" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 01, 2021</div>
@@ -1168,7 +1168,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="registration-is-open-for-the-winter-2022-gis-institute/" class="news-card" aria-label="Registration is Open for the Winter 2022 GIS Institute â October 25, 2021">
+<a href="registration-is-open-for-the-winter-2022-gis-institute/" class="news-card" aria-label="Registration is Open for the Winter 2022 GIS Institute — October 25, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/jeff_blossom_training_square.png" alt="Computer lab training session" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 25, 2021</div>
@@ -1177,7 +1177,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="creep-our-halloween-photo-booth/" class="news-card" aria-label="Creep on into Our Halloween Photo Booth! â October 25, 2021">
+<a href="creep-our-halloween-photo-booth/" class="news-card" aria-label="Creep on into Our Halloween Photo Booth! — October 25, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/img_5809.jpg" alt="Table with Halloween props" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 25, 2021</div>
@@ -1186,7 +1186,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="affiliate-spotlight-adam-stefkovics/" class="news-card" aria-label="Affiliate Spotlight: Ádám Stefkovics â October 18, 2021">
+<a href="affiliate-spotlight-adam-stefkovics/" class="news-card" aria-label="Affiliate Spotlight: Ádám Stefkovics — October 18, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/adam_stefkovics_img_0962_6x4_hi-res.jpg" alt="Adam Stefkovics" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 18, 2021</div>
@@ -1195,7 +1195,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="register-now-september-opendp-conference/" class="news-card" aria-label="Register Now for the September OpenDP conference â September 13, 2021">
+<a href="register-now-september-opendp-conference/" class="news-card" aria-label="Register Now for the September OpenDP conference — September 13, 2021">
 <div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.png" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 13, 2021</div>
@@ -1204,7 +1204,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="digitized-canon-intisar-rabb-on-shariasource/" class="news-card" aria-label="Digitized Canon: Intisar Rabb's Work to Develop SHARIAsource and Other Resources on Islamic Law â September 01, 2021">
+<a href="digitized-canon-intisar-rabb-on-shariasource/" class="news-card" aria-label="Digitized Canon: Intisar Rabb's Work to Develop SHARIAsource and Other Resources on Islamic Law — September 01, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/intisar_rabb_2021_hi_res_01.jpg" alt="Intisar Rabb" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 01, 2021</div>
@@ -1213,7 +1213,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="gary-king-a-welcome-back-update/" class="news-card" aria-label="Gary King: A Welcome Back Update â August 19, 2021">
+<a href="gary-king-a-welcome-back-update/" class="news-card" aria-label="Gary King: A Welcome Back Update — August 19, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss-stairs.png" alt="iqss-stairs" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 19, 2021</div>
@@ -1222,7 +1222,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="merce-crosas-departs-to-be-secretary-of-open-government-in-c/" class="news-card" aria-label="Mercè Crosas Departs to be Secretary of Open Government in Catalonia â July 01, 2021">
+<a href="merce-crosas-departs-to-be-secretary-of-open-government-in-c/" class="news-card" aria-label="Mercè Crosas Departs to be Secretary of Open Government in Catalonia — July 01, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/merce_crosas.jpg" alt="merce_crosas" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 01, 2021</div>
@@ -1231,7 +1231,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="announcing-the-2021-iqss-graduate-research-grant-recipients/" class="news-card" aria-label="Announcing the 2021 IQSS Graduate Research Grant Recipients â June 27, 2021">
+<a href="announcing-the-2021-iqss-graduate-research-grant-recipients/" class="news-card" aria-label="Announcing the 2021 IQSS Graduate Research Grant Recipients — June 27, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/students-at-coding-workshop_4460x4460.jpg" alt="Close-up on students working at laptops and writing in a notebook" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 27, 2021</div>
@@ -1240,7 +1240,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="qualitative-research-at-iqss-numbers-and-narratives-combined/" class="news-card" aria-label="Feature - Qualitative Research at the IQSS: Numbers and Narratives Combined â June 09, 2021">
+<a href="qualitative-research-at-iqss-numbers-and-narratives-combined/" class="news-card" aria-label="Feature - Qualitative Research at the IQSS: Numbers and Narratives Combined — June 09, 2021">
 <div class="news-card-image"><img class="graphic" style="--w:78.13%;--h:117.20%;--l:10.84%;--t:-8.31%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text_transparent.png" alt="IQSS logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 09, 2021</div>
@@ -1249,7 +1249,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="register-7th-annual-dataverse-community-meeting/" class="news-card" aria-label="Register for the 7th Annual Dataverse Community Meeting â May 14, 2021">
+<a href="register-7th-annual-dataverse-community-meeting/" class="news-card" aria-label="Register for the 7th Annual Dataverse Community Meeting — May 14, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/2021-5_zoom-screen_dataverse_square.jpg" alt="Zoom meeting screen displaying Dataverse Project logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 14, 2021</div>
@@ -1258,7 +1258,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="from-nasa-to-the-enterprise-lish-expands-programs/" class="news-card" aria-label="From NASA to the Enterprise: LISH Expands Programs in AI, Crowdsourcing, and More â April 02, 2021">
+<a href="from-nasa-to-the-enterprise-lish-expands-programs/" class="news-card" aria-label="From NASA to the Enterprise: LISH Expands Programs in AI, Crowdsourcing, and More — April 02, 2021">
 <div class="news-card-image"><img class="graphic" style="--w:65.51%;--h:98.26%;--l:17.49%;--t:1.30%" src="../images/live/harvard-iqss/files/lish_logo_largetext_square.png" alt="LISH logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 02, 2021</div>
@@ -1267,7 +1267,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="partisanship-and-pandemic-preparedness-in-indonesia/" class="news-card" aria-label="Does partisanship affect whether you prepare for the pandemic? In Indonesia, it depends on where you live â February 16, 2021">
+<a href="partisanship-and-pandemic-preparedness-in-indonesia/" class="news-card" aria-label="Does partisanship affect whether you prepare for the pandemic? In Indonesia, it depends on where you live — February 16, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/seth_soderberg_0.jpg" alt="Seth Soderborg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 16, 2021</div>
@@ -1276,7 +1276,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="latanya-sweeney-technology-science-research-collaboration/" class="news-card" aria-label="Latanya Sweeney’s Technology Science Research Collaboration Network â January 20, 2021">
+<a href="latanya-sweeney-technology-science-research-collaboration/" class="news-card" aria-label="Latanya Sweeney’s Technology Science Research Collaboration Network — January 20, 2021">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/latanya-sweeney-2012-03-30_103311_6x4.jpg" alt="latanya-sweeney-2012-03-30_103311_6x4.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 20, 2021</div>
@@ -1285,7 +1285,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="registration-is-open-for-harvard-datafest-2021/" class="news-card" aria-label="Registration is open for Harvard DataFest 2021 â December 18, 2020">
+<a href="registration-is-open-for-harvard-datafest-2021/" class="news-card" aria-label="Registration is open for Harvard DataFest 2021 — December 18, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 18, 2020</div>
@@ -1294,7 +1294,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-creates-congressional-district-covid-19-dashboard/" class="news-card" aria-label="Center for Geographic Analysis collaboration creates a Congressional District COVID-19 Dashboard â October 28, 2020">
+<a href="cga-creates-congressional-district-covid-19-dashboard/" class="news-card" aria-label="Center for Geographic Analysis collaboration creates a Congressional District COVID-19 Dashboard — October 28, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:70.84%;--h:106.27%;--l:14.17%;--t:-8.30%" src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 28, 2020</div>
@@ -1303,7 +1303,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="crunching-data-on-american-elections-the-cces/" class="news-card" aria-label="Crunching the Data on American Elections: The Cooperative Congressional Election Study (CCES) â September 25, 2020">
+<a href="crunching-data-on-american-elections-the-cces/" class="news-card" aria-label="Crunching the Data on American Elections: The Cooperative Congressional Election Study (CCES) — September 25, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:92.00%;--h:138.00%;--l:4.00%;--t:-18.84%" src="../images/live/harvard-iqss/files/cces_recreate_transparent_bkgd.png" alt="CCES logo, yellow letters on light green circle on green background" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 25, 2020</div>
@@ -1312,7 +1312,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="fall-workshops-from-data-science-services/" class="news-card" aria-label="Fall Workshops from Data Science Services Now Open for Registration â August 24, 2020">
+<a href="fall-workshops-from-data-science-services/" class="news-card" aria-label="Fall Workshops from Data Science Services Now Open for Registration — August 24, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:124.66%;--h:186.99%;--l:-11.33%;--t:-41.63%" src="../images/live/harvard-iqss/files/dss_logo_250.jpg" alt="dss logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 24, 2020</div>
@@ -1321,7 +1321,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-affiliate-led-hdsi-receives-sloan-grant/" class="news-card" aria-label="IQSS Affiliate-Led HDSI Receives Sloan Grant â July 30, 2020">
+<a href="iqss-affiliate-led-hdsi-receives-sloan-grant/" class="news-card" aria-label="IQSS Affiliate-Led HDSI Receives Sloan Grant — July 30, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:99.70%;--h:149.54%;--l:-3.63%;--t:-24.77%" src="../images/live/harvard-iqss/files/hdsi_logo_horizontal_whtbkgd_sq.png" alt="Harvard Data Science Initiative shield and initials" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 30, 2020</div>
@@ -1330,7 +1330,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="mapping-chinese-history-the-china-biographical-database/" class="news-card" aria-label="Mapping Chinese History and Society: The China Biographical Database quantifies a distant society and social network that looks remarkably like our own â July 02, 2020">
+<a href="mapping-chinese-history-the-china-biographical-database/" class="news-card" aria-label="Mapping Chinese History and Society: The China Biographical Database quantifies a distant society and social network that looks remarkably like our own — July 02, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:97.18%;--h:145.77%;--l:1.41%;--t:-22.40%" src="../images/live/harvard-iqss/files/cbdb_sq_wht_bkgd.jpg" alt="CBDB letters and logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 02, 2020</div>
@@ -1339,7 +1339,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="update-on-iqss-and-microsoft-opendp-collaboration/" class="news-card" aria-label="Update on the Collaboration between Harvard’s Institute for Quantitative Social Science and Microsoft to Develop Open Source Differential Privacy Software â June 24, 2020">
+<a href="update-on-iqss-and-microsoft-opendp-collaboration/" class="news-card" aria-label="Update on the Collaboration between Harvard’s Institute for Quantitative Social Science and Microsoft to Develop Open Source Differential Privacy Software — June 24, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:100.73%;--h:151.09%;--l:-0.36%;--t:-25.55%" src="../images/live/harvard-iqss/files/opendp_logo_draft4_square_600x600-wht.jpg" alt="Open DP logo with starburst icon and name" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 24, 2020</div>
@@ -1348,7 +1348,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-backgrounds/" class="news-card" aria-label="IQSS Backgrounds for Your Next Web Conference â June 17, 2020">
+<a href="iqss-backgrounds/" class="news-card" aria-label="IQSS Backgrounds for Your Next Web Conference — June 17, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_zoom_bkgd-_knafel_front.png" alt="iqss_zoom_bkgd-_knafel_front.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 17, 2020</div>
@@ -1357,7 +1357,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="registration-open-dataverse-community-meeting-2020/" class="news-card" aria-label="Registration is Open for the Dataverse Community Meeting 2020 â June 04, 2020">
+<a href="registration-open-dataverse-community-meeting-2020/" class="news-card" aria-label="Registration is Open for the Dataverse Community Meeting 2020 — June 04, 2020">
 <div class="news-card-image"><img src="../images/live/dataverse_community_meeting_1.jpg" alt="dataverse_community_meeting.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 04, 2020</div>
@@ -1366,7 +1366,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cynthia-dwork-wins-knuth-prize/" class="news-card" aria-label="Cynthia Dwork wins Knuth Prize for Outstanding Contributions to the Foundations of Computer Science â May 15, 2020">
+<a href="cynthia-dwork-wins-knuth-prize/" class="news-card" aria-label="Cynthia Dwork wins Knuth Prize for Outstanding Contributions to the Foundations of Computer Science — May 15, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/cynthia-dwork_photo-by-kevin-grady_373px.jpg" alt="Cynthia Dwork" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 15, 2020</div>
@@ -1375,7 +1375,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="psr-helps-scholars-navigate-survey-research-in-social-distan/" class="news-card" aria-label="From Face-to-Face to Digital Space: PSR Helps Scholars Navigate Survey Research in a Time of Social Distance â May 08, 2020">
+<a href="psr-helps-scholars-navigate-survey-research-in-social-distan/" class="news-card" aria-label="From Face-to-Face to Digital Space: PSR Helps Scholars Navigate Survey Research in a Time of Social Distance — May 08, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/chase-harrison-window_square.jpg" alt="Chase Harrison" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 08, 2020</div>
@@ -1384,7 +1384,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="melissa-dell-wins-2020-clark-medal/" class="news-card" aria-label="Melissa Dell Wins 2020 Clark Medal â May 04, 2020">
+<a href="melissa-dell-wins-2020-clark-medal/" class="news-card" aria-label="Melissa Dell Wins 2020 Clark Medal — May 04, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/dell_melissa_2020_head.jpg" alt="Melissa Dell headshot portrait" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 04, 2020</div>
@@ -1393,7 +1393,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="following-in-ancient-footsteps-jeff-blossom-maps-an-explorer/" class="news-card" aria-label="Following in Ancient Footsteps: Jeff Blossom Maps an Explorer's Intercontinental Walk â April 24, 2020">
+<a href="following-in-ancient-footsteps-jeff-blossom-maps-an-explorer/" class="news-card" aria-label="Following in Ancient Footsteps: Jeff Blossom Maps an Explorer's Intercontinental Walk — April 24, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/jeffery_blossom_0_0.jpg" alt="Jeffrey Blossom" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 24, 2020</div>
@@ -1402,7 +1402,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="kosuke-imai-returns-to-harvard/" class="news-card" aria-label="Changing Seasons: Kosuke Imai Returns to Harvard to Expand the Reach of Quantitative Social Science at Harvard and Abroad â April 17, 2020">
+<a href="kosuke-imai-returns-to-harvard/" class="news-card" aria-label="Changing Seasons: Kosuke Imai Returns to Harvard to Expand the Reach of Quantitative Social Science at Harvard and Abroad — April 17, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/imaiwhiteboard_thumb.jpg" alt="Kosuke Imai" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 17, 2020</div>
@@ -1411,7 +1411,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="ji-su-yoo-awarded-pd-soros-fellowship/" class="news-card" aria-label="Ji Su Yoo Awarded P.D. Soros Fellowship â April 15, 2020">
+<a href="ji-su-yoo-awarded-pd-soros-fellowship/" class="news-card" aria-label="Ji Su Yoo Awarded P.D. Soros Fellowship — April 15, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ji_su_yoo_0.jpg" alt="Ji Su Yoo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 15, 2020</div>
@@ -1420,7 +1420,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="registration-open-upcoming-cga-virtual-forum-responding-covid-19-pandemic/" class="news-card" aria-label="Registration is Open for the Upcoming CGA Virtual Forum on Responding to the COVID-19 Pandemic â April 13, 2020">
+<a href="registration-open-upcoming-cga-virtual-forum-responding-covid-19-pandemic/" class="news-card" aria-label="Registration is Open for the Upcoming CGA Virtual Forum on Responding to the COVID-19 Pandemic — April 13, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:70.84%;--h:106.27%;--l:14.17%;--t:-8.30%" src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 13, 2020</div>
@@ -1429,7 +1429,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="harvard-dataverse-resources-covid-19-study/" class="news-card" aria-label="Harvard Dataverse Resources for COVID-19 Study â April 13, 2020">
+<a href="harvard-dataverse-resources-covid-19-study/" class="news-card" aria-label="Harvard Dataverse Resources for COVID-19 Study — April 13, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:70.84%;--h:106.27%;--l:14.17%;--t:-8.30%" src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 13, 2020</div>
@@ -1438,7 +1438,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-and-collaborators-announce-how-we-feel-project/" class="news-card" aria-label="IQSS and Collaborators Announce the “How We Feel” Project in the Fight Against COVID-19 â April 02, 2020">
+<a href="iqss-and-collaborators-announce-how-we-feel-project/" class="news-card" aria-label="IQSS and Collaborators Announce the “How We Feel” Project in the Fight Against COVID-19 — April 02, 2020">
 <div class="news-card-image"><img class="graphic" style="--w:61.33%;--h:92.00%;--l:19.33%;--t:4.00%" src="../images/live/harvard-iqss/files/hwf_logo_blue_sq_rounded_alt.png" alt="How We Feel logo, blue field with white letters &quot;H W F&quot;, with a heart" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 02, 2020</div>
@@ -1447,7 +1447,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="using-data-to-map-the-political-legacy-of-slavery/" class="news-card" aria-label="Using Data to Map the Political Legacy of Slavery: How Blackwell and Sen Won the 2019 APSA Prize for Best Book in Political Economy â March 20, 2020">
+<a href="using-data-to-map-the-political-legacy-of-slavery/" class="news-card" aria-label="Using Data to Map the Political Legacy of Slavery: How Blackwell and Sen Won the 2019 APSA Prize for Best Book in Political Economy — March 20, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/matt-maya_composite.png" alt="matt-maya_composite.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 20, 2020</div>
@@ -1456,7 +1456,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-sign-one-day-workshop/" class="news-card" aria-label="Dataverse: Sign Up for a One-Day Workshop â February 28, 2020">
+<a href="dataverse-sign-one-day-workshop/" class="news-card" aria-label="Dataverse: Sign Up for a One-Day Workshop — February 28, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_dwayne-liburd-photog_dcm2018-9305.jpg" alt="Dataverse workshop" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 28, 2020</div>
@@ -1465,7 +1465,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="datafest-2020-gathers-researchers/" class="news-card" aria-label="DataFest 2020 Gathers Researchers to Collaborate and Hone Their Data Skills â February 03, 2020">
+<a href="datafest-2020-gathers-researchers/" class="news-card" aria-label="DataFest 2020 Gathers Researchers to Collaborate and Hone Their Data Skills — February 03, 2020">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/datafest2020-8115_thumbnail.png" alt="DataFest speaker addressing workshop attendees on laptops" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 03, 2020</div>
@@ -1474,7 +1474,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="register-datafest-2020/" class="news-card" aria-label="Register for DataFest 2020 â December 19, 2019">
+<a href="register-datafest-2020/" class="news-card" aria-label="Register for DataFest 2020 — December 19, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/datafest2018-0956.jpg" alt="datafest2018-0956.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 19, 2019</div>
@@ -1483,7 +1483,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="harvard-iqss-and-microsoft-announce-major-opendp-collaborati/" class="news-card" aria-label="Harvard's Institute for Quantitative Social Science and Microsoft announce a major collaboration to develop an open data differential privacy platform â September 26, 2019">
+<a href="harvard-iqss-and-microsoft-announce-major-opendp-collaborati/" class="news-card" aria-label="Harvard's Institute for Quantitative Social Science and Microsoft announce a major collaboration to develop an open data differential privacy platform — September 26, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/knafel1-600px.jpg" alt="Image of Knafel Building" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 26, 2019</div>
@@ -1492,7 +1492,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="safe-data-sharing-how-harvard-developed-research-tools-helped-suso-baleato-win-2019/" class="news-card" aria-label="Safe Data Sharing: How Harvard-developed research tools helped Suso Baleato win the 2019 poster prize of the FAS Postdoc Research Symposium â September 12, 2019">
+<a href="safe-data-sharing-how-harvard-developed-research-tools-helped-suso-baleato-win-2019/" class="news-card" aria-label="Safe Data Sharing: How Harvard-developed research tools helped Suso Baleato win the 2019 poster prize of the FAS Postdoc Research Symposium — September 12, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/Suso-Baleato_feature_sq.png" alt="Suso Baleato" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 12, 2019</div>
@@ -1501,7 +1501,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="sign-open-fall-semester-dss-workshops/" class="news-card" aria-label="Sign-up Is Open for Fall Semester DSS Workshops â August 23, 2019">
+<a href="sign-open-fall-semester-dss-workshops/" class="news-card" aria-label="Sign-up Is Open for Fall Semester DSS Workshops — August 23, 2019">
 <div class="news-card-image"><img class="graphic" style="--w:124.66%;--h:186.99%;--l:-11.33%;--t:-41.63%" src="../images/live/harvard-iqss/files/dss_logo_250.png" alt="dss logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 23, 2019</div>
@@ -1510,7 +1510,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="gary-king-receives-2019-excellence-in-mentoring-award/" class="news-card" aria-label="Gary King Receives 2019 Excellence in Mentoring Award â June 20, 2019">
+<a href="gary-king-receives-2019-excellence-in-mentoring-award/" class="news-card" aria-label="Gary King Receives 2019 Excellence in Mentoring Award — June 20, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/050515_gary_king_007_338065_708973_2.jpg" alt="Gary King" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 20, 2019</div>
@@ -1519,7 +1519,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="ryan-enos-explores-partisan-segregation/" class="news-card" aria-label="Different parties, different lives: Ryan Enos explores the risks of partisan segregation and is remaking online research â May 24, 2019">
+<a href="ryan-enos-explores-partisan-segregation/" class="news-card" aria-label="Different parties, different lives: Ryan Enos explores the risks of partisan segregation and is remaking online research — May 24, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/052319_enos_0035_rose-lincoln-photog_crop.png" alt="Ryan Enos standing in CGIS Knafel yard" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 24, 2019</div>
@@ -1528,7 +1528,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-414-introduces-19-new-features-including-export-and-analytics/" class="news-card" aria-label="Dataverse 4.14 introduces 19 new features, including for export and analytics â May 20, 2019">
+<a href="dataverse-414-introduces-19-new-features-including-export-and-analytics/" class="news-card" aria-label="Dataverse 4.14 introduces 19 new features, including for export and analytics — May 20, 2019">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 20, 2019</div>
@@ -1537,7 +1537,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="may-2-3-2019-cga-conference-geography-redistricting/" class="news-card" aria-label="May 2-3: 2019 CGA Conference, &quot;The Geography of Redistricting&quot; â April 22, 2019">
+<a href="may-2-3-2019-cga-conference-geography-redistricting/" class="news-card" aria-label="May 2-3: 2019 CGA Conference, &quot;The Geography of Redistricting&quot; — April 22, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/gerry-mander_illustration.png" alt="gerry-mander_illustration.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 22, 2019</div>
@@ -1546,7 +1546,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-412-introduces-new-apis-and-additional-file-hierarchy-support/" class="news-card" aria-label="Dataverse 4.12 introduces new APIs and additional File Hierarchy support â April 09, 2019">
+<a href="dataverse-412-introduces-new-apis-and-additional-file-hierarchy-support/" class="news-card" aria-label="Dataverse 4.12 introduces new APIs and additional File Hierarchy support — April 09, 2019">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 09, 2019</div>
@@ -1555,7 +1555,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="remembering-sidney-verba/" class="news-card" aria-label="Remembering Sidney Verba â March 21, 2019">
+<a href="remembering-sidney-verba/" class="news-card" aria-label="Remembering Sidney Verba — March 21, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/gary_and_sid_5-1.png" alt="Gary and Sid" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 21, 2019</div>
@@ -1564,7 +1564,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="datafest-returns-even-more-workshops-and-hands-learning/" class="news-card" aria-label="DataFest Returns with Even More Workshops and Hands-On Learning â February 19, 2019">
+<a href="datafest-returns-even-more-workshops-and-hands-learning/" class="news-card" aria-label="DataFest Returns with Even More Workshops and Hands-On Learning — February 19, 2019">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/datafest2019-8950_crop_1.jpg" alt="Datafest 2019" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 19, 2019</div>
@@ -1573,7 +1573,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-science-services-office-hours-return-february/" class="news-card" aria-label="Data Science Services Office Hours Return in February â January 14, 2019">
+<a href="data-science-services-office-hours-return-february/" class="news-card" aria-label="Data Science Services Office Hours Return in February — January 14, 2019">
 <div class="news-card-image"><img class="graphic" style="--w:124.66%;--h:186.99%;--l:-11.33%;--t:-41.63%" src="../images/live/harvard-iqss/files/dss_logo_250.png" alt="dss logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 14, 2019</div>
@@ -1582,7 +1582,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="announcing-the-magaro-peer-pre-review-program/" class="news-card" aria-label="Announcing the Alexander and Diviya Magaro Peer Pre-Review Program at IQSS â January 10, 2019">
+<a href="announcing-the-magaro-peer-pre-review-program/" class="news-card" aria-label="Announcing the Alexander and Diviya Magaro Peer Pre-Review Program at IQSS — January 10, 2019">
 <div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 10, 2019</div>
@@ -1591,7 +1591,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="center-geographic-analysis-gis-education-india/" class="news-card" aria-label="Center for Geographic Analysis: GIS Education in India â January 04, 2019">
+<a href="center-geographic-analysis-gis-education-india/" class="news-card" aria-label="Center for Geographic Analysis: GIS Education in India — January 04, 2019">
 <div class="news-card-image"><img src="../images/live/cga_logo_globe_400x400_01.jpg" alt="cga_logo_globe_400x400" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 04, 2019</div>
@@ -1600,7 +1600,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="register-now-datafest-2019/" class="news-card" aria-label="Register Now for DataFest 2019 â December 11, 2018">
+<a href="register-now-datafest-2019/" class="news-card" aria-label="Register Now for DataFest 2019 — December 11, 2018">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/datafest2018-0972_crop.jpg" alt="Chase Harrison at DataFest" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 11, 2018</div>
@@ -1609,7 +1609,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="a-focus-on-flourishing-newest-iqss-program/" class="news-card" aria-label="A focus on flourishing: Newest IQSS program combines social science, philosophy to understand the factors that lead to a good life â October 05, 2018">
+<a href="a-focus-on-flourishing-newest-iqss-program/" class="news-card" aria-label="A focus on flourishing: Newest IQSS program combines social science, philosophy to understand the factors that lead to a good life — October 05, 2018">
 <div class="news-card-image"><img src="../images/live/rose-lincoln_human-flourishing_091718_0071_crop.jpg" alt="rose-lincoln_human-flourishing_091718_0071_crop" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 05, 2018</div>
@@ -1618,7 +1618,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="help-advance-health-and-mobile-data-research-thedatamap-visualization-contest/" class="news-card" aria-label="Help Advance Health and Mobile Data Research in theDataMap Visualization Contest â August 31, 2018">
+<a href="help-advance-health-and-mobile-data-research-thedatamap-visualization-contest/" class="news-card" aria-label="Help Advance Health and Mobile Data Research in theDataMap Visualization Contest — August 31, 2018">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/visualization_contest_2018-thedatamap_crop_1_01.png" alt="visualization_contest_2018" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 31, 2018</div>
@@ -1627,7 +1627,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="sloan-grant-awarded-iqss-dataverse-data-sharing-project/" class="news-card" aria-label="Sloan Grant Awarded to IQSS Dataverse for Data Sharing Project â August 16, 2018">
+<a href="sloan-grant-awarded-iqss-dataverse-data-sharing-project/" class="news-card" aria-label="Sloan Grant Awarded to IQSS Dataverse for Data Sharing Project — August 16, 2018">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/iq-building-8.jpg" alt="iq-building-8" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 16, 2018</div>
@@ -1636,7 +1636,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="philip-durbin-visiting-indonesian-institute-sciences-lipi-dataverse/" class="news-card" aria-label="Philip Durbin: Visiting the Indonesian Institute of Sciences (LIPI) for Dataverse â June 01, 2018">
+<a href="philip-durbin-visiting-indonesian-institute-sciences-lipi-dataverse/" class="news-card" aria-label="Philip Durbin: Visiting the Indonesian Institute of Sciences (LIPI) for Dataverse — June 01, 2018">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_project_logo2_1.png" alt="dataverse_project_logo2" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 01, 2018</div>
@@ -1645,7 +1645,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-illuminating-space-and-time-data-science/" class="news-card" aria-label="CGA: Illuminating Space and Time in Data Science â May 11, 2018">
+<a href="cga-illuminating-space-and-time-data-science/" class="news-card" aria-label="CGA: Illuminating Space and Time in Data Science — May 11, 2018">
 <div class="news-card-image"><img src="../images/live/cga_logo_globe_400x400_01.jpg" alt="cga_logo_globe_400x400" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 11, 2018</div>
@@ -1654,7 +1654,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="gary-king-instrumental-in-new-academic-industry-collaboratio/" class="news-card" aria-label="Gary King instrumental in developing new model for academic collaboration with industry â April 10, 2018">
+<a href="gary-king-instrumental-in-new-academic-industry-collaboratio/" class="news-card" aria-label="Gary King instrumental in developing new model for academic collaboration with industry — April 10, 2018">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/gary-king-2018.jpg" alt="Gary King" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 10, 2018</div>
@@ -1663,7 +1663,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-team-assists-dataverse-launch-singapore/" class="news-card" aria-label="IQSS Team Assists with Dataverse Launch in Singapore â March 30, 2018">
+<a href="iqss-team-assists-dataverse-launch-singapore/" class="news-card" aria-label="IQSS Team Assists with Dataverse Launch in Singapore — March 30, 2018">
 <div class="news-card-image"><img src="../images/live/2017-march-dataverse_nanyang_danny-brooke_sonia-barbosa.png" alt="2017-march-dataverse_nanyang_danny-brooke_sonia-barbosa." /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 30, 2018</div>
@@ -1672,7 +1672,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-moves-cloud/" class="news-card" aria-label="Dataverse moves to the cloud â March 02, 2018">
+<a href="dataverse-moves-cloud/" class="news-card" aria-label="Dataverse moves to the cloud — March 02, 2018">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 02, 2018</div>
@@ -1681,7 +1681,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="harvard-community-members-hone-their-data-skills-datafest/" class="news-card" aria-label="Harvard community members hone their data skills at DataFest â February 14, 2018">
+<a href="harvard-community-members-hone-their-data-skills-datafest/" class="news-card" aria-label="Harvard community members hone their data skills at DataFest — February 14, 2018">
 <div class="news-card-image"><img src="../images/live/datafest2018-1023-crop.jpg" alt="datafest2018-1023-crop" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 14, 2018</div>
@@ -1690,7 +1690,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-launches-sid-cloud-research-software/" class="news-card" aria-label="IQSS launches &quot;Sid&quot; cloud research software â January 24, 2018">
+<a href="iqss-launches-sid-cloud-research-software/" class="news-card" aria-label="IQSS launches &quot;Sid&quot; cloud research software — January 24, 2018">
 <div class="news-card-image"><img src="../images/live/sid_launch_sid_and_gary-2_1.jpg" alt="sid_launch_sid_and_gary-2.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 24, 2018</div>
@@ -1699,7 +1699,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-dataverse-researcher-beyond-stacks-podcast/" class="news-card" aria-label="IQSS Dataverse Researcher on &quot;Beyond the Stacks&quot; Podcast â December 12, 2017">
+<a href="iqss-dataverse-researcher-beyond-stacks-podcast/" class="news-card" aria-label="IQSS Dataverse Researcher on &quot;Beyond the Stacks&quot; Podcast — December 12, 2017">
 <div class="news-card-image"><img src="../images/live/derek_murphy_0.png" alt="derek_murphy_0.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 12, 2017</div>
@@ -1708,7 +1708,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="stattransfer-14-now-live/" class="news-card" aria-label="Stat/Transfer 14 Now Live â December 08, 2017">
+<a href="stattransfer-14-now-live/" class="news-card" aria-label="Stat/Transfer 14 Now Live — December 08, 2017">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">December 08, 2017</div>
@@ -1717,7 +1717,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-director-on-science-magazine-podcast/" class="news-card" aria-label="IQSS Director on Science Magazine Podcast â November 14, 2017">
+<a href="iqss-director-on-science-magazine-podcast/" class="news-card" aria-label="IQSS Director on Science Magazine Podcast — November 14, 2017">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/gary_king_01.jpg" alt="Gary King" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 14, 2017</div>
@@ -1726,7 +1726,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="stephen-ansolabehere-observations-catalan-election/" class="news-card" aria-label="Stephen Ansolabehere: Observations on the Catalan Election â October 02, 2017">
+<a href="stephen-ansolabehere-observations-catalan-election/" class="news-card" aria-label="Stephen Ansolabehere: Observations on the Catalan Election — October 02, 2017">
 <div class="news-card-image"><img src="../images/live/ansolabehere_catalan_referendum-1.jpg" alt="Ansolabehere_Catalan_Referendum-1." /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 02, 2017</div>
@@ -1735,7 +1735,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-begins-2017-18-year-new-executive-director/" class="news-card" aria-label="IQSS Begins 2017-18 Year with New Executive Director â September 08, 2017">
+<a href="iqss-begins-2017-18-year-new-executive-director/" class="news-card" aria-label="IQSS Begins 2017-18 Year with New Executive Director — September 08, 2017">
 <div class="news-card-image"><img src="../images/live/iqss_square_logo_no_text_03_0.jpg" alt="iqss_square_logo_no_text_03" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 08, 2017</div>
@@ -1744,7 +1744,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="repositories-reproducibility-explored-2017-dataverse-community-meeting/" class="news-card" aria-label="Repositories &amp; Reproducibility Explored at 2017 Dataverse Community Meeting â June 28, 2017">
+<a href="repositories-reproducibility-explored-2017-dataverse-community-meeting/" class="news-card" aria-label="Repositories &amp; Reproducibility Explored at 2017 Dataverse Community Meeting — June 28, 2017">
 <div class="news-card-image"><img src="../images/live/dataverse2017-1.jpg" alt="dataverse2017-1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 28, 2017</div>
@@ -1753,7 +1753,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="latanya-sweeney-featured-in-forbes-list/" class="news-card" aria-label="Latanya Sweeney Featured in Forbes List â May 31, 2017">
+<a href="latanya-sweeney-featured-in-forbes-list/" class="news-card" aria-label="Latanya Sweeney Featured in Forbes List — May 31, 2017">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/latanya_sweeney.jpg" alt="Latanya Sweeney" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 31, 2017</div>
@@ -1762,7 +1762,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="registration-open-third-annual-dataverse-community-meeting/" class="news-card" aria-label="Registration Open for the Third Annual Dataverse Community Meeting â May 10, 2017">
+<a href="registration-open-third-annual-dataverse-community-meeting/" class="news-card" aria-label="Registration Open for the Third Annual Dataverse Community Meeting — May 10, 2017">
 <div class="news-card-image"><img src="../images/live/dataverse_community_meeting_1.jpg" alt="dataverse_community_meeting.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 10, 2017</div>
@@ -1771,7 +1771,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="political-analytics-2017-looks-closely-role-data-elections-media-and-more/" class="news-card" aria-label="Political Analytics 2017 Looks Closely at the Role of Data in Elections, Media, and More â April 12, 2017">
+<a href="political-analytics-2017-looks-closely-role-data-elections-media-and-more/" class="news-card" aria-label="Political Analytics 2017 Looks Closely at the Role of Data in Elections, Media, and More — April 12, 2017">
 <div class="news-card-image"><img src="../images/live/pa2017-newsmediapanel_ryan_enos_photo_2.jpg" alt="pa2017-newsmediapanel_ryan_enos_photo_2." /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 12, 2017</div>
@@ -1780,7 +1780,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-welcomes-cgas-new-geospatial-developer/" class="news-card" aria-label="IQSS Welcomes CGA's new Geospatial Developer â March 27, 2017">
+<a href="iqss-welcomes-cgas-new-geospatial-developer/" class="news-card" aria-label="IQSS Welcomes CGA's new Geospatial Developer — March 27, 2017">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">March 27, 2017</div>
@@ -1789,7 +1789,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="github-private-repositories-now-available-iqss-researchers/" class="news-card" aria-label="GitHub Private Repositories Now Available to IQSS Researchers â March 13, 2017">
+<a href="github-private-repositories-now-available-iqss-researchers/" class="news-card" aria-label="GitHub Private Repositories Now Available to IQSS Researchers — March 13, 2017">
 <div class="news-card-image"><img src="../images/live/iqss_square_logo_no_text_03_1.jpg" alt="iqss_square_logo_no_text" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 13, 2017</div>
@@ -1798,7 +1798,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nate-silver-to-lead-political-analytics-2017/" class="news-card" aria-label="Nate Silver to Lead Political Analytics 2017 Conference â March 03, 2017">
+<a href="nate-silver-to-lead-political-analytics-2017/" class="news-card" aria-label="Nate Silver to Lead Political Analytics 2017 Conference — March 03, 2017">
 <div class="news-card-image"><img class="graphic" style="--w:103.99%;--h:155.98%;--l:-1.87%;--t:-28.08%" src="../images/live/harvard-iqss/files/political_analytics_2017_logo_white_background-square_01.jpg" alt="political_analytics_2017_logo_white_background-square" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 03, 2017</div>
@@ -1807,7 +1807,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="datafest-2017-gives-researchers-crash-course-working-data/" class="news-card" aria-label="DataFest 2017 Gives Researchers a Crash Course in Working with Data â February 14, 2017">
+<a href="datafest-2017-gives-researchers-crash-course-working-data/" class="news-card" aria-label="DataFest 2017 Gives Researchers a Crash Course in Working with Data — February 14, 2017">
 <div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text.jpg" alt="iqss_square_logo_no_text." /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 14, 2017</div>
@@ -1816,7 +1816,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="sign-now-harvard-datafest-2017/" class="news-card" aria-label="Sign up Now for Harvard DataFest 2017 â December 01, 2016">
+<a href="sign-now-harvard-datafest-2017/" class="news-card" aria-label="Sign up Now for Harvard DataFest 2017 — December 01, 2016">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/iqss_square_logo_no_text_01.jpg" alt="qss_square_logo_no_text" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 01, 2016</div>
@@ -1825,7 +1825,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cces-shares-results-2016-pre-election-survey/" class="news-card" aria-label="CCES Shares Results of 2016 Pre-Election Survey â November 07, 2016">
+<a href="cces-shares-results-2016-pre-election-survey/" class="news-card" aria-label="CCES Shares Results of 2016 Pre-Election Survey — November 07, 2016">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/cces_logo_alt1-extended.png" alt="cces logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 07, 2016</div>
@@ -1834,7 +1834,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="ansolabehere-schaffner-push-back-voter-fraud-claims/" class="news-card" aria-label="Ansolabehere, Schaffner push back on voter fraud claims â October 21, 2016">
+<a href="ansolabehere-schaffner-push-back-voter-fraud-claims/" class="news-card" aria-label="Ansolabehere, Schaffner push back on voter fraud claims — October 21, 2016">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/cces_logo_alt1-extended.png" alt="cces logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 21, 2016</div>
@@ -1843,7 +1843,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="annual-dataverse-community-meeting-explores-data-repositories-their-impact/" class="news-card" aria-label="Annual Dataverse Community Meeting Explores Data Repositories &amp; Their Impact â July 18, 2016">
+<a href="annual-dataverse-community-meeting-explores-data-repositories-their-impact/" class="news-card" aria-label="Annual Dataverse Community Meeting Explores Data Repositories &amp; Their Impact — July 18, 2016">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/dataverse_community_meeting_01.jpg" alt="dataverse_community_meeting." /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 18, 2016</div>
@@ -1852,7 +1852,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="upcoming-talk-who-will-win-rio/" class="news-card" aria-label="Upcoming Talk: &quot;Who Will Win in Rio?&quot; â June 27, 2016">
+<a href="upcoming-talk-who-will-win-rio/" class="news-card" aria-label="Upcoming Talk: &quot;Who Will Win in Rio?&quot; — June 27, 2016">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/news_reiche_rio_talk_2016.jpg" alt="news_reiche_rio_talk_2016" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 27, 2016</div>
@@ -1861,7 +1861,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-collaborators-launch-data-management-planning-tool/" class="news-card" aria-label="IQSS &amp; Collaborators Launch Data Management Planning Tool â April 25, 2016">
+<a href="iqss-collaborators-launch-data-management-planning-tool/" class="news-card" aria-label="IQSS &amp; Collaborators Launch Data Management Planning Tool — April 25, 2016">
 <div class="news-card-image"><img src="../images/live/iqss_square_logo_no_text_03.jpg" alt="iqss_square_logo_no_text_03" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 25, 2016</div>
@@ -1870,7 +1870,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-faculty-and-student-question-replicability-crisis/" class="news-card" aria-label="IQSS Faculty and Student Question &quot;Replicability Crisis&quot; â March 07, 2016">
+<a href="iqss-faculty-and-student-question-replicability-crisis/" class="news-card" aria-label="IQSS Faculty and Student Question &quot;Replicability Crisis&quot; — March 07, 2016">
 <div class="news-card-image"><img class="graphic" style="--w:78.06%;--h:117.09%;--l:10.59%;--t:-8.69%" src="../images/live/harvard-iqss/files/iqss_square_logo_no_text_02.jpg" alt="iqss_square_logo_no_text" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 07, 2016</div>
@@ -1879,7 +1879,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="technology-science-research-workshop-targets-issues-be-solved-participants/" class="news-card" aria-label="Technology Science Research Workshop Targets Issues to be Solved by Participants â February 02, 2016">
+<a href="technology-science-research-workshop-targets-issues-be-solved-participants/" class="news-card" aria-label="Technology Science Research Workshop Targets Issues to be Solved by Participants — February 02, 2016">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/sweeney_tech-workshop-jan-2016-thumb.jpg" alt="Sweeney_tech-workshop-jan-2016-thumb" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 02, 2016</div>
@@ -1888,7 +1888,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dlabss-researcher-why-we-vote-matters-impact-altruistic-voting-election-outcomes/" class="news-card" aria-label="DLABSS Researcher: Why We Vote Matters: The Impact of Altruistic Voting on Election Outcomes â January 14, 2016">
+<a href="dlabss-researcher-why-we-vote-matters-impact-altruistic-voting-election-outcomes/" class="news-card" aria-label="DLABSS Researcher: Why We Vote Matters: The Impact of Altruistic Voting on Election Outcomes — January 14, 2016">
 <div class="news-card-image"><img src="../images/live/dlabss1.jpg" alt="dlabss1." /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 14, 2016</div>
@@ -1897,7 +1897,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="chinese-biographical-database-investigates-tang-historical-records/" class="news-card" aria-label="Chinese Biographical Database Investigates Tang Historical Records â November 30, 2015">
+<a href="chinese-biographical-database-investigates-tang-historical-records/" class="news-card" aria-label="Chinese Biographical Database Investigates Tang Historical Records — November 30, 2015">
 <div class="news-card-image"><img src="../images/live/_cbdb-square.png" alt="_cbdb-square." /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 30, 2015</div>
@@ -1906,7 +1906,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="convenient-emacs-setup-social-scientists-available-thanks-rtc-team-member/" class="news-card" aria-label="Convenient Emacs Setup for Social Scientists Available, Thanks to RTC Team Member â September 30, 2015">
+<a href="convenient-emacs-setup-social-scientists-available-thanks-rtc-team-member/" class="news-card" aria-label="Convenient Emacs Setup for Social Scientists Available, Thanks to RTC Team Member — September 30, 2015">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ista_zahn_0.png" alt="Ista Zahn" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 30, 2015</div>
@@ -1915,7 +1915,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="urs-program-launches-academic-year-facebook-talk/" class="news-card" aria-label="URS Program Launches Academic Year with Facebook Talk â September 18, 2015">
+<a href="urs-program-launches-academic-year-facebook-talk/" class="news-card" aria-label="URS Program Launches Academic Year with Facebook Talk — September 18, 2015">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/2015-9-18-feature-urs_tingley_2014.jpg" alt="Dustin Tingley" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 18, 2015</div>
@@ -1924,7 +1924,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="stephen-ansolabehere-named-2015-don-k-price-award-recipient/" class="news-card" aria-label="Stephen Ansolabehere named 2015 Don K. Price Award Recipient â August 18, 2015">
+<a href="stephen-ansolabehere-named-2015-don-k-price-award-recipient/" class="news-card" aria-label="Stephen Ansolabehere named 2015 Don K. Price Award Recipient — August 18, 2015">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ansolabehere_stephen_crop_sm_0.jpg" alt="Stephen Ansolabehere" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 18, 2015</div>
@@ -1933,7 +1933,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="crowd-innovation-lab-iqss-launches-new-competition/" class="news-card" aria-label="Crowd Innovation Lab at IQSS launches new competition â August 10, 2015">
+<a href="crowd-innovation-lab-iqss-launches-new-competition/" class="news-card" aria-label="Crowd Innovation Lab at IQSS launches new competition — August 10, 2015">
 <div class="news-card-image"><img src="../images/live/crowd_innovation_lab_square.jpg" alt="crowd_innovation_lab_square." /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 10, 2015</div>
@@ -1942,7 +1942,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-data-science-hosts-first-dataverse-community-meeting/" class="news-card" aria-label="IQSS Data Science Hosts First Annual Dataverse Community Meeting â July 10, 2015">
+<a href="iqss-data-science-hosts-first-dataverse-community-meeting/" class="news-card" aria-label="IQSS Data Science Hosts First Annual Dataverse Community Meeting — July 10, 2015">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 10, 2015</div>
@@ -1951,7 +1951,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cooperative-congressional-election-study-meets-2015-sundance-conference/" class="news-card" aria-label="Cooperative Congressional Election Study Meets at 2015 Sundance Conference â June 29, 2015">
+<a href="cooperative-congressional-election-study-meets-2015-sundance-conference/" class="news-card" aria-label="Cooperative Congressional Election Study Meets at 2015 Sundance Conference — June 29, 2015">
 <div class="news-card-image"><img src="../images/live/2015-06-13-sundance-conference-2015-feature-thumb.jpg" alt="5-06-13-sundance-conference-2015-feature-thumb" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 29, 2015</div>
@@ -1960,7 +1960,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-science-students-visit-ftc-with-latanya-sweeney/" class="news-card" aria-label="Data Science Students Visit FTC with Latanya Sweeney â June 08, 2015">
+<a href="data-science-students-visit-ftc-with-latanya-sweeney/" class="news-card" aria-label="Data Science Students Visit FTC with Latanya Sweeney — June 08, 2015">
 <div class="news-card-image"><img src="../images/live/latanya_sweeney_0_01.jpg" alt="latanya_sweeney_0.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 08, 2015</div>
@@ -1969,7 +1969,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-data-science-releases-dataverse-40/" class="news-card" aria-label="IQSS Data Science releases Dataverse 4.0 â May 27, 2015">
+<a href="iqss-data-science-releases-dataverse-40/" class="news-card" aria-label="IQSS Data Science releases Dataverse 4.0 — May 27, 2015">
 <div class="news-card-image"><img class="graphic" style="--w:99.14%;--h:148.71%;--l:0.43%;--t:-24.65%" src="../images/live/dataverse_project_logo_square.png" alt="dataverse_project_logo2_" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 27, 2015</div>
@@ -1978,7 +1978,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-researchers-evaluate-social-security-administration-forecasts/" class="news-card" aria-label="IQSS Researchers Evaluate Social Security Administration Forecasts â May 19, 2015">
+<a href="iqss-researchers-evaluate-social-security-administration-forecasts/" class="news-card" aria-label="IQSS Researchers Evaluate Social Security Administration Forecasts — May 19, 2015">
 <div class="news-card-image"><img src="../images/live/king_kashin.jpg" alt="king_kashin.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 19, 2015</div>
@@ -1987,7 +1987,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="michael-gill-arthur-spirling-evaluate-2010-wikileaks-cable-disclosure/" class="news-card" aria-label="Michael Gill &amp; Arthur Spirling Evaluate the 2010 WikiLeaks Cable Disclosure â April 24, 2015">
+<a href="michael-gill-arthur-spirling-evaluate-2010-wikileaks-cable-disclosure/" class="news-card" aria-label="Michael Gill &amp; Arthur Spirling Evaluate the 2010 WikiLeaks Cable Disclosure — April 24, 2015">
 <div class="news-card-image"><img src="../images/live/gill-spirling.jpg" alt="gill-spirling.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 24, 2015</div>
@@ -1996,7 +1996,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="bilsi-balakrishnan-joins-iqss-openscholar-team/" class="news-card" aria-label="Bilsi Balakrishnan joins IQSS OpenScholar Team â April 16, 2015">
+<a href="bilsi-balakrishnan-joins-iqss-openscholar-team/" class="news-card" aria-label="Bilsi Balakrishnan joins IQSS OpenScholar Team — April 16, 2015">
 <div class="news-card-image"><img src="../images/live/bilsi_balakrishnan_headshot_b.jpg" alt="bilsi_balakrishnan_headshot_b.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 16, 2015</div>
@@ -2005,7 +2005,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="director-data-science-will-speak-harvard-wit-group-meeting/" class="news-card" aria-label="Director of Data Science WIll Speak at Harvard WIT Group Meeting â April 07, 2015">
+<a href="director-data-science-will-speak-harvard-wit-group-meeting/" class="news-card" aria-label="Director of Data Science WIll Speak at Harvard WIT Group Meeting — April 07, 2015">
 <div class="news-card-image"><img src="../images/live/merce_crosas_0_01.png" alt="merce_crosas_0.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 07, 2015</div>
@@ -2014,7 +2014,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-collaborates-osc-launch-open-data-assistance-program/" class="news-card" aria-label="IQSS collaborates with OSC to launch the Open Data Assistance Program â March 24, 2015">
+<a href="iqss-collaborates-osc-launch-open-data-assistance-program/" class="news-card" aria-label="IQSS collaborates with OSC to launch the Open Data Assistance Program — March 24, 2015">
 <div class="news-card-image"><img src="../images/live/dvn_1_02_0.png" alt="dvn_" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 24, 2015</div>
@@ -2023,7 +2023,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-usability-specialist-elizabeth-quigley-receives-2015-deans-distinction-award/" class="news-card" aria-label="IQSS Usability Specialist Elizabeth Quigley Receives 2015 Dean's Distinction Award â March 05, 2015">
+<a href="iqss-usability-specialist-elizabeth-quigley-receives-2015-deans-distinction-award/" class="news-card" aria-label="IQSS Usability Specialist Elizabeth Quigley Receives 2015 Dean's Distinction Award — March 05, 2015">
 <div class="news-card-image"><img src="../images/live/elizabeth_quigley.jpg" alt="elizabeth_quigley.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 05, 2015</div>
@@ -2032,7 +2032,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="statistical-science-dedicates-issue-research-james-m-robins/" class="news-card" aria-label="Statistical Science Dedicates Issue to the Research of James M. Robins â February 23, 2015">
+<a href="statistical-science-dedicates-issue-research-james-m-robins/" class="news-card" aria-label="Statistical Science Dedicates Issue to the Research of James M. Robins — February 23, 2015">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/james_robins.jpg" alt="James Robins" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 23, 2015</div>
@@ -2041,7 +2041,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="digital-lab-social-sciences-iqss-successfully-replicates-mturk-results/" class="news-card" aria-label="Digital Lab for the Social Sciences at IQSS Successfully Replicates MTurk Results â February 19, 2015">
+<a href="digital-lab-social-sciences-iqss-successfully-replicates-mturk-results/" class="news-card" aria-label="Digital Lab for the Social Sciences at IQSS Successfully Replicates MTurk Results — February 19, 2015">
 <div class="news-card-image"><img src="../images/live/dlabss1_1.jpg" alt="dlabss1.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 19, 2015</div>
@@ -2050,7 +2050,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-community-invited-first-annual-meeting/" class="news-card" aria-label="Dataverse Community Invited to First Annual Meeting â February 04, 2015">
+<a href="dataverse-community-invited-first-annual-meeting/" class="news-card" aria-label="Dataverse Community Invited to First Annual Meeting — February 04, 2015">
 <div class="news-card-image"><img src="../images/live/dvn_1_02_1.png" alt="dvn_1_02" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 04, 2015</div>
@@ -2059,7 +2059,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="upcoming-conference-will-address-fabrication-survey-research/" class="news-card" aria-label="Upcoming Conference Will Address Fabrication in Survey Research â January 26, 2015">
+<a href="upcoming-conference-will-address-fabrication-survey-research/" class="news-card" aria-label="Upcoming Conference Will Address Fabrication in Survey Research — January 26, 2015">
 <div class="news-card-image"><img src="../images/live/iqss_square_logo_no_text_03_2.jpg" alt="iqss_square_logo_no_text" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 26, 2015</div>
@@ -2068,7 +2068,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-dataverse-launches-new-project-website/" class="news-card" aria-label="IQSS Dataverse Launches New Project Website â January 12, 2015">
+<a href="iqss-dataverse-launches-new-project-website/" class="news-card" aria-label="IQSS Dataverse Launches New Project Website — January 12, 2015">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/dvn_1_01.png" alt="dvn.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 12, 2015</div>
@@ -2077,7 +2077,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-commemorate-landmark-year-2015-conference/" class="news-card" aria-label="CGA to Commemorate Landmark Year with 2015 Conference â December 23, 2014">
+<a href="cga-commemorate-landmark-year-2015-conference/" class="news-card" aria-label="CGA to Commemorate Landmark Year with 2015 Conference — December 23, 2014">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/cga_logo_globe_400x400.jpg" alt="CGA_logo_globe" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 23, 2014</div>
@@ -2086,7 +2086,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-dataverse-awarded-sloan-grant-scholarly-communication-project/" class="news-card" aria-label="IQSS Dataverse Awarded Sloan Grant for Scholarly Communication Project â December 11, 2014">
+<a href="iqss-dataverse-awarded-sloan-grant-scholarly-communication-project/" class="news-card" aria-label="IQSS Dataverse Awarded Sloan Grant for Scholarly Communication Project — December 11, 2014">
 <div class="news-card-image"><img src="../images/live/dvn_1_02.png" alt="dvn.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 11, 2014</div>
@@ -2095,7 +2095,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-host-academy-science-and-engineering-conference-big-data/" class="news-card" aria-label="IQSS to Host Academy of Science and Engineering Conference on Big Data â December 05, 2014">
+<a href="iqss-host-academy-science-and-engineering-conference-big-data/" class="news-card" aria-label="IQSS to Host Academy of Science and Engineering Conference on Big Data — December 05, 2014">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ase-logo.jpg" alt="ase-logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 05, 2014</div>
@@ -2104,7 +2104,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-co-sponsors-active-learning-evaluation-practice-conference/" class="news-card" aria-label="IQSS Co-sponsors &quot;Active Learning: From Evaluation to Practice&quot; Conference â November 20, 2014">
+<a href="iqss-co-sponsors-active-learning-evaluation-practice-conference/" class="news-card" aria-label="IQSS Co-sponsors &quot;Active Learning: From Evaluation to Practice&quot; Conference — November 20, 2014">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/2014-abl-conf-crop.jpg" alt="2014-abl-conf-crop" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 20, 2014</div>
@@ -2113,7 +2113,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="upcoming-hackebola-offers-data-scientists-chance-fight-ebola/" class="news-card" aria-label="Upcoming HackEbola Offers Data Scientists a Chance to Fight Ebola â November 13, 2014">
+<a href="upcoming-hackebola-offers-data-scientists-chance-fight-ebola/" class="news-card" aria-label="Upcoming HackEbola Offers Data Scientists a Chance to Fight Ebola — November 13, 2014">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">November 13, 2014</div>
@@ -2122,7 +2122,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-data-science-aiding-reproducible-research-adding-provenance-data-citations/" class="news-card" aria-label="IQSS Data Science: Aiding Reproducible Research By Adding Provenance in Data Citations â November 04, 2014">
+<a href="iqss-data-science-aiding-reproducible-research-adding-provenance-data-citations/" class="news-card" aria-label="IQSS Data Science: Aiding Reproducible Research By Adding Provenance in Data Citations — November 04, 2014">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/seas-iqss2.png" alt="seas-iqss2" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 04, 2014</div>
@@ -2131,7 +2131,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-presenters-annual-text-data-conference-discuss-diplomacy-censorship-and-more/" class="news-card" aria-label="IQSS Presenters at Annual Text as Data Conference Discuss Diplomacy, Censorship, and More â October 17, 2014">
+<a href="iqss-presenters-annual-text-data-conference-discuss-diplomacy-censorship-and-more/" class="news-card" aria-label="IQSS Presenters at Annual Text as Data Conference Discuss Diplomacy, Censorship, and More — October 17, 2014">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ptr_logo_square.jpg" alt="ptr_logo_square" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 17, 2014</div>
@@ -2140,7 +2140,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="jason-ur-appointed-cga-faculty-director/" class="news-card" aria-label="Jason Ur Appointed CGA Faculty Director â October 03, 2014">
+<a href="jason-ur-appointed-cga-faculty-director/" class="news-card" aria-label="Jason Ur Appointed CGA Faculty Director — October 03, 2014">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/jason_ur.jpg" alt="jason_ur.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 03, 2014</div>
@@ -2149,7 +2149,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-data-science-sessions-upcoming-javaone-conference/" class="news-card" aria-label="IQSS Data Science Sessions at Upcoming JavaOne Conference â September 17, 2014">
+<a href="iqss-data-science-sessions-upcoming-javaone-conference/" class="news-card" aria-label="IQSS Data Science Sessions at Upcoming JavaOne Conference — September 17, 2014">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/javaonelogo.png" alt="javaonelogo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 17, 2014</div>
@@ -2158,7 +2158,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-establishes-digital-lab-for-social-science/" class="news-card" aria-label="IQSS Establishes Digital Lab to Facilitate Social Science Research â September 05, 2014">
+<a href="iqss-establishes-digital-lab-for-social-science/" class="news-card" aria-label="IQSS Establishes Digital Lab to Facilitate Social Science Research — September 05, 2014">
 <div class="news-card-image"><img class="graphic" style="--w:71.32%;--h:106.98%;--l:14.34%;--t:-5.41%" src="../images/live/dlabss1_0.jpg" alt="dlabss1" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 05, 2014</div>
@@ -2167,7 +2167,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="developers-and-researchers-discuss-irods-development-annual-meeting-iqss/" class="news-card" aria-label="Developers and Researchers Discuss iRODS development in Annual Meeting at IQSS â August 18, 2014">
+<a href="developers-and-researchers-discuss-irods-development-annual-meeting-iqss/" class="news-card" aria-label="Developers and Researchers Discuss iRODS development in Annual Meeting at IQSS — August 18, 2014">
 <div class="news-card-image"><img src="../images/live/irods_on_white.jpg" alt="irods_on_white" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 18, 2014</div>
@@ -2176,7 +2176,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nasa-tournament-lab-re-launches-department-energy-challenge-series/" class="news-card" aria-label="NASA Tournament Lab Re -Launches Department of Energy Challenge Series â August 04, 2014">
+<a href="nasa-tournament-lab-re-launches-department-energy-challenge-series/" class="news-card" aria-label="NASA Tournament Lab Re -Launches Department of Energy Challenge Series — August 04, 2014">
 <div class="news-card-image"><img src="../images/live/ntl-logo_0_2.png" alt="ntl-logo" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 04, 2014</div>
@@ -2185,7 +2185,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="internet-archives-research-spotlighted-wire-workshop/" class="news-card" aria-label="Internet Archives Research Spotlighted at WIRE Workshop â July 14, 2014">
+<a href="internet-archives-research-spotlighted-wire-workshop/" class="news-card" aria-label="Internet Archives Research Spotlighted at WIRE Workshop — July 14, 2014">
 <div class="news-card-image"><img src="../images/live/wire_workshop_2014_thumbnail-img_4158.jpeg" alt="WIRE_workshop_2014_thumbnail-img_4158." /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 14, 2014</div>
@@ -2194,7 +2194,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-and-dryad-look-data-sharing-and-access-joint-meeting/" class="news-card" aria-label="Dataverse and Dryad look at Data Sharing and Access at Joint Meeting â June 23, 2014">
+<a href="dataverse-and-dryad-look-data-sharing-and-access-joint-meeting/" class="news-card" aria-label="Dataverse and Dryad look at Data Sharing and Access at Joint Meeting — June 23, 2014">
 <div class="news-card-image"><img src="../images/live/dryad_dataverse.jpg" alt="dryad_dataverse.j" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 23, 2014</div>
@@ -2203,7 +2203,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="arthur-spirlings-teaching-recognized-abramson-award/" class="news-card" aria-label="Arthur Spirling's Teaching is Recognized with Abramson Award â June 09, 2014">
+<a href="arthur-spirlings-teaching-recognized-abramson-award/" class="news-card" aria-label="Arthur Spirling's Teaching is Recognized with Abramson Award — June 09, 2014">
 <div class="news-card-image"><img src="../images/live/spirling_a_2014.jpg" alt="spirling_a_2014.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">June 09, 2014</div>
@@ -2212,7 +2212,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-explores-online-education-its-annual-conference/" class="news-card" aria-label="CGA Explores Online Education at Its Annual Conference â May 19, 2014">
+<a href="cga-explores-online-education-its-annual-conference/" class="news-card" aria-label="CGA Explores Online Education at Its Annual Conference — May 19, 2014">
 <div class="news-card-image"><img class="graphic" style="--w:70.84%;--h:106.27%;--l:14.17%;--t:-8.30%" src="../images/live/cga_squared_1.jpg" alt="cga_squared_1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 19, 2014</div>
@@ -2221,7 +2221,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-spotlight-christine-choirat/" class="news-card" aria-label="IQSS Spotlight: Christine Choirat â April 29, 2014">
+<a href="iqss-spotlight-christine-choirat/" class="news-card" aria-label="IQSS Spotlight: Christine Choirat — April 29, 2014">
 <div class="news-card-image"><img src="../images/live/01_choiratc_b.jpg" alt="01_choiratc_b.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 29, 2014</div>
@@ -2230,7 +2230,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="eleni-castro-shares-news-dataverse-network/" class="news-card" aria-label="Eleni Castro Shares News from the Dataverse Network â April 04, 2014">
+<a href="eleni-castro-shares-news-dataverse-network/" class="news-card" aria-label="Eleni Castro Shares News from the Dataverse Network — April 04, 2014">
 <div class="news-card-image"><img src="../images/live/screen_shot_2013-05-17_at_4.31.29_pm_0.png" alt="screen_shot_2013-05-17_at_4.31.29_pm_0." /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 04, 2014</div>
@@ -2239,7 +2239,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nasa-tournament-lab-launches-asteroid-hunter-contest/" class="news-card" aria-label="NASA Tournament Lab Launches Asteroid Hunter Contest â March 17, 2014">
+<a href="nasa-tournament-lab-launches-asteroid-hunter-contest/" class="news-card" aria-label="NASA Tournament Lab Launches Asteroid Hunter Contest — March 17, 2014">
 <div class="news-card-image"><img class="graphic" style="--w:50.78%;--h:98.13%;--l:22.65%;--t:3.14%" src="../images/live/asteroid_hunters_logo1.jpg" alt="asteroid_hunters_logo1.jp" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 17, 2014</div>
@@ -2248,7 +2248,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="2014-psr-conference-examines-web-based-survey-research/" class="news-card" aria-label="2014 PSR Conference Examines Web-Based Survey Research â March 14, 2014">
+<a href="2014-psr-conference-examines-web-based-survey-research/" class="news-card" aria-label="2014 PSR Conference Examines Web-Based Survey Research — March 14, 2014">
 <div class="news-card-image"><img src="../images/live/tourangeau_2_0_01.jpg" alt="tourangeau_2" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 14, 2014</div>
@@ -2257,7 +2257,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-collaborates-national-science-foundation-cooperative-research-program/" class="news-card" aria-label="CGA Collaborates with National Science Foundation Cooperative Research Program â February 28, 2014">
+<a href="cga-collaborates-national-science-foundation-cooperative-research-program/" class="news-card" aria-label="CGA Collaborates with National Science Foundation Cooperative Research Program — February 28, 2014">
 <div class="news-card-image"><img src="../images/live/heading2.jpg" alt="heading2.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 28, 2014</div>
@@ -2266,7 +2266,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cris-rothfuss-appointed-iqss-executive-director/" class="news-card" aria-label="Cris Rothfuss Appointed IQSS Executive Director â February 18, 2014">
+<a href="cris-rothfuss-appointed-iqss-executive-director/" class="news-card" aria-label="Cris Rothfuss Appointed IQSS Executive Director — February 18, 2014">
 <div class="news-card-image"><img src="../images/live/screen_shot_2014-01-07_at_10.53.46_am_1.png" alt="screen_shot_2014-01-07_at_10.53.46_am_1.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 18, 2014</div>
@@ -2275,7 +2275,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-science-team-collaborates-microsoft-research/" class="news-card" aria-label="Data Science Team Collaborates with Microsoft Research â January 27, 2014">
+<a href="data-science-team-collaborates-microsoft-research/" class="news-card" aria-label="Data Science Team Collaborates with Microsoft Research — January 27, 2014">
 <div class="news-card-image"><img src="../images/live/mercecrosas-aug2013_1.jpg" alt="mercecrosas-aug2013.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 27, 2014</div>
@@ -2284,7 +2284,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-december-2013/" class="news-card" aria-label="RTC Progress Report: December 2013 â January 07, 2014">
+<a href="rtc-progress-report-december-2013/" class="news-card" aria-label="RTC Progress Report: December 2013 — January 07, 2014">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">January 07, 2014</div>
@@ -2293,7 +2293,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="latanya-sweeney-appointed-to-ftc/" class="news-card" aria-label="Latanya Sweeney Appointed to FTC â December 16, 2013">
+<a href="latanya-sweeney-appointed-to-ftc/" class="news-card" aria-label="Latanya Sweeney Appointed to FTC — December 16, 2013">
 <div class="news-card-image"><img src="../images/live/sweeney6crop_1.jpg" alt="sweeney6crop" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 16, 2013</div>
@@ -2302,7 +2302,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-november-2013/" class="news-card" aria-label="RTC Progress Report: November 2013 â December 03, 2013">
+<a href="rtc-progress-report-november-2013/" class="news-card" aria-label="RTC Progress Report: November 2013 — December 03, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">December 03, 2013</div>
@@ -2311,7 +2311,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="mullainathan-and-shafir-explore-cognitive-effects-scarcity/" class="news-card" aria-label="Mullainathan and Shafir Explore the Cognitive Effects of Scarcity â November 05, 2013">
+<a href="mullainathan-and-shafir-explore-cognitive-effects-scarcity/" class="news-card" aria-label="Mullainathan and Shafir Explore the Cognitive Effects of Scarcity — November 05, 2013">
 <div class="news-card-image"><img src="../images/live/mullainathan-shafir.jpg" alt="mullainathan-shafir.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">November 05, 2013</div>
@@ -2320,7 +2320,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-october-2013/" class="news-card" aria-label="RTC Progress Report: October 2013 â November 04, 2013">
+<a href="rtc-progress-report-october-2013/" class="news-card" aria-label="RTC Progress Report: October 2013 — November 04, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">November 04, 2013</div>
@@ -2329,7 +2329,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-text-data-conference-news/" class="news-card" aria-label="IQSS Text-as-Data Conference in the News â October 08, 2013">
+<a href="iqss-text-data-conference-news/" class="news-card" aria-label="IQSS Text-as-Data Conference in the News — October 08, 2013">
 <div class="news-card-image"><img src="../images/live/2013-10-8_spirling_hall_baggott.jpg" alt="2013-10-8_spirling_hall_baggott.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 08, 2013</div>
@@ -2338,7 +2338,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="consilience-progress-report-august-september-2013/" class="news-card" aria-label="Consilience Progress Report: August-September 2013 â October 01, 2013">
+<a href="consilience-progress-report-august-september-2013/" class="news-card" aria-label="Consilience Progress Report: August-September 2013 — October 01, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">October 01, 2013</div>
@@ -2347,7 +2347,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-september-2013/" class="news-card" aria-label="RTC Progress Report: September 2013 â October 01, 2013">
+<a href="rtc-progress-report-september-2013/" class="news-card" aria-label="RTC Progress Report: September 2013 — October 01, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">October 01, 2013</div>
@@ -2356,7 +2356,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="user-services-progress-report-july-and-august-2013/" class="news-card" aria-label="User Services Progress Report July and August 2013 â September 23, 2013">
+<a href="user-services-progress-report-july-and-august-2013/" class="news-card" aria-label="User Services Progress Report July and August 2013 — September 23, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 23, 2013</div>
@@ -2365,7 +2365,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-management-and-acquisition-july-august-2013/" class="news-card" aria-label="Data Management and Acquisition: July - August 2013 â September 20, 2013">
+<a href="data-management-and-acquisition-july-august-2013/" class="news-card" aria-label="Data Management and Acquisition: July - August 2013 — September 20, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 20, 2013</div>
@@ -2374,7 +2374,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="sa-progress-report-july-august-2013/" class="news-card" aria-label="SA Progress Report: July-August 2013 â September 20, 2013">
+<a href="sa-progress-report-july-august-2013/" class="news-card" aria-label="SA Progress Report: July-August 2013 — September 20, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 20, 2013</div>
@@ -2383,7 +2383,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="operations-progress-report-july-august-2013/" class="news-card" aria-label="Operations Progress Report July-August 2013 â September 17, 2013">
+<a href="operations-progress-report-july-august-2013/" class="news-card" aria-label="Operations Progress Report July-August 2013 — September 17, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 17, 2013</div>
@@ -2392,7 +2392,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rce-cloud-team-progress-report-julyaugust-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report July/August 2013 â September 16, 2013">
+<a href="rce-cloud-team-progress-report-julyaugust-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report July/August 2013 — September 16, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 16, 2013</div>
@@ -2401,7 +2401,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nasa-tournament-lab-progress-report-july-august-2013/" class="news-card" aria-label="NASA Tournament Lab Progress Report July-August 2013 â September 13, 2013">
+<a href="nasa-tournament-lab-progress-report-july-august-2013/" class="news-card" aria-label="NASA Tournament Lab Progress Report July-August 2013 — September 13, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 13, 2013</div>
@@ -2410,7 +2410,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nasa-tournament-lab-progress-report-june-2013/" class="news-card" aria-label="NASA Tournament Lab Progress Report June 2013 â September 13, 2013">
+<a href="nasa-tournament-lab-progress-report-june-2013/" class="news-card" aria-label="NASA Tournament Lab Progress Report June 2013 — September 13, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 13, 2013</div>
@@ -2419,7 +2419,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nasa-tournament-lab-iqss-launches-exploration-challenge/" class="news-card" aria-label="NASA Tournament Lab at IQSS launches Exploration Challenge â September 12, 2013">
+<a href="nasa-tournament-lab-iqss-launches-exploration-challenge/" class="news-card" aria-label="NASA Tournament Lab at IQSS launches Exploration Challenge — September 12, 2013">
 <div class="news-card-image"><img src="../images/live/ntl-logo_0_1.png" alt="ntl-logo.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 12, 2013</div>
@@ -2428,7 +2428,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-security-progress-report-july-august-2013/" class="news-card" aria-label="Data Security Progress Report July-August 2013 â September 11, 2013">
+<a href="data-security-progress-report-july-august-2013/" class="news-card" aria-label="Data Security Progress Report July-August 2013 — September 11, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 11, 2013</div>
@@ -2437,7 +2437,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="public-labs-progress-report-july-august-2013/" class="news-card" aria-label="Public Labs Progress Report: July-August 2013 â September 10, 2013">
+<a href="public-labs-progress-report-july-august-2013/" class="news-card" aria-label="Public Labs Progress Report: July-August 2013 — September 10, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 10, 2013</div>
@@ -2446,7 +2446,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-august-2013/" class="news-card" aria-label="RTC Progress Report: August 2013 â September 03, 2013">
+<a href="rtc-progress-report-august-2013/" class="news-card" aria-label="RTC Progress Report: August 2013 — September 03, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 03, 2013</div>
@@ -2455,7 +2455,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="david-lazer-reports-marathon-bombing-communication-study/" class="news-card" aria-label="David Lazer Reports on Marathon Bombing Communication Study â August 29, 2013">
+<a href="david-lazer-reports-marathon-bombing-communication-study/" class="news-card" aria-label="David Lazer Reports on Marathon Bombing Communication Study — August 29, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/david_lazer_1_02.jpg" alt="david_lazer" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 29, 2013</div>
@@ -2464,7 +2464,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-progress-report-july-august-2013/" class="news-card" aria-label="CGA Progress Report: July-August 2013 â August 21, 2013">
+<a href="cga-progress-report-july-august-2013/" class="news-card" aria-label="CGA Progress Report: July-August 2013 — August 21, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">August 21, 2013</div>
@@ -2473,7 +2473,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rwj-progress-report-aug-2013/" class="news-card" aria-label="RWJ Progress Report, Aug. 2013 â August 19, 2013">
+<a href="rwj-progress-report-aug-2013/" class="news-card" aria-label="RWJ Progress Report, Aug. 2013 — August 19, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">August 19, 2013</div>
@@ -2482,7 +2482,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="arthur-spirling-examines-development-modern-democracies/" class="news-card" aria-label="Arthur Spirling Examines the Development of Modern Democracies â August 15, 2013">
+<a href="arthur-spirling-examines-development-modern-democracies/" class="news-card" aria-label="Arthur Spirling Examines the Development of Modern Democracies — August 15, 2013">
 <div class="news-card-image"><img src="../images/live/screen_shot_2013-08-16_at_8.25.33_am.png" alt="screen_shot_2013-08-16_at_8.25.33_am.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 15, 2013</div>
@@ -2491,7 +2491,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="peter-bol-suzanne-blier-receive-neh-grant-award-worldmap-development/" class="news-card" aria-label="Peter Bol, Suzanne Blier Receive NEH Grant Award for WorldMap Development â August 09, 2013">
+<a href="peter-bol-suzanne-blier-receive-neh-grant-award-worldmap-development/" class="news-card" aria-label="Peter Bol, Suzanne Blier Receive NEH Grant Award for WorldMap Development — August 09, 2013">
 <div class="news-card-image"><img src="../images/live/screen_shot_2013-08-09_at_10.17.37_am.png" alt="screen_shot_2013-08-09_at_10.17.37_am.p" /></div>
 <div class="news-card-body">
 <div class="news-card-date">August 09, 2013</div>
@@ -2500,7 +2500,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="openscholar-team-progress-report-june-2013/" class="news-card" aria-label="OpenScholar Team Progress Report: June 2013 â August 08, 2013">
+<a href="openscholar-team-progress-report-june-2013/" class="news-card" aria-label="OpenScholar Team Progress Report: June 2013 — August 08, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">August 08, 2013</div>
@@ -2509,7 +2509,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-july-2013/" class="news-card" aria-label="RTC Progress Report: July 2013 â August 01, 2013">
+<a href="rtc-progress-report-july-2013/" class="news-card" aria-label="RTC Progress Report: July 2013 — August 01, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">August 01, 2013</div>
@@ -2518,7 +2518,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-progress-report-march-june-2013/" class="news-card" aria-label="CGA Progress Report: March - June 2013 â August 01, 2013">
+<a href="cga-progress-report-march-june-2013/" class="news-card" aria-label="CGA Progress Report: March - June 2013 — August 01, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">August 01, 2013</div>
@@ -2526,7 +2526,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-progress-report-june-2013/" class="news-card" aria-label="Dataverse Progress Report June 2013 â July 30, 2013">
+<a href="dataverse-progress-report-june-2013/" class="news-card" aria-label="Dataverse Progress Report June 2013 — July 30, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 30, 2013</div>
@@ -2535,7 +2535,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-management-and-acquisition-recent-report-june-2013/" class="news-card" aria-label="Data Management and Acquisition Recent Report June 2013 â July 29, 2013">
+<a href="data-management-and-acquisition-recent-report-june-2013/" class="news-card" aria-label="Data Management and Acquisition Recent Report June 2013 — July 29, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 29, 2013</div>
@@ -2544,7 +2544,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rce-cloud-team-progress-report-june-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report June 2013 â July 29, 2013">
+<a href="rce-cloud-team-progress-report-june-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report June 2013 — July 29, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 29, 2013</div>
@@ -2553,7 +2553,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-security-progress-report-june-2013/" class="news-card" aria-label="Data Security Progress Report June 2013 â July 29, 2013">
+<a href="data-security-progress-report-june-2013/" class="news-card" aria-label="Data Security Progress Report June 2013 — July 29, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 29, 2013</div>
@@ -2562,7 +2562,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="ntl-progress-report-june-2013/" class="news-card" aria-label="NTL PROGRESS REPORT JUNE 2013 â July 26, 2013">
+<a href="ntl-progress-report-june-2013/" class="news-card" aria-label="NTL PROGRESS REPORT JUNE 2013 — July 26, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 26, 2013</div>
@@ -2570,7 +2570,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="sa-progress-report-june-2013/" class="news-card" aria-label="SA Progress Report: June 2013 â July 26, 2013">
+<a href="sa-progress-report-june-2013/" class="news-card" aria-label="SA Progress Report: June 2013 — July 26, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 26, 2013</div>
@@ -2579,7 +2579,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="consilience-progress-report-june-2013/" class="news-card" aria-label="Consilience Progress Report: June 2013 â July 26, 2013">
+<a href="consilience-progress-report-june-2013/" class="news-card" aria-label="Consilience Progress Report: June 2013 — July 26, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 26, 2013</div>
@@ -2588,7 +2588,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="public-labs-progress-reportjune-2013/" class="news-card" aria-label="Public Labs Progress Report:June 2013 â July 26, 2013">
+<a href="public-labs-progress-reportjune-2013/" class="news-card" aria-label="Public Labs Progress Report:June 2013 — July 26, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 26, 2013</div>
@@ -2597,7 +2597,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="user-services-progress-report-june-2013/" class="news-card" aria-label="User Services Progress Report June 2013 â July 24, 2013">
+<a href="user-services-progress-report-june-2013/" class="news-card" aria-label="User Services Progress Report June 2013 — July 24, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 24, 2013</div>
@@ -2606,7 +2606,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="operations-progress-report-june-2013/" class="news-card" aria-label="Operations Progress Report June 2013 â July 23, 2013">
+<a href="operations-progress-report-june-2013/" class="news-card" aria-label="Operations Progress Report June 2013 — July 23, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 23, 2013</div>
@@ -2615,7 +2615,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="adam-glynn-konstantin-kashin-receive-2013-gosnell-prize/" class="news-card" aria-label="Adam Glynn, Konstantin Kashin receive 2013 Gosnell Prize â July 11, 2013">
+<a href="adam-glynn-konstantin-kashin-receive-2013-gosnell-prize/" class="news-card" aria-label="Adam Glynn, Konstantin Kashin receive 2013 Gosnell Prize — July 11, 2013">
 <div class="news-card-image"><img src="../images/live/glynn_kashin_1.jpg" alt="glynn_kashin_1.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 11, 2013</div>
@@ -2624,7 +2624,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="stephen-ansolabehere-takes-part-meeting-big-data-and-government/" class="news-card" aria-label="Stephen Ansolabehere Takes Part in Meeting on Big Data and Government â July 02, 2013">
+<a href="stephen-ansolabehere-takes-part-meeting-big-data-and-government/" class="news-card" aria-label="Stephen Ansolabehere Takes Part in Meeting on Big Data and Government — July 02, 2013">
 <div class="news-card-image"><img src="../images/live/ansolabehere_stephen_shouldersup_sm.jpg" alt="ansolabehere_stephen_shouldersup_sm.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 02, 2013</div>
@@ -2633,7 +2633,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="user-services-progress-report-may-2013/" class="news-card" aria-label="User Services Progress Report May 2013 â July 01, 2013">
+<a href="user-services-progress-report-may-2013/" class="news-card" aria-label="User Services Progress Report May 2013 — July 01, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 01, 2013</div>
@@ -2642,7 +2642,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-june-2013/" class="news-card" aria-label="RTC Progress Report: June 2013 â July 01, 2013">
+<a href="rtc-progress-report-june-2013/" class="news-card" aria-label="RTC Progress Report: June 2013 — July 01, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">July 01, 2013</div>
@@ -2651,7 +2651,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-management-and-acquisition-recent-reports-june-2013/" class="news-card" aria-label="Data Management and Acquisition Recent Reports June 2013 â June 30, 2013">
+<a href="data-management-and-acquisition-recent-reports-june-2013/" class="news-card" aria-label="Data Management and Acquisition Recent Reports June 2013 — June 30, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 30, 2013</div>
@@ -2660,7 +2660,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="sa-progress-report-may-2013/" class="news-card" aria-label="SA Progress Report: May 2013 â June 24, 2013">
+<a href="sa-progress-report-may-2013/" class="news-card" aria-label="SA Progress Report: May 2013 — June 24, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 24, 2013</div>
@@ -2669,7 +2669,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="operations-progress-report-march-april-2013/" class="news-card" aria-label="Operations Progress Report March-April 2013 â June 21, 2013">
+<a href="operations-progress-report-march-april-2013/" class="news-card" aria-label="Operations Progress Report March-April 2013 — June 21, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 21, 2013</div>
@@ -2678,7 +2678,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="operations-progress-report-may-2013/" class="news-card" aria-label="Operations Progress Report May 2013 â June 21, 2013">
+<a href="operations-progress-report-may-2013/" class="news-card" aria-label="Operations Progress Report May 2013 — June 21, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 21, 2013</div>
@@ -2687,7 +2687,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="ntl-progress-report-march-may-2013/" class="news-card" aria-label="NTL Progress Report March - May 2013 â June 20, 2013">
+<a href="ntl-progress-report-march-may-2013/" class="news-card" aria-label="NTL Progress Report March - May 2013 — June 20, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 20, 2013</div>
@@ -2695,7 +2695,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="zelig-progress-report-june-2013/" class="news-card" aria-label="Zelig Progress Report: June 2013 â June 20, 2013">
+<a href="zelig-progress-report-june-2013/" class="news-card" aria-label="Zelig Progress Report: June 2013 — June 20, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 20, 2013</div>
@@ -2704,7 +2704,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="public-labs-progress-report-march-may-2013/" class="news-card" aria-label="Public Labs Progress Report: March-May 2013 â June 19, 2013">
+<a href="public-labs-progress-report-march-may-2013/" class="news-card" aria-label="Public Labs Progress Report: March-May 2013 — June 19, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 19, 2013</div>
@@ -2713,7 +2713,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-security-progress-report-may-2013/" class="news-card" aria-label="Data Security Progress Report May 2013 â June 19, 2013">
+<a href="data-security-progress-report-may-2013/" class="news-card" aria-label="Data Security Progress Report May 2013 — June 19, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 19, 2013</div>
@@ -2722,7 +2722,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="data-security-progress-report-march-april-2013/" class="news-card" aria-label="Data Security Progress Report March-April 2013 â June 19, 2013">
+<a href="data-security-progress-report-march-april-2013/" class="news-card" aria-label="Data Security Progress Report March-April 2013 — June 19, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 19, 2013</div>
@@ -2731,7 +2731,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rce-cloud-team-progress-report-may-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report May 2013 â June 19, 2013">
+<a href="rce-cloud-team-progress-report-may-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report May 2013 — June 19, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 19, 2013</div>
@@ -2739,7 +2739,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="user-services-progress-report-march-and-april-2013/" class="news-card" aria-label="User Services Progress Report for March and April 2013 â June 14, 2013">
+<a href="user-services-progress-report-march-and-april-2013/" class="news-card" aria-label="User Services Progress Report for March and April 2013 — June 14, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 14, 2013</div>
@@ -2748,7 +2748,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rce-cloud-team-progress-report-marchapril-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report March/April 2013 â June 13, 2013">
+<a href="rce-cloud-team-progress-report-marchapril-2013/" class="news-card" aria-label="RCE Cloud Team: Progress Report March/April 2013 — June 13, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 13, 2013</div>
@@ -2757,7 +2757,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-may-2013/" class="news-card" aria-label="RTC Progress Report: May 2013 â June 07, 2013">
+<a href="rtc-progress-report-may-2013/" class="news-card" aria-label="RTC Progress Report: May 2013 — June 07, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">June 07, 2013</div>
@@ -2766,7 +2766,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="merce-crosas-and-collaborators-write-data-citation-manifesto/" class="news-card" aria-label="Mercè Crosas and Collaborators Write Data Citation Manifesto â May 14, 2013">
+<a href="merce-crosas-and-collaborators-write-data-citation-manifesto/" class="news-card" aria-label="Mercè Crosas and Collaborators Write Data Citation Manifesto — May 14, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/merce_crosas.jpg" alt="merce_crosas" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 14, 2013</div>
@@ -2775,7 +2775,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-april-2013/" class="news-card" aria-label="RTC Progress Report: April 2013 â May 09, 2013">
+<a href="rtc-progress-report-april-2013/" class="news-card" aria-label="RTC Progress Report: April 2013 — May 09, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">May 09, 2013</div>
@@ -2784,7 +2784,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="dataverse-network-opens-its-doors/" class="news-card" aria-label="Dataverse Network Opens Its Doors â April 30, 2013">
+<a href="dataverse-network-opens-its-doors/" class="news-card" aria-label="Dataverse Network Opens Its Doors — April 30, 2013">
 <div class="news-card-image"><img src="../images/live/dvn_2.png" alt="dvn.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 30, 2013</div>
@@ -2793,7 +2793,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-march-2013/" class="news-card" aria-label="RTC Progress Report: March 2013 â April 09, 2013">
+<a href="rtc-progress-report-march-2013/" class="news-card" aria-label="RTC Progress Report: March 2013 — April 09, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">April 09, 2013</div>
@@ -2802,7 +2802,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="david-lazer-seeks-volunteers-hurricane-sandy-study/" class="news-card" aria-label="David Lazer Seeks Volunteers for Hurricane Sandy Study â April 03, 2013">
+<a href="david-lazer-seeks-volunteers-hurricane-sandy-study/" class="news-card" aria-label="David Lazer Seeks Volunteers for Hurricane Sandy Study — April 03, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/david_lazer_1.jpg" alt="david_lazer" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 03, 2013</div>
@@ -2811,7 +2811,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="top-colleges-overlook-low-income-achievers-says-christopher-avery/" class="news-card" aria-label="Top Colleges Overlook Low-Income Achievers, says Christopher Avery â March 21, 2013">
+<a href="top-colleges-overlook-low-income-achievers-says-christopher-avery/" class="news-card" aria-label="Top Colleges Overlook Low-Income Achievers, says Christopher Avery — March 21, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/chris_avery_1_01.jpg" alt="chris_avery" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 21, 2013</div>
@@ -2820,7 +2820,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rwj-progress-report-feb-2013/" class="news-card" aria-label="RWJ Progress Report, Feb. 2013 â March 07, 2013">
+<a href="rwj-progress-report-feb-2013/" class="news-card" aria-label="RWJ Progress Report, Feb. 2013 — March 07, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">March 07, 2013</div>
@@ -2829,7 +2829,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-february-2013/" class="news-card" aria-label="RTC Progress Report: February 2013 â March 07, 2013">
+<a href="rtc-progress-report-february-2013/" class="news-card" aria-label="RTC Progress Report: February 2013 — March 07, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">March 07, 2013</div>
@@ -2838,7 +2838,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="daniel-gilbert-considers-his-mothers-formula-happiness/" class="news-card" aria-label="Daniel Gilbert Considers His Mother's Formula for Happiness â February 21, 2013">
+<a href="daniel-gilbert-considers-his-mothers-formula-happiness/" class="news-card" aria-label="Daniel Gilbert Considers His Mother's Formula for Happiness — February 21, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/gilbert_1_01.jpg" alt="gilbert" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 21, 2013</div>
@@ -2847,7 +2847,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="ferdinand-alimadhi-receives-2013-deans-distinction/" class="news-card" aria-label="Ferdinand Alimadhi Receives 2013 Dean's Distinction â February 20, 2013">
+<a href="ferdinand-alimadhi-receives-2013-deans-distinction/" class="news-card" aria-label="Ferdinand Alimadhi Receives 2013 Dean's Distinction — February 20, 2013">
 <div class="news-card-image"><img src="../images/live/ferdinand_alimadhi-6_0.jpg" alt="Ferdinand Alimadhi" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 20, 2013</div>
@@ -2856,7 +2856,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="jennifer-hochschild-discusses-transformation-race-america-faculty-author-series/" class="news-card" aria-label="Jennifer Hochschild Discusses the Transformation of Race in America in Faculty Author Series â February 15, 2013">
+<a href="jennifer-hochschild-discusses-transformation-race-america-faculty-author-series/" class="news-card" aria-label="Jennifer Hochschild Discusses the Transformation of Race in America in Faculty Author Series — February 15, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/jennifer_hochschild.jpg" alt="jennifer_hochschild" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 15, 2013</div>
@@ -2865,7 +2865,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="karim-lakhani-explores-crowdsourcing-research-solutions-joint-study/" class="news-card" aria-label="Karim Lakhani Explores Crowdsourcing Research Solutions in Joint Study â February 13, 2013">
+<a href="karim-lakhani-explores-crowdsourcing-research-solutions-joint-study/" class="news-card" aria-label="Karim Lakhani Explores Crowdsourcing Research Solutions in Joint Study — February 13, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/karim_lakhani.jpg" alt="karim_lakhani" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 13, 2013</div>
@@ -2874,7 +2874,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="affiliate-latanya-sweeney-examines-racial-bias-online-ads/" class="news-card" aria-label="Affiliate Latanya Sweeney Examines Racial Bias in Online Ads â February 08, 2013">
+<a href="affiliate-latanya-sweeney-examines-racial-bias-online-ads/" class="news-card" aria-label="Affiliate Latanya Sweeney Examines Racial Bias in Online Ads — February 08, 2013">
 <div class="news-card-image"><img src="../images/live/sweeney6crop.jpg" alt="sweeney6crop.jpg" /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 08, 2013</div>
@@ -2883,7 +2883,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-december-2012-january-2013/" class="news-card" aria-label="RTC Progress Report: December 2012 - January 2013 â February 07, 2013">
+<a href="rtc-progress-report-december-2012-january-2013/" class="news-card" aria-label="RTC Progress Report: December 2012 - January 2013 — February 07, 2013">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">February 07, 2013</div>
@@ -2892,7 +2892,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="director-gary-king-discusses-future-social-security/" class="news-card" aria-label="Director Gary King Discusses the Future of Social Security â January 09, 2013">
+<a href="director-gary-king-discusses-future-social-security/" class="news-card" aria-label="Director Gary King Discusses the Future of Social Security — January 09, 2013">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/ferdinand_1_01.jpg" alt="gary_king" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 09, 2013</div>
@@ -2901,7 +2901,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="nasa-tournament-lab-iqss-launching-iss-challenge/" class="news-card" aria-label="NASA Tournament Lab at IQSS Launching ISS Challenge â January 08, 2013">
+<a href="nasa-tournament-lab-iqss-launching-iss-challenge/" class="news-card" aria-label="NASA Tournament Lab at IQSS Launching ISS Challenge — January 08, 2013">
 <div class="news-card-image"><img src="../images/live/ntl-logo_0.png" alt="ntl-logo.png" /></div>
 <div class="news-card-body">
 <div class="news-card-date">January 08, 2013</div>
@@ -2910,7 +2910,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="cga-supports-hhi-january-workshop/" class="news-card" aria-label="CGA Supports HHI January Workshop â December 11, 2012">
+<a href="cga-supports-hhi-january-workshop/" class="news-card" aria-label="CGA Supports HHI January Workshop — December 11, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/remappinghealthimage.jpg" alt="remappinghealthimage" /></div>
 <div class="news-card-body">
 <div class="news-card-date">December 11, 2012</div>
@@ -2919,7 +2919,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="rtc-progress-report-november-2012/" class="news-card" aria-label="RTC Progress Report: November 2012 â December 07, 2012">
+<a href="rtc-progress-report-november-2012/" class="news-card" aria-label="RTC Progress Report: November 2012 — December 07, 2012">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">December 07, 2012</div>
@@ -2928,7 +2928,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="openscholar-team-progress-report-nov-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Nov 2012 â November 01, 2012">
+<a href="openscholar-team-progress-report-nov-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Nov 2012 — November 01, 2012">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">November 01, 2012</div>
@@ -2937,7 +2937,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="esri-maps-electorate-use-harvard-election-data-archive/" class="news-card" aria-label="ESRI Maps of the Electorate Use Harvard Election Data Archive â October 31, 2012">
+<a href="esri-maps-electorate-use-harvard-election-data-archive/" class="news-card" aria-label="ESRI Maps of the Electorate Use Harvard Election Data Archive — October 31, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/esri_ii.png" alt="esri_ii" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 31, 2012</div>
@@ -2946,7 +2946,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="al-roth-receives-nobel-prize-in-economics/" class="news-card" aria-label="Al Roth Receives Nobel Prize in Economics â October 16, 2012">
+<a href="al-roth-receives-nobel-prize-in-economics/" class="news-card" aria-label="Al Roth Receives Nobel Prize in Economics — October 16, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/roth_postcard_01.jpg" alt="roth_postcard" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 16, 2012</div>
@@ -2955,7 +2955,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="collaborative-project-centralizes-dataverse-platform/" class="news-card" aria-label="Collaborative Project Centralizes Dataverse Platform â October 03, 2012">
+<a href="collaborative-project-centralizes-dataverse-platform/" class="news-card" aria-label="Collaborative Project Centralizes Dataverse Platform — October 03, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/capture_3.png" alt="capture_3" /></div>
 <div class="news-card-body">
 <div class="news-card-date">October 03, 2012</div>
@@ -2964,7 +2964,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="openscholar-team-progress-report-oct-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Oct 2012 â October 01, 2012">
+<a href="openscholar-team-progress-report-oct-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Oct 2012 — October 01, 2012">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">October 01, 2012</div>
@@ -2973,7 +2973,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="free-workshops-statistical-computing/" class="news-card" aria-label="Free Workshops on Statistical Computing â September 27, 2012">
+<a href="free-workshops-statistical-computing/" class="news-card" aria-label="Free Workshops on Statistical Computing — September 27, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/20120413145142_iqss_website_photo-1401.jpg" alt="iqss_website_photo-1401" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 27, 2012</div>
@@ -2982,7 +2982,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="la-times-features-viridiana-rios-study-drug-violence-mexico/" class="news-card" aria-label="LA Times Features Viridiana Rios' Study of Drug Violence in Mexico â September 14, 2012">
+<a href="la-times-features-viridiana-rios-study-drug-violence-mexico/" class="news-card" aria-label="LA Times Features Viridiana Rios' Study of Drug Violence in Mexico — September 14, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/capture_1.png" alt="capture_1" /></div>
 <div class="news-card-body">
 <div class="news-card-date">September 14, 2012</div>
@@ -2991,7 +2991,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="openscholar-team-progress-report-sep-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Sep 2012 â September 01, 2012">
+<a href="openscholar-team-progress-report-sep-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Sep 2012 — September 01, 2012">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">September 01, 2012</div>
@@ -3000,7 +3000,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="openscholar-team-progress-report-aug-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Aug 2012 â August 01, 2012">
+<a href="openscholar-team-progress-report-aug-2012/" class="news-card" aria-label="OpenScholar Team Progress Report: Aug 2012 — August 01, 2012">
 <div class="news-card-image news-card-image--icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
 <div class="news-card-body">
 <div class="news-card-date">August 01, 2012</div>
@@ -3009,7 +3009,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="iqss-and-pkp-develop-data-sharing-system-journals/" class="news-card" aria-label="IQSS and PKP to Develop Data Sharing System for Journals â July 26, 2012">
+<a href="iqss-and-pkp-develop-data-sharing-system-journals/" class="news-card" aria-label="IQSS and PKP to Develop Data Sharing System for Journals — July 26, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/sloan_sloan_sloan.png" alt="sloan_sloan_sloan" /></div>
 <div class="news-card-body">
 <div class="news-card-date">July 26, 2012</div>
@@ -3018,7 +3018,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="ansolabehere-guest-editor-daedalus-strategies-us-energy-policy/" class="news-card" aria-label="Ansolabehere Guest Editor of Daedalus: Strategies for U.S. Energy Policy â May 03, 2012">
+<a href="ansolabehere-guest-editor-daedalus-strategies-us-energy-policy/" class="news-card" aria-label="Ansolabehere Guest Editor of Daedalus: Strategies for U.S. Energy Policy — May 03, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/daed.2012.141.issue-2.cover_.jpg" alt="daed.2012.141.issue-2.cover_" /></div>
 <div class="news-card-body">
 <div class="news-card-date">May 03, 2012</div>
@@ -3027,7 +3027,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="arthur-spirling-receives-excellence-mentoring-award/" class="news-card" aria-label="Arthur Spirling Receives Excellence in Mentoring Award â April 17, 2012">
+<a href="arthur-spirling-receives-excellence-mentoring-award/" class="news-card" aria-label="Arthur Spirling Receives Excellence in Mentoring Award — April 17, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/arthurspirling_300.jpg" alt="arthurspirling_300" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 17, 2012</div>
@@ -3036,7 +3036,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="new-iqss-web-site-launched/" class="news-card" aria-label="New IQSS Web Site Launched! â April 12, 2012">
+<a href="new-iqss-web-site-launched/" class="news-card" aria-label="New IQSS Web Site Launched! — April 12, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/20120321145116_iqss_web_site_photographs-1739.jpg" alt="20120321145116_iqss_web_site_photographs-1739" /></div>
 <div class="news-card-body">
 <div class="news-card-date">April 12, 2012</div>
@@ -3045,7 +3045,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="march-24-frontiers-analysis-casual-mechanisms/" class="news-card" aria-label="March 24: Frontiers in the Analysis of Casual Mechanisms â March 09, 2012">
+<a href="march-24-frontiers-analysis-casual-mechanisms/" class="news-card" aria-label="March 24: Frontiers in the Analysis of Casual Mechanisms — March 09, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/untitled.png" alt="untitled" /></div>
 <div class="news-card-body">
 <div class="news-card-date">March 09, 2012</div>
@@ -3054,7 +3054,7 @@ article_count: 340
 </div>
 </a>
 
-<a href="qualitative-social-science-harvard-knowledge-production-and-community/" class="news-card" aria-label="Qualitative Social Science @ Harvard: Knowledge Production and Community â February 28, 2012">
+<a href="qualitative-social-science-harvard-knowledge-production-and-community/" class="news-card" aria-label="Qualitative Social Science @ Harvard: Knowledge Production and Community — February 28, 2012">
 <div class="news-card-image"><img src="../images/live/harvard-iqss/files/huqualhomeimage.jpg" alt="huqualhomeimage." /></div>
 <div class="news-card-body">
 <div class="news-card-date">February 28, 2012</div>

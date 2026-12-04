@@ -1,13 +1,18 @@
 ---
 date: '2026-05-26 13:38:22'
+lastmod: 2026-12-04
 draft: false
 layout: single-iqss
 section: data-science
 source_url: https://www.iq.harvard.edu/data-science-services/contact-us
-title: Contact Us
+# Brought up to date with live, 2026-12-04 (Liz): live retitled this page
+# "Request help" and replaced the email instructions with the DSS help form,
+# embedded from dss-help-form.pages.dev. The copy this replaces is in
+# iqss-archive/dss-request-help-embed-2026-12-04.
+title: Request help
 ---
 
-<main aria-label="Contact Us" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">
+<main aria-label="Request help" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">
 <div class="layout-content">
 <div>
 <div class="hidden" data-drupal-messages-fallback=""></div>
@@ -15,17 +20,16 @@ title: Contact Us
 <div class="hwp-page-title hwp-bg-light-base">
 <div class="hwp-container hwp-container-px hwp-py-32">
 <h1 class="text-large" id="page-title">
-<span>Contact Us</span>
+<span>Request help</span>
 </h1>
 </div>
 </div>
-<div class="hwp-container hwp-w-full hwp-py-32 lg:hwp-py-64 hwp-container-px lg:hwp-flex lg:hwp-gap-24">
-<div class="lg:hwp-flex-initial lg:hwp-w-[19.375rem] hwp-pb-32 hwp-shrink-0">
-
+<div class="hwp-container hwp-w-full hwp-py-32 lg:hwp-py-48">
+<div class="hwp-flex hwp-flex-col hwp-flex-1 hwp-overflow-hidden">
+<div class="hwp-additional-content">
+<div class="hwp-embed__inner">
+<iframe src="https://dss-help-form.pages.dev/" title="Request help from Data Science Services" width="100%" height="1100" style="border:0"></iframe>
 </div>
-<div class="hwp-flex hwp-flex-col hwp-flex-1 hwp-overflow-hidden hwp-content--narrow">
-<div class="hwp-mb-16 hwp-container-px">
-<div class="hwp-text-block field field--name-field-hwp-body field--type-text-long field--label-hidden"><p>	Please use the following email address to submit your help request:</p><p> <a href="mailto:researchconsulting_support@help.hmdc.harvard.edu">researchconsulting_support@help.hmdc.harvard.edu</a></p><p>	Please provide the following information in the email:</p><p>	1) Your full name.</p><p>	2) Your role (e.g., graduate student, professor, postdoc, etc.).</p><p>	3) Your affiliation (e.g., Psychology dept., Medical school, MIT Sloan, etc.).</p><p>	4) A short description of the issue you would like help with.</p><p>	5) (optional): any data and/or code relevant to the request (preferably as a zipped folder).</p></div>
 </div>
 </div>
 </div>

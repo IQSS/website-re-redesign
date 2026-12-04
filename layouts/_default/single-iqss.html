@@ -132,6 +132,15 @@
     margin-bottom: 20px;
 }
 
+/* ...except the one sitting on the orange title band. The rule just above
+   carries the same weight as the white one further up and comes after it, so
+   these pages were drawing their title in orange on an orange gradient --
+   the same colour, so the heading was invisible (noticed 2026-12-04). */
+.original-iqss-content .hwp-page-title h1,
+.original-iqss-content .hwp-page-title .text-large {
+    color: #fff;
+}
+
 .original-iqss-content h2 {
     color: #333;
     font-size: 28px;

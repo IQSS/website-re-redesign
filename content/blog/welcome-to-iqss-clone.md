@@ -6,6 +6,11 @@ tags: ["announcement", "archive", "iqss"]
 categories: ["updates"]
 author: "IQSS Archive Team"
 description: "Introducing the comprehensive IQSS website archive with interactive features"
+# Retired 2026-12-04 (Liz): invented copy with no counterpart on live.
+# Copy in iqss-archive/2026-12-04-invented-pages.
+build:
+  render: never
+  list: never
 ---
 
 # Welcome to the IQSS Archive

@@ -1,11 +1,11 @@
 ---
 title: "Funding"
 date: 2026-05-28
-lastmod: 2026-11-23
+lastmod: 2026-12-04
 draft: false
 layout: "resource-page"
-hero_image: "images/live/harvard-iqss/files/funding.8.jpg"
-hero_image_alt: "poster session"
+hero_image: "images/Funding%20hero.jpg"
+hero_image_alt: "person working at a computer in the IQSS main office"
 source_url: https://www.iq.harvard.edu/funding
 ---
 

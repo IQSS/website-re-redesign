@@ -48,6 +48,51 @@
     text-align: center;
 }
 .res-card p { font-size: 14px; color: #555; line-height: 1.55; }
+/* A card whose copy carries its own links (Liz, 2026-12-08): the title link's
+   ::after covers the card so the whole card still clicks through, and the
+   copy's links sit above that cover so each stays clickable on its own. */
+.res-card--links { position: relative; }
+.res-card--links:hover,
+.res-card--links:focus-within { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.26); }
+.res-card__link { color: inherit; text-decoration: none; }
+.res-card__link::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
+.res-card__link:focus-visible { outline: none; }
+.res-card__link:focus-visible::after { outline: 3px solid var(--orange-brand); outline-offset: 2px; }
+.res-card--links p a {
+    position: relative;
+    z-index: 1;
+    color: var(--accent-dark-vibrant);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.res-card--links p a:hover,
+.res-card--links p a:focus-visible { color: var(--orange-brand); }
+/* The See More card (Liz, 2026-12-08): no icon, its title and a navy button
+   centred in the card, which stretches to the height of its neighbours. */
+.res-card--more {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    text-align: center;
+}
+.res-card--more:hover { transform: none; box-shadow: 0 2px 10px rgba(0,0,0,0.18); }
+.res-card--more h3 { font-size: 20px; line-height: 1.35; margin: 0; }
+.res-card--more .res-icon { margin: 0 auto; }
+.res-more-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 6px;
+    background: var(--accent-dark-vibrant);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color .15s ease, transform .15s ease;
+}
+.res-more-btn:hover,
+.res-more-btn:focus-visible { background: var(--orange-brand); color: #fff; transform: translateY(-2px); }
 
 /* ── Upcoming Events ──────────────────────────────────────────────────
    Two columns of tiles; collapses to single-column bands on small screens. */
@@ -150,6 +195,11 @@
     gap: 25px;
 }
 .home-grid-sm { gap: 20px; }
+/* Research Resources: four cards in one row on wide screens (Liz, 2026-12-08);
+   below 1025px the usual home-grid steps (two, then one) apply. */
+@media (min-width: 1025px) {
+    .res-grid { grid-template-columns: repeat(4, 1fr); }
+}
 
 /* The three Latest News cards carry the same image treatment as the newsfeed
    at /news/ (Liz, 2026-12-03): a 3:2 white frame, photographs cropped to fill
@@ -371,32 +421,35 @@
 <div class="home-section res-band" style="background:#1a3a5c;">
     <div class="container">
         <h2 class="home-h2" style="font-weight:400;color:#fff;margin-bottom:30px;">Research Resources</h2>
-        <div class="home-grid home-grid-sm">
-            <a class="res-card" href="{{ "research-resources/research-computing/" | relURL }}">
-                <div class="res-icon"><img style="--w:391.08%;--h:219.38%;--l:-145.54%;--t:-62.08%" src="{{ "images/live/2025-08/research-computing%202.png" | absURL }}" alt="research-computing" /></div>
-                <h3>Research Computing</h3>
-                <p>The Research Computing Environment (RCE) offers you a centralized place in which to store your data and run your analysis on your own or in collaboration with other researchers.</p>
-            </a>
-            <a class="res-card" href="{{ "research-resources/data-science-services/" | relURL }}">
-                <div class="res-icon"><img style="--w:397.19%;--h:222.81%;--l:-148.59%;--t:-60.92%" src="{{ "images/live/2025-08/dss.png" | absURL }}" alt="data science services icon" /></div>
-                <h3>Data Science Services</h3>
-                <p>Our team of PhD data science specialists provides research support to the Harvard community, offering both consultation and collaboration services for researchers.</p>
+        <div class="home-grid home-grid-sm res-grid">
+            {{/* Cards chosen by Liz, 2026-12-08: Dataverse (copy from Liz;
+                 the link is the one the Programs & Products menu uses), Training &
+                 Workshops, Research Consultation & Support (the DSS card under
+                 a new title), and a See More card for everything else. The
+                 earlier Research Computing, Computer Labs and Sponsored Research
+                 cards are in git history. */}}
+            <a class="res-card" href="{{ "research-technology/#dataverse" | relURL }}">
+                <div class="res-icon"><img style="--w:235.37%;--h:132.04%;--l:-67.69%;--t:-16.02%" src="{{ "images/live/2025-08/sponsored-research-icon%201.png" | absURL }}" alt="" /></div>
+                <h3>Dataverse</h3>
+                <p>Dataverse is a repository platform that enables researchers to preserve, cite, and share research data.</p>
             </a>
             <a class="res-card" href="{{ "research-resources/training-workshops/" | relURL }}">
                 <div class="res-icon"><img style="--w:379.40%;--h:212.84%;--l:-139.24%;--t:-56.42%" src="{{ "images/live/2025-08/workshops%201.png" | absURL }}" alt="workshops" /></div>
                 <h3>Training &amp; Workshops</h3>
                 <p>We offer specialized instruction to develop your software skills and broadening your knowledge on social science-related topics.</p>
             </a>
-            <a class="res-card" href="{{ "research-resources/computer-labs/" | relURL }}">
-                <div class="res-icon"><img style="--w:363.14%;--h:203.71%;--l:-130.69%;--t:-49.64%" src="{{ "images/live/2025-08/computer-labs-icon%201.png" | absURL }}" alt="computer icon" /></div>
-                <h3>IQSS Computer Labs</h3>
-                <p>The Labs offer access to workstations with a full array of statistical, GIS, and other commonly-used desktop applications.</p>
-            </a>
-            <a class="res-card" href="{{ "research-resources/sponsored-research-services/" | relURL }}">
-                <div class="res-icon"><img style="--w:235.37%;--h:132.04%;--l:-67.69%;--t:-16.02%" src="{{ "images/live/2025-08/sponsored-research-icon%201.png" | absURL }}" alt="sponsored-research" /></div>
-                <h3>Sponsored Research Services</h3>
-                <p>We're dedicated to supporting social scientists' research by providing exceptional services throughout the lifecycle of a sponsored project.</p>
-            </a>
+            {{/* Not a whole-card <a>: its copy holds links of its own, and links
+                 can't nest. The title link stretches over the card instead. */}}
+            <div class="res-card res-card--links">
+                <div class="res-icon"><img style="--w:397.19%;--h:222.81%;--l:-148.59%;--t:-60.92%" src="{{ "images/live/2025-08/dss.png" | absURL }}" alt="data science services icon" /></div>
+                <h3><a class="res-card__link" href="{{ "research-resources/" | relURL }}">Research Consultation &amp; Support Services</a></h3>
+                <p>Programs including <a href="{{ "research-resources/data-science-services/" | relURL }}">Data Science Services</a>, <a href="{{ "research-resources/rapidpeer/" | relURL }}">rapidPeer</a>, and <a href="{{ "research-resources/ecee/" | relURL }}">ECEE</a> offer services tailored to your research projects.</p>
+            </div>
+            <div class="res-card res-card--more">
+                <div class="res-icon"><img style="--w:391.08%;--h:219.38%;--l:-145.54%;--t:-62.08%" src="{{ "images/live/2025-08/research-computing%202.png" | absURL }}" alt="" /></div>
+                <h3>Sponsored Research, Research Computing, and More</h3>
+                <a class="res-more-btn" href="{{ "research-resources/" | relURL }}" aria-label="See more research resources">See More <span aria-hidden="true">→</span></a>
+            </div>
         </div>
     </div>
 </div>

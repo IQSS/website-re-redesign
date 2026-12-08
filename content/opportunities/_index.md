@@ -1,6 +1,6 @@
 ---
 date: 2026-05-26
-lastmod: 2026-11-23
+lastmod: 2026-12-08
 description: Opportunities at Harvard IQSS
 draft: false
 title: Job Opportunities
@@ -13,9 +13,9 @@ source_url: https://www.iq.harvard.edu/job-opportunities
 
 <p>Interested in a <em><strong>staff position</strong></em>? Search for "IQSS" in <a href="https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25240&amp;siteid=5341#home">Harvard Careers</a> for our job postings.</p>
 
-{{< opening href="https://careers.harvard.edu/job/opendp-director-of-operations-and-community-engagement-in-allston-ma-united-states-jid-1975" >}}Director of Operations and Community Engagement, OpenDP{{< /opening >}}
+{{< opening href="https://careers.harvard.edu/job/opendp-director-of-operations-and-community-engagement-in-allston-ma-united-states-jid-1975" hide="true" >}}Director of Operations and Community Engagement, OpenDP{{< /opening >}}
 
-{{< no-openings hide="true" >}}Check back later for future staff opportunities.{{< /no-openings >}}
+{{< no-openings >}}Check back later for future staff opportunities.{{< /no-openings >}}
 
 <h2>Academic openings</h2>
 

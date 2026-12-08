@@ -8,10 +8,14 @@ layout: "resource-page"
 source_url: https://www.iq.harvard.edu/connect-with-us
 url: /connect-with-us/
 # Short address (Liz, 2026-12-04); the file stays in content/contact/.
-# Both old addresses redirect here.
+# The old addresses redirect here.
 aliases:
+  - /contact/
   - /contact/connect_with_us/
   - /contact/contact/
+# Breadcrumb: Home > About > Connect with Us, as in the menu. The Contacts
+# section index (/contact/) is retired and redirects here.
+back_to: /about
 # Liz's photo of the Quantina (2026-12-04). The previous banner,
 # images/live/harvard-iqss/files/discussion-3.jpg, stays in the repo; the
 # raw May scrape of this page is in iqss-archive/2026-12-04-connect-with-us.

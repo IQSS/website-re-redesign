@@ -1,6 +1,7 @@
 ---
 title: "Our Impact"
 date: 2026-05-28
+lastmod: 2026-12-08
 draft: false
 layout: "resource-page"
 # Liz's photo through the CGIS skylight (2026-12-04), under the name she
@@ -222,9 +223,9 @@ These are examples of how IQSS drives tangible change in the world.
 
 <img src="../images/impact-team.jpg" alt="IQSS team members" style="width:200px;float:right;margin:0 0 15px 20px;border-radius:8px;" />
 
-IQSS is comprised of faculty and students representing nearly every school within Harvard, plus visiting scholars, fellows, and postdocs from institutions across the globe. These scholars are supported by a staff of more than 50 dedicated IT professionals, administrators, and support personnel.
+IQSS is a University-wide research institute with a footprint in every Harvard school and numerous constituent projects, programs, centers, services, products, and collaborations, along with activities in more than 100 countries. The Institute is supported by dozens of funding sources, including visionary philanthropists, foundations, funding agencies, corporations, multiple Harvard units, and others.
 
-Our philosophy: the more information we share, the better the social science research and the more likely it is that we will be able to fix some of the world's most complex social problems.
+Critical to our mission is our core team of staff who keep the Institute running, and our extended team of staff in our programs, initiatives, and other units. Beyond that are our academic appointments — faculty, fellows, and researchers whose primary research home is IQSS — and our hundreds of affiliates who contribute to our intellectual life.
 
 <div class="gift-band">
 <img class="gift-band__photo" src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />

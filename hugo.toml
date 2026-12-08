@@ -296,53 +296,55 @@ summaryLength = 40
   [menu.main.params]
     anchor = "op-leadership"
 
-[[menu.main]]
-  parent = "people"
-  name = "Faculty"
-  url = "/our-people/"
-  weight = 52
-  [menu.main.params]
-    anchor = "faculty"
+# The Browse People tab links below are out of the menu (Liz, 2026-12-08);
+# only IQSS Directory and Leadership stay. Uncomment an entry to restore it.
+# [[menu.main]]
+#   parent = "people"
+#   name = "Faculty"
+#   url = "/our-people/"
+#   weight = 52
+#   [menu.main.params]
+#     anchor = "faculty"
 
-[[menu.main]]
-  parent = "people"
-  name = "Undergraduate Students"
-  url = "/our-people/"
-  weight = 53
-  [menu.main.params]
-    anchor = "undergraduate-students"
+# [[menu.main]]
+#   parent = "people"
+#   name = "Undergraduate Students"
+#   url = "/our-people/"
+#   weight = 53
+#   [menu.main.params]
+#     anchor = "undergraduate-students"
 
-[[menu.main]]
-  parent = "people"
-  name = "Graduate Students"
-  url = "/our-people/"
-  weight = 54
-  [menu.main.params]
-    anchor = "graduate-students"
+# [[menu.main]]
+#   parent = "people"
+#   name = "Graduate Students"
+#   url = "/our-people/"
+#   weight = 54
+#   [menu.main.params]
+#     anchor = "graduate-students"
 
-[[menu.main]]
-  parent = "people"
-  name = "Visitors & Affiliates"
-  url = "/our-people/"
-  weight = 55
-  [menu.main.params]
-    anchor = "visitors-affiliates"
+# [[menu.main]]
+#   parent = "people"
+#   name = "Visitors & Affiliates"
+#   url = "/our-people/"
+#   weight = 55
+#   [menu.main.params]
+#     anchor = "visitors-affiliates"
 
-[[menu.main]]
-  parent = "people"
-  name = "Staff"
-  url = "/our-people/"
-  weight = 56
-  [menu.main.params]
-    anchor = "staff"
+# [[menu.main]]
+#   parent = "people"
+#   name = "Staff"
+#   url = "/our-people/"
+#   weight = 56
+#   [menu.main.params]
+#     anchor = "staff"
 
-[[menu.main]]
-  parent = "people"
-  name = "Alumni"
-  url = "/our-people/"
-  weight = 57
-  [menu.main.params]
-    anchor = "alumni"
+# [[menu.main]]
+#   parent = "people"
+#   name = "Alumni"
+#   url = "/our-people/"
+#   weight = 57
+#   [menu.main.params]
+#     anchor = "alumni"
 
 # ── AI for Social Science (leadership priority, no children) ──
 # Out of the menu for now (Liz, 2026-12-03). The page stays published but

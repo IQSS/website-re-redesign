@@ -68,9 +68,9 @@ IQSS supports the research efforts of its affiliated faculty, graduate students 
 <div class="gift-band__veil">
 <div class="gift-band__content">
 <div class="gift-band__text">
-<h2>Make a Gift</h2>
+<h2><a href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer">Make a Gift<span class="sr-only"> (opens in new tab)</span></a></h2>
 <p>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.</p>
-<p><a href="../misc/support_us/" class="cta-button">Learn how <span aria-hidden="true">→</span></a></p>
+<p><a href="https://community.alumni.harvard.edu/give/51724705" class="cta-button" target="_blank" rel="noopener noreferrer">Learn how <span aria-hidden="true">→</span><span class="sr-only"> (opens in new tab)</span></a></p>
 </div>
 </div>
 </div>

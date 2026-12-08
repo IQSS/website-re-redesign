@@ -4,6 +4,11 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/support-us
 title: Support Our Work
+# Retired 2026-12-08 (Liz): old scrape; the Make a Gift banners now link to
+# the Harvard giving page. Copy in iqss-archive/2026-12-08-support-us.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Support Our Work" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

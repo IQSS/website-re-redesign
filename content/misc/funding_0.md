@@ -213,13 +213,13 @@ title: Funding
 <div class="hwp-hero__slides-wrapper">
 <div class="hwp-hero__content hwp-bg-light-base hwp-hero__content--left">
 <h2 class="hwp-hero__title hwp-order-2 h1" id="">
-    Make a Gift
+    <a href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer">Make a Gift</a>
   </h2>
 <div class="hwp-hero__description hwp-order-3 hwp-text-block">
 <div class="hwp-text-block field field--name-field-hwp-body field--type-text-long field--label-hidden"><p><span>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community. </span></p></div>
 </div>
 <div class="hwp-hero__buttons hwp-order-4">
-<a class="hwp-text-link hwp-text-link--icon-right analytics-cta" href="/support-us">
+<a class="hwp-text-link hwp-text-link--icon-right analytics-cta" href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer">
 <span class="hwp-text-link__text">Learn how</span>
 <span aria-hidden="true" class="material-icon">chevron_right</span>
 </a>

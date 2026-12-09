@@ -14,6 +14,11 @@ aliases: ["/misc/research_grants/"]
 back_to: /funding/
 ---
 
+<!-- On hold (Liz, 2026-12-09): remove this notice when applications reopen. -->
+<div class="notice-bar">
+<p>The graduate student research grants are currently <strong>on hold</strong> and closed to applications. We hope to offer this funding opportunity again in the future.</p>
+</div>
+
 <img class="align-right media-small" src="../images/live/harvard-iqss/files/research-grants-1.jpg" alt="students at event with media" />
 
 <p>Harvard graduate students currently enrolled in a doctoral program and affiliated with IQSS are eligible to apply for funding to support dissertation research-related costs, including but not limited to:</p>

@@ -667,6 +667,15 @@
     padding: 0 22px;
 }
 
+/* An on-hold block (ON HOLD label and note, see baseof) takes the same
+   22px indent as the card's heading and text; its note then needs none. */
+.rp-content .card-grid--photos .card .on-hold {
+    padding: 0 22px;
+}
+.rp-content .card-grid--photos .card .on-hold p {
+    padding: 0;
+}
+
 /* Cards led by a logo (Scientific Programs). The 80px icon default squashed
    every logo into a square. Live frames each one 16:9 and contains it, so a
    wide wordmark and a 3:2 logo both keep their own proportions.

@@ -26,8 +26,10 @@ IQSS supports the research efforts of its affiliated faculty, graduate students 
 <div class="card">
 <a href="../research-resources/undergraduate-research-scholars/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/funding-9.jpg" alt="undergraduate working on laptop" /></a>
 <h3><a href="../research-resources/undergraduate-research-scholars/">Undergraduate Research Scholars Program</a></h3>
-<p>The IQSS Undergraduate Research Scholars program is an opportunity for Harvard College students to gain first-hand research experience working with faculty members all across the University.</p>
-<p><a href="../research-resources/undergraduate-research-scholars/">Learn more</a></p>
+<!-- On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the two hidden attributes. -->
+<p hidden>The IQSS Undergraduate Research Scholars program is an opportunity for Harvard College students to gain first-hand research experience working with faculty members all across the University.</p>
+<p hidden><a href="../research-resources/undergraduate-research-scholars/">Learn more</a></p>
+<div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
 </div>
 <div class="card">
 <a href="../research-resources/ecee/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/whiteboard_conversation_stk.jpg" alt="Two people working at a whiteboard" /></a>
@@ -49,20 +51,26 @@ IQSS supports the research efforts of its affiliated faculty, graduate students 
 <div class="card">
 <a href="../funding-research-grants/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/research-grants-1.jpg" alt="students at event with media" /></a>
 <h3><a href="../funding-research-grants/">Research Grants</a></h3>
-<p>Deadline: [ON HOLD] Harvard Graduate student affiliates currently enrolled in a doctoral program may apply for funding to support ongoing or future dissertation research activities.</p>
-<p><a href="../funding-research-grants/">Learn more</a></p>
+<!-- On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the two hidden attributes. -->
+<p hidden>Deadline: [ON HOLD] Harvard Graduate student affiliates currently enrolled in a doctoral program may apply for funding to support ongoing or future dissertation research activities.</p>
+<p hidden><a href="../funding-research-grants/">Learn more</a></p>
+<div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
 </div>
 <div class="card">
 <a href="../funding-dissertation-awards/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/student-5.jpg" alt="student studying" /></a>
 <h3><a href="../funding-dissertation-awards/">Dissertation Awards</a></h3>
-<p>Deadline: [ON HOLD] The Henry A. Murray Research Archive is pleased to offer the Jeanne Humphrey Block Dissertation Award to a qualified Ph.D. candidate in the social sciences each spring.</p>
-<p><a href="../funding-dissertation-awards/">Learn more</a></p>
+<!-- On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the two hidden attributes. -->
+<p hidden>Deadline: [ON HOLD] The Henry A. Murray Research Archive is pleased to offer the Jeanne Humphrey Block Dissertation Award to a qualified Ph.D. candidate in the social sciences each spring.</p>
+<p hidden><a href="../funding-dissertation-awards/">Learn more</a></p>
+<div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
 </div>
 <div class="card">
 <a href="../funding-travel-grants/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/travel-grants.jpg" alt="people talking poster session event" /></a>
 <h3><a href="../funding-travel-grants/">Travel Grants</a></h3>
-<p>Deadline: [ON HOLD] Travel grants are available to IQSS graduate student affiliates currently enrolled in a doctoral program and are meant to support travel to facilitate presentations at professional conferences relevant to their research.</p>
-<p><a href="../funding-travel-grants/">Learn more</a></p>
+<!-- On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the two hidden attributes. -->
+<p hidden>Deadline: [ON HOLD] Travel grants are available to IQSS graduate student affiliates currently enrolled in a doctoral program and are meant to support travel to facilitate presentations at professional conferences relevant to their research.</p>
+<p hidden><a href="../funding-travel-grants/">Learn more</a></p>
+<div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
 </div>
 </div>
 

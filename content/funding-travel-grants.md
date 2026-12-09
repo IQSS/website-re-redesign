@@ -14,6 +14,11 @@ aliases: ["/misc/travel_grants/"]
 back_to: /funding/
 ---
 
+<!-- On hold (Liz, 2026-12-09): remove this notice when applications reopen. -->
+<div class="notice-bar">
+<p>The IQSS travel grants are currently <strong>on hold</strong> and closed to applications. We hope to offer this funding opportunity again in the future.</p>
+</div>
+
 <img class="align-right media-small" src="../images/live/harvard-iqss/files/travel-grants.jpg" alt="people talking poster session event" />
 
 <p>Travel grants are available to IQSS graduate student affiliates currently enrolled in a doctoral program and are meant to support travel to facilitate presentation at a professional conference relevant to their research.</p>

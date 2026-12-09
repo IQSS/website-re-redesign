@@ -14,6 +14,11 @@ source_url: https://www.iq.harvard.edu/undergraduate-research-scholars
 aliases: ["/misc/undergraduate_research_scholars/", "/misc/filter_by_current_opportunities/"]
 ---
 
+<!-- On hold (Liz, 2026-12-09): remove this notice when applications reopen. -->
+<div class="notice-bar">
+<p>The Undergraduate Research Scholars (URS) program is currently <strong>on hold</strong> and closed to applications. We hope to offer this funding opportunity again in the future.</p>
+</div>
+
 <h2>Program Benefits</h2>
 
 <p><a href="{{< relref "about/undergraduate_research_scholars_about" >}}">More About the Program</a></p>

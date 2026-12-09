@@ -14,6 +14,11 @@ aliases: ["/misc/dissertation_awards/"]
 back_to: /funding/
 ---
 
+<!-- On hold (Liz, 2026-12-09): remove this notice when applications reopen. -->
+<div class="notice-bar">
+<p>The Jeanne Humphrey Block Dissertation Award is currently <strong>on hold</strong> and closed to applications. We hope to offer this funding opportunity again in the future.</p>
+</div>
+
 <img class="align-right media-small" src="../images/live/harvard-iqss/files/student-5.jpg" alt="student studying" />
 
 <p>The Henry A. Murray Research Archive is pleased to offer the Jeanne Humphrey Block Dissertation Award to a qualified PhD candidate in the social sciences each spring.</p>

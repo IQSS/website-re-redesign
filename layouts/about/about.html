@@ -22,7 +22,7 @@
                         <h2>A Message from Gary King</h2>
                     </div>
                     <div class="director-image">
-                        <img src="{{ "images/gary-king-2026-12.jpg" | absURL }}" alt="gary king in a meeting" />
+                        <img src="{{ "images/Gary-King-black-shirt.jpg" | absURL }}" alt="Gary King" />
                     </div>
                     <div class="director-description">
                         <p><strong>Director, Institute for Quantitative Social Science</strong><br>
@@ -68,8 +68,8 @@
         <div class="container">
             <h2 class="sr-only">Our Mission</h2>
             <div class="mission-content">
-                <a class="mission-zoom" href="{{ "images/mission-overview-hd.jpg" | absURL }}">
-                    <img src="{{ "images/mission-overview-hd.jpg" | absURL }}" alt="Visual breakdown of IQSS services and community" />
+                <a class="mission-zoom" href="{{ "images/mission-overview-2026-12.svg" | absURL }}">
+                    <img src="{{ "images/mission-overview-2026-12.svg" | absURL }}" alt="Visual breakdown of IQSS services and community" />
                     <span class="sr-only">View full size</span>
                 </a>
             </div>
@@ -81,7 +81,7 @@
          in-page overlay. */}}
     <dialog class="mission-lightbox" aria-label="Visual breakdown of IQSS services and community">
         <button type="button" class="mission-lightbox__close" aria-label="Close full-size image">&times;</button>
-        <img src="{{ "images/mission-overview-hd.jpg" | absURL }}" alt="Visual breakdown of IQSS services and community" />
+        <img src="{{ "images/mission-overview-2026-12.svg" | absURL }}" alt="Visual breakdown of IQSS services and community" />
     </dialog>
 
     <!-- Our History Section -->
@@ -296,9 +296,14 @@
     margin: 4px 0 24px 40px;
 }
 
+/* Square crop of the 3:2 photo (Liz, 2026-12-09). Gary's face sits at about
+   53.5% across the frame; 60.5% puts that point at the square's centre. */
 .director-image img {
     width: 100%;
     height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 60.5% 50%;
     border-radius: 8px;
     display: block;
 }

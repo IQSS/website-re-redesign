@@ -17,7 +17,8 @@
                hidden from assistive technology and skipped by the keyboard,
                because the name below goes to the same place: two links per
                card would otherwise be announced and tabbed through twice. */ -}}
-        <a class="op-card__photo-link" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . }}" alt="" loading="lazy" /></a>
+        {{- $cardStyle := partial "card-photo-style.html" (dict "page" $p) }}
+        <a class="op-card__photo-link" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . }}" alt="" loading="lazy"{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} /></a>
     {{- else }}
         <span class="op-card__mark" aria-hidden="true"></span>
     {{- end }}

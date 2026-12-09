@@ -7,7 +7,11 @@ hero_image: ""
 subtitle: "Director of IQSS; Albert J. Weatherhead III University Professor"
 job_title: "Director of IQSS"
 email: "king@harvard.edu"
-photo: "images/people-gary-king.jpg"
+photo: "images/Gary-King-black-shirt.jpg"
+# Card crops of this 3:2 photo (Liz, 2026-12-09): face centred, zoomed so his head is the same height as Elizabeth Jackson's on her card.
+card_photo_focus: "57.5% top"
+card_photo_zoom: 1.36
+card_photo_zoom_origin: [50, 11]
 role: ["Leadership", "Steering Committee"]
 role_weight: 10
 steering_weight: 10
@@ -17,7 +21,7 @@ links:
   - { label: "gking.harvard.edu", url: "http://gking.harvard.edu/" }
 ---
 
-<img src="../../images/people-gary-king.jpg" alt="Gary King" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
+<img src="../../images/Gary-King-black-shirt.jpg" alt="Gary King" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Gary King
 

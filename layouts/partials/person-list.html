@@ -40,8 +40,9 @@
         {{- /* alt="" because the whole card is one link and the name follows
                immediately in people-card-name: a name in the alt text as well
                makes a screen reader say it twice per card. */ -}}
+        {{- $cardStyle := partial "card-photo-style.html" (dict "page" .) }}
         {{- with .Params.photo }}
-        <div class="people-card-image"><img src="{{ . | absURL }}" alt="" /></div>
+        <div class="people-card-image"><img src="{{ . | absURL }}" alt=""{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} /></div>
         {{- end }}
         <div class="people-card-body">
             <div class="people-card-name">{{ .Title }}</div>

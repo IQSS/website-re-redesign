@@ -1,0 +1,36 @@
+{{- /*
+  Inline style that aims and zooms one person's photo inside a card frame
+  (Liz, 2026-12-09; first used for Gary King's 3:2 photo). Reads three
+  optional front matter values from the profile:
+
+    card_photo_focus        object-position for the crop, e.g. "57.5% top"
+    card_photo_zoom         scale factor, e.g. 1.36
+    card_photo_zoom_origin  [x, y] percent of the frame the zoom grows from;
+                            default [50, 50]
+
+  The zoom is a transform, so a clip-path inset on the photo itself keeps the
+  enlarged image inside the photo's own box: no wrapper or overflow needed.
+  Pass "radius" (px) where the photo carries its own rounded corners, so the
+  clip keeps them. Returns "" when the profile sets none of these.
+
+  Call it with (dict "page" $p) and, if needed, "radius"; pipe the result
+  through safeCSS into the img's style attribute.
+*/ -}}
+{{- $p := .page -}}
+{{- $s := slice -}}
+{{- with $p.Params.card_photo_focus -}}
+  {{- $s = $s | append (printf "object-position: %s" .) -}}
+{{- end -}}
+{{- with $p.Params.card_photo_zoom -}}
+  {{- $z := float . -}}
+  {{- $o := $p.Params.card_photo_zoom_origin | default (slice 50 50) -}}
+  {{- $ox := float (index $o 0) -}}
+  {{- $oy := float (index $o 1) -}}
+  {{- $k := sub 1.0 (div 1.0 $z) -}}
+  {{- $round := "" -}}
+  {{- with $.radius }}{{ $round = printf " round %.2fpx" (div (float .) $z) }}{{ end -}}
+  {{- $s = $s | append (printf "transform: scale(%g)" $z) -}}
+  {{- $s = $s | append (printf "transform-origin: %g%% %g%%" $ox $oy) -}}
+  {{- $s = $s | append (printf "clip-path: inset(%.2f%% %.2f%% %.2f%% %.2f%%%s)" (mul $oy $k) (mul (sub 100.0 $ox) $k) (mul (sub 100.0 $oy) $k) (mul $ox $k) $round) -}}
+{{- end -}}
+{{- return (delimit $s "; ") -}}

@@ -182,7 +182,8 @@
                     <li class="pd-card{{ if $isAlum }} pd-card--alumni{{ end }}" data-name="{{ $p.Title }}" data-role="{{ delimit $roleVals " " }}" data-program="{{ delimit $progVals " " }}" data-year="{{ .year }}">
                         <div class="pd-card__photo">
                         {{- with .photo }}
-                            <img src="{{ . }}" alt="" loading="lazy" />
+                            {{- $cardStyle := partial "card-photo-style.html" (dict "page" $p) }}
+                            <img src="{{ . }}" alt="" loading="lazy"{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} />
                         {{- else }}
                             <span class="pd-card__mark" aria-hidden="true"></span>
                         {{- end }}

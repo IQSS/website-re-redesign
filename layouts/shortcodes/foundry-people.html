@@ -26,7 +26,8 @@
     {{- $person := . }}
     <div class="card foundry-person">
         {{- with .Params.photo }}
-        <img class="foundry-person__photo" src="{{ . | absURL }}" alt="{{ $person.Title }}" />
+        {{- $cardStyle := partial "card-photo-style.html" (dict "page" $person "radius" 6) }}
+        <img class="foundry-person__photo" src="{{ . | absURL }}" alt="{{ $person.Title }}"{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} />
         {{- end }}
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
         {{- with .Params.foundry_title }}

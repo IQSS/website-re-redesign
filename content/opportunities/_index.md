@@ -25,7 +25,7 @@ source_url: https://www.iq.harvard.edu/job-opportunities
 
 <h2>Student openings</h2>
 
-<p>Are you a <em><strong>Harvard undergraduate</strong></em> interested in working as an <a href="{{< relref "research-resources/undergraduate-research-scholars" >}}">Undergraduate Research Scholar</a>? Check out the listing of <a href="{{< relref "research-resources/urs-research-opportunities" >}}">current URS opportunities</a> for the unique chance to work on a faculty research project.</p>
+<p>Are you a <em><strong>Harvard undergraduate</strong></em> interested in working as an <a href="{{< relref "research-resources/undergraduate-research-scholars" >}}">Undergraduate Research Scholar</a>? Check out the listing of <a href="{{< relref "research-resources/undergraduate-research-scholars" >}}">current URS opportunities</a> for the unique chance to work on a faculty research project.</p>
 
 <p>You can also learn about other types of affiliation, such as <em><strong>visiting scholars and fellows,</strong></em> by visiting our <a href="{{< relref "become-an-affiliate" >}}">affiliation page</a>.</p>
 

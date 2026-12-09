@@ -5,6 +5,13 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 source_url: https://www.iq.harvard.edu/undergraduate-research-scholars/how-to-apply
+# Retired 2026-12-09 (Liz): this page's copy now lives on the URS landing
+# page (content/research-resources/undergraduate-research-scholars.md),
+# which takes over this address. Nothing is deleted -- the file stays here
+# and a copy is in iqss-archive/2026-12-09-urs-subpages.
+build:
+  render: never
+  list: never
 ---
 
 <h2 id="for-faculty">Faculty affiliates: Apply for Funding</h2>

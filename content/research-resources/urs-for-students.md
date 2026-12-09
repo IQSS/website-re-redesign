@@ -8,7 +8,15 @@ hero_image: ""
 source_url: https://www.iq.harvard.edu/undergraduate-research-scholars/for-students
 # Retires the duplicate scrape at content/misc/undergraduate_research_scholars_for_students.md
 # (Liz, 2026-12-09); its address lands here.
-aliases: ["/misc/undergraduate_research_scholars_for_students/"]
+# Moved to the URS landing page with the rest of this page (Liz, 2026-12-09):
+# aliases: ["/misc/undergraduate_research_scholars_for_students/"]
+# Retired 2026-12-09 (Liz): this page's copy now lives on the URS landing
+# page (content/research-resources/undergraduate-research-scholars.md),
+# which takes over this address. Nothing is deleted -- the file stays here
+# and a copy is in iqss-archive/2026-12-09-urs-subpages.
+build:
+  render: never
+  list: never
 ---
 
 <p>Harvard undergraduates can participate in the research mission of the University by working as paid research assistants to IQSS Faculty Affiliates. Faculty funded by the URS program come from a wide array of schools and disciplines at Harvard. There are two ways you can join our program:</p>

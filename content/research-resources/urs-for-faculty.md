@@ -8,7 +8,15 @@ hero_image: ""
 source_url: https://www.iq.harvard.edu/undergraduate-research-scholars/for-faculty
 # Retires the duplicate scrape at content/misc/undergraduate_research_scholars_for_faculty.md
 # (Liz, 2026-12-09); its address lands here.
-aliases: ["/misc/undergraduate_research_scholars_for_faculty/"]
+# Moved to the URS landing page with the rest of this page (Liz, 2026-12-09):
+# aliases: ["/misc/undergraduate_research_scholars_for_faculty/"]
+# Retired 2026-12-09 (Liz): this page's copy now lives on the URS landing
+# page (content/research-resources/undergraduate-research-scholars.md),
+# which takes over this address. Nothing is deleted -- the file stays here
+# and a copy is in iqss-archive/2026-12-09-urs-subpages.
+build:
+  render: never
+  list: never
 ---
 
 <p>Take advantage of Undergraduate Research Scholars funding to bring in more research support for your project. The URS Program provides grant funding and payroll infrastructure to compensate undergraduates to work as research assistants on approved projects, up to a maximum grant of $1,250 per year.</p>

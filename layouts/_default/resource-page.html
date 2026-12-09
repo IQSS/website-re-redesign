@@ -479,6 +479,16 @@
     text-decoration: none;
 }
 
+/* An icon leading a button's label, e.g. the envelope on buttons that
+   email Debi Kleiman (Startup Foundry, Liz 2026-12-09). */
+.rp-content a.button .btn-icon {
+    display: inline-block;
+    width: 1.15em;
+    height: 1.15em;
+    margin-right: 8px;
+    vertical-align: -0.22em;
+}
+
 /* Pages copied from live's 2026 redesign (Startup Foundry, ECEE). Their
    cards carry photos and illustrations, not 80px icons, and body images
    are capped so a 2880px logo does not fill the column. */
@@ -533,6 +543,9 @@
     width: 100%;
     padding-left: 8px;
     padding-right: 8px;
+    /* 14px keeps the envelope and "Contact Debi Kleiman" on one line within
+       her 200px photo (16px needs 223px). */
+    font-size: 14px;
 }
 @media (max-width: 640px) {
     .rp-content .live-page figure.float-right {

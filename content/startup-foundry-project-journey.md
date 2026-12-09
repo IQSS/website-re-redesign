@@ -73,9 +73,9 @@ eyebrow: "The IQSS Startup Foundry"
 </div>
 </div>
 </div>
-<div class="pj-band pj-cta">
+<div class="pj-band pj-band--light pj-cta">
 <h3>Questions about the Startup Foundry?</h3>
-<p class="pj-cta__links"><a class="pj-cta__link" href="{{< relref "startup-foundry-faqs" >}}"><span class="pj-cta__icon pj-cta__icon--box" aria-hidden="true">→</span><span>Check out our FAQ</span></a> <a class="pj-cta__link pj-cta__link--strong" href="mailto:dkleiman@iq.harvard.edu"><span class="pj-cta__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8 12 13 4 8V6l8 5 8-5zm0-4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg></span><span>Contact Startup Foundry director Debi Kleiman</span></a></p>
+<p class="button-row"><a class="button" href="{{< relref "startup-foundry-faqs" >}}">Check out our FAQ</a> <a class="button" href="mailto:dkleiman@iq.harvard.edu"><svg class="btn-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8 12 13 4 8V6l8 5 8-5zm0-4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>Contact Startup Foundry director Debi Kleiman</a></p>
 </div>
 </div>
 
@@ -83,11 +83,14 @@ eyebrow: "The IQSS Startup Foundry"
 /* Project Journey laid out as live (Liz, 2026-12-09): each stage a white
    card on a blue band, graphic left and text right; Stage 2 on a pale band
    with two cards; the closing questions on a blue band. */
-.resource-page .live-page .pj-band { background: #3C72B4; padding: 48px 64px; margin: 0; }
-/* Live: the closing questions band runs straight on from the last stage. */
-.resource-page .live-page .pj-band + .pj-cta { padding-top: 0; }
-.resource-page .live-page .pj-band--light { background: #ECF2F8; }
-.resource-page .live-page .pj-stage { display: grid; grid-template-columns: 45% 55%; background: #fff; }
+/* Full-width bands, the site's .band way: the shadow and clip-path carry the colour to the window edges while the content keeps the page column. */
+.resource-page .live-page .pj-band { background: #3C72B4; box-shadow: 0 0 0 100vmax #3C72B4; clip-path: inset(0 -100vmax); padding: 48px 0; margin: 0; }
+/* Adjacent bands overlap by a pixel so no light seam shows between them. */
+.resource-page .live-page .pj-band + .pj-band { margin-top: -1px; }
+.resource-page .live-page .pj-band--light { background: #ECF2F8; box-shadow: 0 0 0 100vmax #ECF2F8; }
+.resource-page .live-page .pj-stage { display: grid; grid-template-columns: 45% 55%; background: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+/* Stage cards lift on hover like the site's cards; the blue band stays put. */
+.resource-page .live-page .pj-stage:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.18); }
 .resource-page .live-page .pj-stage__image { padding: 0 0 32px 32px; margin-top: -32px; }
 /* The graphic pokes 32px above its white card into the blue band, as on live. */
 .resource-page .live-page .pj-stage__image img { display: block; width: 100%; max-width: 100%; margin: 0; }
@@ -101,17 +104,14 @@ eyebrow: "The IQSS Startup Foundry"
 /* Stage 2B file: 13px transparent margin each side of a 510px graphic. */
 .resource-page .live-page .pj-band--light .card img.pj-img--inset { width: calc(100% * 536 / 510); max-width: none; margin-left: calc(-100% * 13 / 510); }
 .resource-page .live-page .pj-band--light .card > :not(img) { margin-left: 24px; margin-right: 24px; }
-.resource-page .live-page .pj-band--light .card p { font-size: 16px; line-height: 1.7; color: #444; }
-.resource-page .live-page .pj-cta { color: #fff; }
-.resource-page .live-page .pj-cta h3 { color: #fff; margin-top: 0; font-size: 28px; font-weight: 400; }
-.resource-page .live-page .pj-cta__links { display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: center; margin: 20px 0 0; }
-.resource-page .live-page .pj-cta__link { display: inline-flex; align-items: center; gap: 14px; color: #fff; text-decoration: underline; }
-.resource-page .live-page .pj-cta__link--strong { font-weight: 600; }
-.resource-page .live-page .pj-cta__link:hover, .resource-page .live-page .pj-cta__link:focus-visible { color: #fff; text-decoration-thickness: 2px; }
-.resource-page .live-page .pj-cta__icon { display: inline-flex; align-items: center; justify-content: center; flex: none; }
-.resource-page .live-page .pj-cta__icon--box { width: 44px; height: 44px; background: #fff; color: var(--orange-brand); border-radius: 5px; font-size: 20px; }
+.resource-page .live-page .pj-band--light .card p { font-size: 16px; color: #444; }
+/* Tighter line spacing than the site's 1.7 for this text-heavy page (Liz, 2026-12-09). */
+.resource-page .live-page p, .resource-page .live-page li { line-height: 1.5; }
+/* Closing questions on the pale band: an orange site heading and the site's standard buttons. */
+.resource-page .live-page .pj-cta h3 { margin-top: 0; font-size: 28px; font-weight: 400; color: var(--orange-brand); line-height: 1.6; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+.resource-page .live-page .pj-cta .button-row { margin: 20px 0 0; }
 @media (max-width: 760px) {
-  .resource-page .live-page .pj-band { padding: 28px 20px; }
+  .resource-page .live-page .pj-band { padding: 28px 0; }
   .resource-page .live-page .pj-stage { grid-template-columns: 1fr; }
   .resource-page .live-page .pj-stage__image { padding: 24px 24px 0; margin-top: 0; }
   .resource-page .live-page .pj-stage__image img { max-width: 360px; }

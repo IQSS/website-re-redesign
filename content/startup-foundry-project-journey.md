@@ -6,12 +6,12 @@ draft: false
 layout: "resource-page"
 hero_image: "images/startup-foundry-hero_alt_6x1.jpg"
 hero_image_alt: "Blue hex pattern peppered with digital icons and binary code"
-subtitle: "The Typical Project Journey"
 source_url: https://www.iq.harvard.edu/startup-foundry-project-journey
 # Breadcrumb: a child of the Startup Foundry landing page, with a short
 # crumb so it does not repeat the family name (Liz, 2026-12-09).
 back_to: /startup-foundry/
 crumb: "Project Journey"
+eyebrow: "The IQSS Startup Foundry"
 ---
 
 <div class="live-page">

@@ -17,7 +17,7 @@ linkTitle: "IQSS Startup Foundry"
 ---
 
 <div class="live-page">
-<h2>Turning social science research <br>into real-world impact</h2>
+<h2>Turning social science research into real-world impact</h2>
 <p>Great social science research changes how we understand people, institutions, and society. Too often, though, it stays in journals when it could also change lives. The IQSS Startup Foundry helps Harvard social science researchers take their work further — turning ideas into ventures, partnerships, tools, and products that reach the people who need them.</p><p>We're not a typical startup accelerator; we're built specifically for social science faculty. We are the connective infrastructure that turns Harvard social science research into commercial and societal impact.</p><h3>Creating New Ventures</h3><p>Our mission is to foster these collaborations through building an ecosystem and a set of venture creation resources to develop companies that create significant impact on the world. The IQSS Startup Foundry is where it begins.</p>
 <div class="card-grid">
 <div class="card">
@@ -53,7 +53,7 @@ linkTitle: "IQSS Startup Foundry"
 .resource-page .live-page .sf-link-cards { list-style: none; margin: 28px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .resource-page .live-page .sf-link-cards li { margin: 0; padding: 0; }
 .resource-page .live-page .sf-link-cards li::before { content: none; }
-.resource-page .live-page .sf-link-cards a { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; height: 100%; box-sizing: border-box; padding: 18px 20px; background: #fff; border: 1px solid #e5e5e5; border-top: 4px solid var(--orange-brand, #c4501b); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); color: #1e1e1e; font-weight: 600; line-height: 1.35; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+.resource-page .live-page .sf-link-cards a { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; height: 100%; box-sizing: border-box; padding: 18px 20px; background: #fff; border: 1px solid #e5e5e5; border-top: 4px solid var(--orange-brand, #c4501b); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); color: #1e1e1e; font-weight: 600; line-height: 1.35; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
 .resource-page .live-page .sf-link-cards a span { color: var(--orange-brand, #c4501b); flex: none; }
 .resource-page .live-page .sf-link-cards a:hover,
 .resource-page .live-page .sf-link-cards a:focus-visible { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }

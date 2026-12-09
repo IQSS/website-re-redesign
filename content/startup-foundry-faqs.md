@@ -11,6 +11,7 @@ source_url: https://www.iq.harvard.edu/startup-foundry-faq
 # crumb so it does not repeat the family name (Liz, 2026-12-09).
 back_to: /startup-foundry/
 crumb: "FAQ"
+eyebrow: "The IQSS Startup Foundry"
 ---
 
 <div class="live-page">

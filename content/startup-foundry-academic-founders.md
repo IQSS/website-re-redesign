@@ -14,6 +14,7 @@ aliases: ["/misc/iqss_startup_foundry_academic_founders/"]
 # crumb so it does not repeat the family name (Liz, 2026-12-09).
 back_to: /startup-foundry/
 crumb: "Academic Founders"
+eyebrow: "The IQSS Startup Foundry"
 ---
 
 <div class="live-page">

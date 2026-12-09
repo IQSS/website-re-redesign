@@ -13,7 +13,15 @@
         </div>
         <div class="rp-hero-overlay">
             <div class="container">
+                {{/* eyebrow (Liz, 2026-12-09, Startup Foundry subpages): the
+                     parent's name as a small line above the page's own short
+                     name, taken from crumb. The browser tab keeps .Title. */}}
+                {{ with .Params.eyebrow }}
+                <p class="rp-eyebrow">{{ . }}</p>
+                <h1>{{ $.Params.crumb | default $.Title }}</h1>
+                {{ else }}
                 <h1>{{ .Title }}</h1>
+                {{ end }}
                 {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
             </div>
         </div>
@@ -153,6 +161,17 @@
     max-width: 700px;
     line-height: 1.6;
     opacity: 0.9;
+}
+
+/* Small line above the hero title naming the parent (see eyebrow above). */
+.rp-hero-overlay p.rp-eyebrow {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 1.3;
+    margin: 0 0 8px;
+    opacity: 0.85;
 }
 
 .rp-header {
@@ -485,6 +504,35 @@
     float: right;
     max-width: min(45%, 480px);
     margin: 6px 0 16px 28px;
+}
+/* Its caption is centred under the photo (Debi Kleiman's contact button).
+   Photo and caption share a centre line, so a caption wider than the
+   photo still sits centred under it rather than hanging off one side. */
+.rp-content .live-page figure.float-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* The link round the photo would add a line of empty space under it. */
+.rp-content .live-page figure.float-right > a {
+    display: block;
+    line-height: 0;
+}
+.rp-content .live-page figure.float-right img {
+    margin-bottom: 0;
+}
+.rp-content .live-page figure.float-right figcaption {
+    text-align: center;
+    margin-top: 10px;
+    align-self: stretch;
+}
+/* A button in the caption is exactly as wide as the photo. */
+.rp-content .live-page figure.float-right figcaption a.button {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding-left: 8px;
+    padding-right: 8px;
 }
 @media (max-width: 640px) {
     .rp-content .live-page figure.float-right {

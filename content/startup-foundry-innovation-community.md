@@ -14,6 +14,7 @@ aliases: ["/misc/iqss_startup_foundry_innovation_community/"]
 # crumb so it does not repeat the family name (Liz, 2026-12-09).
 back_to: /startup-foundry/
 crumb: "Innovation Community"
+eyebrow: "The IQSS Startup Foundry"
 ---
 
 <div class="live-page">
@@ -24,7 +25,7 @@ crumb: "Innovation Community"
 <a href="mailto:dkleiman@iq.harvard.edu">
 <img alt="Debi Kleiman" src="../images/debi-kleiman_2025-2-sq-smaller.jpg">
 </a>
-<figcaption><a href="mailto:dkleiman@iq.harvard.edu">Contact Debi Kleiman</a></figcaption>
+<figcaption><a class="button" href="mailto:dkleiman@iq.harvard.edu">Contact Debi Kleiman</a></figcaption>
 </figure>
 <h3>Learn More</h3><p>You can read more about our <a href="{{< relref "startup-foundry-stories" >}}">portfolio companies and what they’ve accomplished here</a>.</p><p>The director of the IQSS Startup Foundry is <a href="{{< relref "people/debi-kleiman" >}}">Debi Kleiman</a>, who is widely known in the early-stage tech startup space. The director of IQSS is <a href="{{< relref "people/gary-king" >}}">Gary King</a>; he has started <a href="https://gking.harvard.edu/#:~:text=Software%20Projects-,Startups,-QuickCode">half a dozen successful companies</a> based on technology he developed at Harvard and has advised many others.</p>
 <h3>Join Our Innovation Community!</h3><p>The IQSS Startup Foundry brings together a curated network of business leaders, investors, and industry experts who share our vision of translating breakthrough social science research into transformative ventures. There are several ways to get involved with our work:</p>

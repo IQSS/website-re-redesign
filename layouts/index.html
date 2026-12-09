@@ -312,13 +312,36 @@
 <!-- Nature Index #1 Ranking Banner -->
 <div role="region" aria-label="Featured announcement: Nature Index 2025 ranking" style="background:linear-gradient(135deg,#1a3a5c 0%,#0d2137 100%);padding:30px 0;"><!-- N-06 -->
     <div class="container" style="display:flex;align-items:stretch;gap:30px;flex-wrap:wrap;">
-        <!-- Same graphic as the newsfeed thumbnail, and the same local file
-             (1200x800, white around the wordmark). The white card runs the full
-             height of the text beside it, from the "Harvard Ranked" line to the
-             bottom of the Read the Story button (Liz, 2026-12-04), and shows the
-             whole image, fitted, so the wordmark is never cut. -->
-        <div style="flex:0 0 200px;position:relative;min-height:133px;background:var(--surface-raised);border-radius:12px;overflow:hidden;">
-            <img src="{{ "images/live/2026-07/nature%20logo.jpg" | absURL }}" alt="Nature journal logo" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;border-radius:0;margin:0;" />
+        <!-- Same graphic as the newsfeed thumbnail, and the same local file.
+             The white card still runs the full height of the text beside it,
+             from the "Harvard Ranked" line to the bottom of the Read the Story
+             button (Liz, 2026-12-04), but what sits inside it has changed
+             (Liz, 2026-12-09).
+
+             Before, the whole 1200x800 file was fitted into the card. That file
+             carries about 33% white above and below the wordmark but only about
+             4% to the left and right, so fitting it gave the wordmark a bare
+             8px of air at the sides while wasting height. Instead the frame now
+             cuts to the wordmark itself -- the four percentages below place a
+             1098x265 window over it -- at a fixed 220px wide, and the card's
+             28px of side padding supplies the whitespace the source file does
+             not have. The wordmark is centred in whatever height the text
+             column sets.
+
+             The frame's size is fixed rather than derived from the card so the
+             crop cannot change with the viewport: if the frame scaled with a
+             card that is sometimes tall and narrow, a cover-fit would start
+             eating into the wordmark's own edges, and a contain-fit would
+             shrink it. min-height holds the card open on narrow screens, where
+             it wraps onto a line of its own and so has no text column to match.
+
+             background is #fff rather than var(--surface-raised) on purpose:
+             the card is now mostly bare card rather than mostly image, and the
+             graphic's own background is white, so in dark mode
+             --surface-raised (#262626) would ring a white wordmark block with
+             charcoal. In light mode the two values are the same colour. -->
+        <div style="flex:0 0 auto;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:133px;background:#fff;border-radius:12px;padding:20px 28px;">
+            <div style="flex:0 0 auto;position:relative;width:220px;aspect-ratio:1098/265;overflow:hidden;"><img src="{{ "images/live/2026-07/nature%20logo.jpg" | absURL }}" alt="Nature journal logo" style="position:absolute;display:block;width:109.29%;height:301.89%;left:-4.74%;top:-101.51%;object-fit:contain;" /></div>
         </div>
         <div style="flex:1;min-width:200px;">
             <div style="color:#f0c040;font-size:0.85rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Harvard Ranked #1 in Social Sciences Globally</div><!-- M-02 -->

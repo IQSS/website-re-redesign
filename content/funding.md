@@ -24,14 +24,6 @@ IQSS supports the research efforts of its affiliated faculty, graduate students 
 <p><a href="../research-resources/rapidpeer/">Learn more</a></p>
 </div>
 <div class="card">
-<a href="../research-resources/undergraduate-research-scholars/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/funding-9.jpg" alt="undergraduate working on laptop" /></a>
-<h3><a href="../research-resources/undergraduate-research-scholars/">Undergraduate Research Scholars Program</a></h3>
-<!-- On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the two hidden attributes. -->
-<p hidden>The IQSS Undergraduate Research Scholars program is an opportunity for Harvard College students to gain first-hand research experience working with faculty members all across the University.</p>
-<p hidden><a href="../research-resources/undergraduate-research-scholars/">Learn more</a></p>
-<div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
-</div>
-<div class="card">
 <a href="../research-resources/ecee/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/whiteboard_conversation_stk.jpg" alt="Two people working at a whiteboard" /></a>
 <h3><a href="../research-resources/ecee/">Extraordinary Claims, Extraordinary Evidence</a></h3>
 <p>The ECEE program empowers Harvard faculty, through intensive support from IQSS, to produce social science research that moves the dominant position of the scientific community the farthest distance.</p>
@@ -42,6 +34,14 @@ IQSS supports the research efforts of its affiliated faculty, graduate students 
 <h3><a href="../funding-mindich/">Mindich Encounters with Authors Series</a></h3>
 <p>The Eric M. Mindich Encounters with Authors Conference is an opportunity for one or more authors to present a major work still in progress.</p>
 <p><a href="../funding-mindich/">Learn more</a></p>
+</div>
+<div class="card">
+<a href="../research-resources/undergraduate-research-scholars/" class="img-link" tabindex="-1" aria-hidden="true"><img src="../images/live/harvard-iqss/files/funding-9.jpg" alt="undergraduate working on laptop" /></a>
+<h3><a href="../research-resources/undergraduate-research-scholars/">Undergraduate Research Scholars Program</a></h3>
+<!-- On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the two hidden attributes. -->
+<p hidden>The IQSS Undergraduate Research Scholars program is an opportunity for Harvard College students to gain first-hand research experience working with faculty members all across the University.</p>
+<p hidden><a href="../research-resources/undergraduate-research-scholars/">Learn more</a></p>
+<div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
 </div>
 </div>
 
@@ -74,15 +74,4 @@ IQSS supports the research efforts of its affiliated faculty, graduate students 
 </div>
 </div>
 
-<div class="gift-band">
-<img class="gift-band__photo" src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />
-<div class="gift-band__veil">
-<div class="gift-band__content">
-<div class="gift-band__text">
-<h2><a href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer">Make a Gift<span class="sr-only"> (opens in new tab)</span></a></h2>
-<p>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.</p>
-<p><a href="https://community.alumni.harvard.edu/give/51724705" class="cta-button" target="_blank" rel="noopener noreferrer">Learn how <span aria-hidden="true">→</span><span class="sr-only"> (opens in new tab)</span></a></p>
-</div>
-</div>
-</div>
-</div>
+{{< gift-band >}}

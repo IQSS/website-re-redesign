@@ -1,0 +1,41 @@
+{{- /*
+  The "Make a Gift" band: the full-width photograph with an orange wash that
+  closes /our-impact/, /our-impact/iqss-supporters/ and /funding/. Takes no
+  arguments -- every instance is meant to be identical, so there is nothing
+  to vary:
+
+      {{< gift-band >}}
+
+  Put it at the very bottom of the page body, after the last section.
+
+  Why a shortcode (Liz, 2026-12-09): the three pages previously each carried
+  their own copy of this markup, and each wrote the photograph's path as a
+  relative one -- ../images/... from /our-impact/ and /funding/, but
+  ../../images/... from the Supporters page, which sits a level deeper. That
+  is easy to get wrong, and a page moved to another depth would have broken
+  its image silently. relURL below resolves the path from the site's own
+  baseURL instead, so it is correct at any depth and under either base path
+  the site is served from: /hugoclone-iqss/ on localhost, and
+  /website-re-redesign/ on GitHub Pages. An absolute path would have broken
+  one of the two.
+
+  There is still only ONE image file behind all of this,
+  static/images/live/harvard-iqss/files/donate-band-bg.jpg; the three pages
+  have always shared it, and the browser fetches it once.
+
+  Styles live in layouts/_default/resource-page.html (search gift-band), so
+  this band only renders correctly on pages using `layout: "resource-page"`.
+  Change the band there, or here, and all three pages follow.
+*/ -}}
+<div class="gift-band">
+<img class="gift-band__photo" src="{{ "images/live/harvard-iqss/files/donate-band-bg.jpg" | relURL }}" alt="Two people sitting on a couch in conversation" />
+<div class="gift-band__veil">
+<div class="gift-band__content">
+<div class="gift-band__text">
+<h2><a href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer">Make a Gift<span class="sr-only"> (opens in new tab)</span></a></h2>
+<p>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.</p>
+<p><a href="https://community.alumni.harvard.edu/give/51724705" class="cta-button" target="_blank" rel="noopener noreferrer">Learn how <span aria-hidden="true">&rarr;</span><span class="sr-only"> (opens in new tab)</span></a></p>
+</div>
+</div>
+</div>
+</div>

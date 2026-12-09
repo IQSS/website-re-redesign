@@ -252,15 +252,4 @@ The work of IQSS would not be possible without the generous support of many indi
 </div>
 </div>
 
-<div class="gift-band">
-<img class="gift-band__photo" src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />
-<div class="gift-band__veil">
-<div class="gift-band__content">
-<div class="gift-band__text">
-<h2><a href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer">Make a Gift<span class="sr-only"> (opens in new tab)</span></a></h2>
-<p>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.</p>
-<p><a href="https://community.alumni.harvard.edu/give/51724705" class="cta-button" target="_blank" rel="noopener noreferrer">Learn how <span aria-hidden="true">→</span><span class="sr-only"> (opens in new tab)</span></a></p>
-</div>
-</div>
-</div>
-</div>
+{{< gift-band >}}

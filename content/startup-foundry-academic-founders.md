@@ -28,7 +28,8 @@ eyebrow: "The IQSS Startup Foundry"
 <a href="{{< relref "startup-foundry-project-journey" >}}">
 <img src="../images/foundry-timeline-stages-all.png" class="wide" alt="6-stage project timeline, starting with Exploration and ending with Ship Sails">
 </a><h3><a href="{{< relref "startup-foundry-project-journey" >}}">A closer look at the typical project journey</a></h3>
+<div class="cta-band">
 <h3>Questions about the Startup Foundry?</h3>
-<p><a href="{{< relref "startup-foundry-faqs" >}}">Check out our FAQ</a></p>
-<p><a href="mailto:dkleiman@iq.harvard.edu">Contact the Startup Foundry team</a></p>
+<p class="button-row"><a class="button" href="{{< relref "startup-foundry-faqs" >}}">Check out our FAQ</a> <a class="button" href="mailto:dkleiman@iq.harvard.edu"><svg class="btn-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8 12 13 4 8V6l8 5 8-5zm0-4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>Contact the Startup Foundry team</a></p>
+</div>
 </div>

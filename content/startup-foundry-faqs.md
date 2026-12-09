@@ -116,6 +116,8 @@ eyebrow: "The IQSS Startup Foundry"
 <ul><li>“Will this hurt my standing as a scholar?”</li><li>“Will colleagues see this as a distraction or as ‘selling out’?”</li><li>“What if the startup fails in a public way?”</li></ul><p>We design projects so that they are additive to your scholarly profile, not in competition with it:</p><ul><li>The work typically builds on your existing research agenda and can open up new lines of inquiry, data, and collaborators</li><li>Success, in academic terms, is increased impact: your ideas, methods, and findings influencing policy, practice, and public debate at scale.</li><li>Even when a specific venture does not succeed as a business, the learning, data, and networks often feed back productively into your research and teaching.</li></ul><p>Most faculty remain full-time in their roles. They do not take on the CEO title; they do not run the day-to-day company. The reputational risk is low; the potential reputational upside-from demonstrable real-world impact—is high.</p>
 </div>
 </details>
+<div class="cta-band">
 <h3>Ready to get involved?</h3>
-<p><a href="mailto:dkleiman@iq.harvard.edu">Contact IQSS Startup Foundry Director Debi Kleiman</a></p>
+<p class="button-row"><a class="button" href="mailto:dkleiman@iq.harvard.edu"><svg class="btn-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8 12 13 4 8V6l8 5 8-5zm0-4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>Contact IQSS Startup Foundry Director Debi Kleiman</a></p>
+</div>
 </div>

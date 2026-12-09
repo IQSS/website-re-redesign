@@ -489,6 +489,35 @@
     vertical-align: -0.22em;
 }
 
+/* Closing call-to-action band, e.g. "Questions about the Startup
+   Foundry?" at the foot of each Foundry page (Liz, 2026-12-09, from the
+   Project Journey design): a pale full-width band (the .band shadow and
+   clip-path way), an orange heading styled like the page's h2s, and a
+   row of the site's buttons. */
+.rp-content .cta-band {
+    background: #ECF2F8;
+    box-shadow: 0 0 0 100vmax #ECF2F8;
+    clip-path: inset(0 -100vmax);
+    padding: 48px 0;
+    margin: 48px 0 0;
+}
+.rp-content .live-page .cta-band h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--orange-brand);
+}
+.rp-content .live-page .cta-band .button-row {
+    margin: 20px 0 0;
+}
+@media (max-width: 760px) {
+    .rp-content .cta-band { padding: 28px 0; }
+}
+
 /* Pages copied from live's 2026 redesign (Startup Foundry, ECEE). Their
    cards carry photos and illustrations, not 80px icons, and body images
    are capped so a 2880px logo does not fill the column. */

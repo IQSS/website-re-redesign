@@ -68,7 +68,8 @@ eyebrow: "The IQSS Startup Foundry"
 <p>Early-stage Investors provide startup capital and guidance to these emerging ventures in exchange for equity, helping them launch and grow. These investors are aligned with the IQSS Startup Foundry but external to it.</p>
 </div>
 </details>
+<div class="cta-band">
 <h3>Questions about the Startup Foundry?</h3>
-<p><a href="{{< relref "startup-foundry-faqs" >}}">Check out our FAQ</a></p>
-<p><a href="mailto:dkleiman@iq.harvard.edu">Contact Startup Foundry director Debi Kleiman</a></p>
+<p class="button-row"><a class="button" href="{{< relref "startup-foundry-faqs" >}}">Check out our FAQ</a> <a class="button" href="mailto:dkleiman@iq.harvard.edu"><svg class="btn-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8 12 13 4 8V6l8 5 8-5zm0-4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>Contact Startup Foundry director Debi Kleiman</a></p>
+</div>
 </div>

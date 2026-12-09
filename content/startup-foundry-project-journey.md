@@ -73,7 +73,7 @@ eyebrow: "The IQSS Startup Foundry"
 </div>
 </div>
 </div>
-<div class="pj-band pj-band--light pj-cta">
+<div class="cta-band">
 <h3>Questions about the Startup Foundry?</h3>
 <p class="button-row"><a class="button" href="{{< relref "startup-foundry-faqs" >}}">Check out our FAQ</a> <a class="button" href="mailto:dkleiman@iq.harvard.edu"><svg class="btn-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8 12 13 4 8V6l8 5 8-5zm0-4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>Contact Startup Foundry director Debi Kleiman</a></p>
 </div>
@@ -107,9 +107,8 @@ eyebrow: "The IQSS Startup Foundry"
 .resource-page .live-page .pj-band--light .card p { font-size: 16px; color: #444; }
 /* Tighter line spacing than the site's 1.7 for this text-heavy page (Liz, 2026-12-09). */
 .resource-page .live-page p, .resource-page .live-page li { line-height: 1.5; }
-/* Closing questions on the pale band: an orange site heading and the site's standard buttons. */
-.resource-page .live-page .pj-cta h3 { margin-top: 0; font-size: 28px; font-weight: 400; color: var(--orange-brand); line-height: 1.6; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
-.resource-page .live-page .pj-cta .button-row { margin: 20px 0 0; }
+/* The closing questions band (shared .cta-band) runs straight on from the last stage band. */
+.resource-page .live-page .pj-band + .cta-band { margin-top: -1px; }
 @media (max-width: 760px) {
   .resource-page .live-page .pj-band { padding: 28px 0; }
   .resource-page .live-page .pj-stage { grid-template-columns: 1fr; }

@@ -34,7 +34,7 @@ linkTitle: "IQSS Startup Foundry"
 <h2>Ready to Get Involved?</h2>
 <p><strong>Faculty:</strong> You do not need a business plan. You do not need to have decided that you want a startup. You only need one thing: a question about whether some part of your research might have a life outside the journal article.</p><p><strong>Entrepreneurs and industry experts:</strong> You do not need to bring a deal. You DO need to be willing to roll up your sleeves at the earliest, most uncertain stage, working in close collaboration with faculty and within Harvard’s environment.</p><p>We will start wherever you are—<a href="{{< relref "startup-foundry-project-journey" >}}">Stage 0 or Stage 3</a>—and work forward from there.</p>
 <ul class="sf-link-cards">
-<li><a href="mailto:dkleiman@iq.harvard.edu">Talk to the Foundry Team <span aria-hidden="true">→</span></a></li>
+<li><a href="mailto:dkleiman@iq.harvard.edu"><span class="sf-link-label"><svg class="sf-mail-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8 12 13 4 8V6l8 5 8-5zm0-4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>Talk to the Foundry Team</span> <span aria-hidden="true">→</span></a></li>
 <li><a href="{{< relref "startup-foundry-faqs" >}}">Foundry FAQ <span aria-hidden="true">→</span></a></li>
 <li><a href="{{< relref "startup-foundry-advisors" >}}">Board of Advisors and Executive Fellows <span aria-hidden="true">→</span></a></li>
 <li><a href="{{< relref "startup-foundry-stories" >}}">Startup Foundry Success Stories <span aria-hidden="true">→</span></a></li>
@@ -55,6 +55,9 @@ linkTitle: "IQSS Startup Foundry"
 .resource-page .live-page .sf-link-cards li::before { content: none; }
 .resource-page .live-page .sf-link-cards a { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; height: 100%; box-sizing: border-box; padding: 18px 20px; background: #fff; border: 1px solid #e5e5e5; border-top: 4px solid var(--orange-brand, #c4501b); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); color: #1e1e1e; font-weight: 600; line-height: 1.35; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
 .resource-page .live-page .sf-link-cards a span { color: var(--orange-brand, #c4501b); flex: none; }
+/* The label wrapper on the email card keeps the card's text colour; its envelope is orange like the arrow. */
+.resource-page .live-page .sf-link-cards a span.sf-link-label { color: inherit; flex: 1 1 auto; }
+.resource-page .live-page .sf-link-cards .sf-mail-icon { display: inline-block; width: 1.15em; height: 1.15em; margin-right: 8px; vertical-align: -0.22em; color: var(--orange-brand); }
 .resource-page .live-page .sf-link-cards a:hover,
 .resource-page .live-page .sf-link-cards a:focus-visible { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
 @media (max-width: 900px) { .resource-page .live-page .sf-link-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

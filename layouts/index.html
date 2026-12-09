@@ -7,7 +7,7 @@
 .res-card {
     display: block;
     text-decoration: none;
-    background: #fff;
+    background: var(--surface-raised);
     border-radius: 8px;
     padding: 22px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.18);
@@ -43,11 +43,11 @@
 }
 .res-card h3 {
     font-size: 17px;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin-bottom: 8px;
     text-align: center;
 }
-.res-card p { font-size: 14px; color: #555; line-height: 1.55; }
+.res-card p { font-size: 14px; color: var(--text-muted-b); line-height: 1.55; }
 /* A card whose copy carries its own links (Liz, 2026-12-08): the title link's
    ::after covers the card so the whole card still clicks through, and the
    copy's links sit above that cover so each stays clickable on its own. */
@@ -61,13 +61,13 @@
 .res-card--links p a {
     position: relative;
     z-index: 1;
-    color: var(--accent-dark-vibrant);
+    color: var(--link-on-surface);
     font-weight: 600;
     text-decoration: underline;
     text-underline-offset: 2px;
 }
 .res-card--links p a:hover,
-.res-card--links p a:focus-visible { color: var(--orange-brand); }
+.res-card--links p a:focus-visible { color: var(--orange-on-surface); }
 /* The See More card (Liz, 2026-12-08): no icon, its title and a navy button
    centred in the card, which stretches to the height of its neighbours. */
 .res-card--more {
@@ -128,11 +128,11 @@
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--font-dark-link);
+    color: var(--link-on-surface);
     margin-bottom: 3px;
 }
-.event-title { font-size: 16px; font-weight: 500; color: #333; line-height: 1.35; }
-.event-meta { font-size: 13px; color: #666; line-height: 1.5; }
+.event-title { font-size: 16px; font-weight: 500; color: var(--text-strong); line-height: 1.35; }
+.event-meta { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
 
 /* Single-column bands on small screens, as requested */
 @media (max-width: 768px) {
@@ -140,7 +140,7 @@
     .event-tile {
         border-radius: 0;
         background: transparent;
-        border-bottom: 1px solid #e8e8e8;
+        border-bottom: 1px solid var(--line-grey-200);
         padding: 16px 0;
         align-items: center;
     }
@@ -216,7 +216,7 @@
     width: 100%;
     aspect-ratio: 3 / 2;
     overflow: hidden;
-    background: #fff;
+    background: var(--surface-raised);
 }
 
 .home-news-image img {
@@ -224,7 +224,7 @@
     height: 100%;
     object-fit: cover;
     object-position: center 35%;
-    background: #fff;
+    background: var(--surface-raised);
 }
 
 .home-news-image img.graphic {
@@ -303,7 +303,7 @@
             <div class="home-hero-text">
             <p style="color:#fff;font-size:16px;opacity:0.8;margin-bottom:10px;">The Institute for Quantitative Social Science</p>
             <h1 style="color:#fff;font-size:42px;font-weight:300;margin-bottom:20px;max-width:700px;">Collaborating on better solutions for society's biggest challenges</h1>
-            <a href="{{ "about/" | relURL }}" style="color:var(--orange-brand);background:#fff;padding:12px 25px;border-radius:5px;text-decoration:none;font-weight:500;">Learn how we do it <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <a href="{{ "about/" | relURL }}" style="color:var(--orange-on-surface);background:var(--surface-raised);padding:12px 25px;border-radius:5px;text-decoration:none;font-weight:500;">Learn how we do it <span aria-hidden="true">→</span></a><!-- M-03 -->
             </div>
         </div>
     </div>
@@ -317,7 +317,7 @@
              height of the text beside it, from the "Harvard Ranked" line to the
              bottom of the Read the Story button (Liz, 2026-12-04), and shows the
              whole image, fitted, so the wordmark is never cut. -->
-        <div style="flex:0 0 200px;position:relative;min-height:133px;background:#fff;border-radius:12px;overflow:hidden;">
+        <div style="flex:0 0 200px;position:relative;min-height:133px;background:var(--surface-raised);border-radius:12px;overflow:hidden;">
             <img src="{{ "images/live/2026-07/nature%20logo.jpg" | absURL }}" alt="Nature journal logo" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;border-radius:0;margin:0;" />
         </div>
         <div style="flex:1;min-width:200px;">
@@ -330,32 +330,32 @@
 </div>
 
 <!-- Latest News Section -->
-<div class="home-section" style="background:#fff;">
+<div class="home-section" style="background:var(--surface-raised);">
     <div class="container">
         <div class="home-section-hdr">
-            <h2 class="home-h2" style="font-weight:400;color:var(--orange-brand);margin:0;">Latest News</h2>
-            <a href="{{ "news/" | relURL }}" style="color:var(--orange-brand);text-decoration:none;font-weight:500;">All News <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <h2 class="home-h2" style="font-weight:400;color:var(--orange-on-surface);margin:0;">Latest News</h2>
+            <a href="{{ "news/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;">All News <span aria-hidden="true">→</span></a><!-- M-03 -->
         </div>
         <div class="home-grid">
             <a href="{{ "news/dataverse-project-launches-redesigned-website/" | relURL }}" aria-label="Dataverse Project launches redesigned website — November 9, 2026" style="text-decoration:none;color:inherit;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform 0.3s;">
                 <div class="home-news-image"><img loading="lazy" class="graphic" style="--w:117.45%;--h:117.45%;--l:-8.72%;--t:-9.60%" src="{{ "images/live/harvard-iqss/files/dataverse_logo_600x400.jpg" | absURL }}" alt="The Dataverse Project with 3-circle logo" /></div><!-- M-05 -->
                 <div style="padding:15px;">
-                    <div style="font-size:0.85rem;color:#888;"><time datetime="2026-11-09">November 9, 2026</time></div><!-- M-02, M-04 -->
-                    <div style="font-size:16px;font-weight:500;color:#333;margin-top:5px;">Dataverse Project launches redesigned website</div>
+                    <div style="font-size:0.85rem;color:var(--text-faint-b);"><time datetime="2026-11-09">November 9, 2026</time></div><!-- M-02, M-04 -->
+                    <div style="font-size:16px;font-weight:500;color:var(--text-strong);margin-top:5px;">Dataverse Project launches redesigned website</div>
                 </div>
             </a>
             <a href="{{ "news/looking-back-cgas-20th-anniversary-conference/" | relURL }}" aria-label="Looking Back on CGA’s 20th Anniversary Conference — November 5, 2026" style="text-decoration:none;color:inherit;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform 0.3s;">
                 <div class="home-news-image"><img loading="lazy" src="{{ "images/live/2026-11/CGA%20conference%202026%20Peter%20Bol%20speaking_J%20Blossom%20photog.png" | absURL }}" alt="Peter Bol addresses the conference audience" /></div><!-- M-05 -->
                 <div style="padding:15px;">
-                    <div style="font-size:0.85rem;color:#888;"><time datetime="2026-11-05">November 5, 2026</time></div><!-- M-02, M-04 -->
-                    <div style="font-size:16px;font-weight:500;color:#333;margin-top:5px;">Looking Back on CGA’s 20th Anniversary Conference</div>
+                    <div style="font-size:0.85rem;color:var(--text-faint-b);"><time datetime="2026-11-05">November 5, 2026</time></div><!-- M-02, M-04 -->
+                    <div style="font-size:16px;font-weight:500;color:var(--text-strong);margin-top:5px;">Looking Back on CGA’s 20th Anniversary Conference</div>
                 </div>
             </a>
             <a href="{{ "news/why-courts-sometimes-undermine-democracy/" | relURL }}" aria-label="Why Courts Sometimes Undermine Democracy — October 29, 2026" style="text-decoration:none;color:inherit;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform 0.3s;">
                 <div class="home-news-image"><img loading="lazy" style="object-position: 50% 95%" src="{{ "images/live/2026-11/justice-scale-nellie-adamyan-unsplash.jpg" | absURL }}" alt="Close-up of scales of justice with a broken chain" /></div><!-- M-05 -->
                 <div style="padding:15px;">
-                    <div style="font-size:0.85rem;color:#888;"><time datetime="2026-10-29">October 29, 2026</time></div><!-- M-02, M-04 -->
-                    <div style="font-size:16px;font-weight:500;color:#333;margin-top:5px;">Why Courts Sometimes Undermine Democracy</div>
+                    <div style="font-size:0.85rem;color:var(--text-faint-b);"><time datetime="2026-10-29">October 29, 2026</time></div><!-- M-02, M-04 -->
+                    <div style="font-size:16px;font-weight:500;color:var(--text-strong);margin-top:5px;">Why Courts Sometimes Undermine Democracy</div>
                 </div>
             </a>
         </div>
@@ -366,37 +366,37 @@
      below; change "if false" to "if true" to bring it back. */ -}}
 {{ if false }}
 <!-- Funding Opportunities Section -->
-<div class="home-section" style="background:#f8f9fa;">
+<div class="home-section" style="background:var(--surface-sunken);">
     <div class="container">
         <div class="home-section-hdr">
-            <h2 class="home-h2" style="font-weight:400;color:var(--orange-brand);margin:0;">Funding Opportunities</h2>
-            <a href="{{ "funding/" | relURL }}" style="color:var(--orange-brand);text-decoration:none;font-weight:500;">View all funding opportunities <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <h2 class="home-h2" style="font-weight:400;color:var(--orange-on-surface);margin:0;">Funding Opportunities</h2>
+            <a href="{{ "funding/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;">View all funding opportunities <span aria-hidden="true">→</span></a><!-- M-03 -->
         </div>
         <div class="home-grid">
-            <a href="{{ "research-resources/undergraduate-research-scholars/" | relURL }}" style="text-decoration:none;color:inherit;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+            <a href="{{ "research-resources/undergraduate-research-scholars/" | relURL }}" style="text-decoration:none;color:inherit;background:var(--surface-raised);border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
                 <div style="padding:20px;">
-                    <span style="font-size:0.8rem;background:#FFF3E8;color:var(--orange-brand);padding:3px 8px;border-radius:10px;"><span aria-hidden="true">▸ </span>For Faculty</span><!-- M-02, M-07 -->
-                    <h3 style="font-size:18px;color:#333;margin:12px 0 8px;">Undergraduate Research Scholars Program</h3>
+                    <span style="font-size:0.8rem;background:var(--surface-brand-tint);color:var(--orange-on-surface);padding:3px 8px;border-radius:10px;"><span aria-hidden="true">▸ </span>For Faculty</span><!-- M-02, M-07 -->
+                    <h3 style="font-size:18px;color:var(--text-strong);margin:12px 0 8px;">Undergraduate Research Scholars Program</h3>
                     {{/* On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the hidden attribute. */}}
-                    <p hidden style="font-size:14px;color:#666;line-height:1.6;">Harvard College students gain research experience with faculty across the University.</p><!-- M-09: line-height 1.5→1.6 -->
+                    <p hidden style="font-size:14px;color:var(--text-muted);line-height:1.6;">Harvard College students gain research experience with faculty across the University.</p><!-- M-09: line-height 1.5→1.6 -->
                     <div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
                 </div>
             </a>
-            <a href="{{ "funding-travel-grants/" | relURL }}" style="text-decoration:none;color:inherit;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+            <a href="{{ "funding-travel-grants/" | relURL }}" style="text-decoration:none;color:inherit;background:var(--surface-raised);border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
                 <div style="padding:20px;">
-                    <span style="font-size:0.8rem;background:#FFF3E8;color:var(--orange-brand);padding:3px 8px;border-radius:10px;"><span aria-hidden="true">▸ </span>For Graduate Students</span><!-- M-02, M-07 -->
-                    <h3 style="font-size:18px;color:#333;margin:12px 0 8px;">Travel Grants</h3>
+                    <span style="font-size:0.8rem;background:var(--surface-brand-tint);color:var(--orange-on-surface);padding:3px 8px;border-radius:10px;"><span aria-hidden="true">▸ </span>For Graduate Students</span><!-- M-02, M-07 -->
+                    <h3 style="font-size:18px;color:var(--text-strong);margin:12px 0 8px;">Travel Grants</h3>
                     {{/* On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the hidden attribute. */}}
-                    <p hidden style="font-size:14px;color:#666;line-height:1.6;">Support travel for presentations at professional conferences relevant to research.</p><!-- M-09 -->
+                    <p hidden style="font-size:14px;color:var(--text-muted);line-height:1.6;">Support travel for presentations at professional conferences relevant to research.</p><!-- M-09 -->
                     <div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
                 </div>
             </a>
-            <a href="{{ "funding-research-grants/" | relURL }}" style="text-decoration:none;color:inherit;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+            <a href="{{ "funding-research-grants/" | relURL }}" style="text-decoration:none;color:inherit;background:var(--surface-raised);border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
                 <div style="padding:20px;">
-                    <span style="font-size:0.8rem;background:#FFF3E8;color:var(--orange-brand);padding:3px 8px;border-radius:10px;"><span aria-hidden="true">▸ </span>For Graduate Students</span><!-- M-02, M-07 -->
-                    <h3 style="font-size:18px;color:#333;margin:12px 0 8px;">Research Grants</h3>
+                    <span style="font-size:0.8rem;background:var(--surface-brand-tint);color:var(--orange-on-surface);padding:3px 8px;border-radius:10px;"><span aria-hidden="true">▸ </span>For Graduate Students</span><!-- M-02, M-07 -->
+                    <h3 style="font-size:18px;color:var(--text-strong);margin:12px 0 8px;">Research Grants</h3>
                     {{/* On hold (Liz, 2026-12-09): to reopen, remove the on-hold block and the hidden attribute. */}}
-                    <p hidden style="font-size:14px;color:#666;line-height:1.5;">Funding to support ongoing or future dissertation research activities.</p>
+                    <p hidden style="font-size:14px;color:var(--text-muted);line-height:1.5;">Funding to support ongoing or future dissertation research activities.</p>
                     <div class="on-hold"><span class="on-hold__label">ON HOLD</span><p>We hope to offer this funding opportunity again in the future.</p></div>
                 </div>
             </a>
@@ -406,17 +406,17 @@
 
 {{ end }}
 <!-- Our Impact Section -->
-<div class="home-section" style="background:#f8f9fa;">
+<div class="home-section" style="background:var(--surface-sunken);">
     <div class="container">
-        <h2 class="home-h2" style="font-weight:400;color:var(--orange-brand);margin-bottom:30px;">Our Impact</h2>
+        <h2 class="home-h2" style="font-weight:400;color:var(--orange-on-surface);margin-bottom:30px;">Our Impact</h2>
         <div class="home-impact-flex">
             <div class="home-impact-img">
                 <img src="{{ "images/home-impact-flight.jpg" | absURL }}" alt="Flight attendant" />
             </div>
             <div class="home-impact-body">
-                <h3 style="font-size:22px;color:#333;margin-bottom:15px;">Investigating Flight Attendants' Safety</h3>
-                <p style="font-size:16px;line-height:1.6;color:#444;">The longest-running longitudinal study of its kind, led by Dr. Eileen McNeely at IQSS. Laboratory tests found harmful substances on airline uniforms, connecting them to reports of debilitating medical issues. Findings provided evidence in a class action lawsuit holding the manufacturer accountable.</p>
-                <a href="{{ "our-impact/" | relURL }}" style="color:var(--orange-brand);text-decoration:none;font-weight:500;margin-top:15px;display:inline-block;">See more impact stories <span aria-hidden="true">→</span></a><!-- M-03 -->
+                <h3 style="font-size:22px;color:var(--text-strong);margin-bottom:15px;">Investigating Flight Attendants' Safety</h3>
+                <p style="font-size:16px;line-height:1.6;color:var(--text-body);">The longest-running longitudinal study of its kind, led by Dr. Eileen McNeely at IQSS. Laboratory tests found harmful substances on airline uniforms, connecting them to reports of debilitating medical issues. Findings provided evidence in a class action lawsuit holding the manufacturer accountable.</p>
+                <a href="{{ "our-impact/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;margin-top:15px;display:inline-block;">See more impact stories <span aria-hidden="true">→</span></a><!-- M-03 -->
             </div>
         </div>
     </div>
@@ -461,11 +461,11 @@
 </div>
 
 <!-- Upcoming Events Section -->
-<div class="home-section" style="background:#fff;">
+<div class="home-section" style="background:var(--surface-raised);">
     <div class="container">
         <div class="home-section-hdr">
-            <h2 class="home-h2" style="font-weight:400;color:var(--orange-brand);margin:0;">Upcoming Events</h2>
-            <a href="{{ "events/" | relURL }}" style="color:var(--orange-brand);text-decoration:none;font-weight:500;">View All Events <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <h2 class="home-h2" style="font-weight:400;color:var(--orange-on-surface);margin:0;">Upcoming Events</h2>
+            <a href="{{ "events/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;">View All Events <span aria-hidden="true">→</span></a><!-- M-03 -->
         </div>
         {{/* Two-column tile grid, collapsing to single-column bands on small
              screens. Sized for up to 12 tiles; currently six, which is every

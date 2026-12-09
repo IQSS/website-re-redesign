@@ -4,7 +4,7 @@
         <div class="container">
             <ol style="list-style:none;display:flex;gap:6px;align-items:center;padding:0;margin:0;">
                 <li><a href="{{ .Site.Home.RelPermalink }}">Home</a></li>
-                <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
+                <li aria-hidden="true" style="color:var(--text-faint);">&rsaquo;</li>
                 <li><span aria-current="page">{{ .Title }}</span></li>
             </ol>
         </div>
@@ -37,29 +37,29 @@
 .rp-subtitle { font-size: 18px; margin-top: 15px; opacity: 0.9; max-width: 750px; line-height: 1.6; }
 
 .rp-breadcrumb {
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     padding: 15px 0;
-    border-bottom: 1px solid #e5e5e5;
+    border-bottom: 1px solid var(--border-hair);
     font-size: 14px;
 }
-.rp-breadcrumb a { color: #1a3a5c; text-decoration: none; }
+.rp-breadcrumb a { color: var(--text-navy); text-decoration: none; }
 .rp-breadcrumb a:hover { text-decoration: underline; }
-.rp-breadcrumb span { color: #666; }
+.rp-breadcrumb span { color: var(--text-muted); }
 
 .rp-content { padding: 60px 0 0; }
 .rp-content .container { max-width: 1000px; }
 
 .rp-content h2 {
-    font-size: 28px; font-weight: 400; color: #1a3a5c;
+    font-size: 28px; font-weight: 400; color: var(--text-navy);
     margin: 50px 0 20px 0; padding-bottom: 10px;
-    border-bottom: 2px solid #e8eef4;
+    border-bottom: 2px solid var(--line-cool-150);
 }
 .rp-content h2:first-child { margin-top: 0; }
-.rp-content h3 { font-size: 20px; font-weight: 600; color: #333; margin: 25px 0 10px 0; }
-.rp-content p { font-size: 16px; line-height: 1.7; color: #444; margin-bottom: 15px; }
+.rp-content h3 { font-size: 20px; font-weight: 600; color: var(--text-strong); margin: 25px 0 10px 0; }
+.rp-content p { font-size: 16px; line-height: 1.7; color: var(--text-body); margin-bottom: 15px; }
 .rp-content ul, .rp-content ol { margin: 15px 0; padding-left: 25px; }
-.rp-content li { font-size: 16px; line-height: 1.7; color: #444; margin-bottom: 8px; }
-.rp-content a { color: #1a3a5c; text-decoration: none; }
+.rp-content li { font-size: 16px; line-height: 1.7; color: var(--text-body); margin-bottom: 8px; }
+.rp-content a { color: var(--text-navy); text-decoration: none; }
 .rp-content a:hover { text-decoration: underline; }
 
 .rp-content pre {
@@ -72,12 +72,12 @@
     font-size: 14px;
 }
 .rp-content p code, .rp-content li code {
-    background: #eef2f7; color: #1a3a5c; padding: 2px 6px;
+    background: var(--panel-cool-300); color: var(--text-navy); padding: 2px 6px;
     border-radius: 3px; font-size: 13px;
 }
 
 .rp-content .info-box {
-    background: #eef4fb; border-left: 4px solid #1a3a5c;
+    background: var(--panel-cool-200); border-left: 4px solid #1a3a5c;
     padding: 20px 25px; margin: 25px 0; border-radius: 0 8px 8px 0;
 }
 .rp-content .info-box p { margin: 0; }
@@ -87,16 +87,16 @@
     gap: 20px; margin: 25px 0;
 }
 .rp-content .card {
-    background: #fff; border: 1px solid #dce6f0; border-radius: 8px;
+    background: var(--surface-raised); border: 1px solid var(--line-cool-300); border-radius: 8px;
     padding: 22px; text-align: left;
     box-shadow: 0 2px 8px rgba(0,0,0,0.05);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .rp-content .card:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,0.1); }
-.rp-content .card h3 { margin: 0 0 10px 0; font-size: 17px; color: #1a3a5c; }
-.rp-content .card p { font-size: 14px; color: #555; margin: 0; }
+.rp-content .card h3 { margin: 0 0 10px 0; font-size: 17px; color: var(--text-navy); }
+.rp-content .card p { font-size: 14px; color: var(--text-muted-b); margin: 0; }
 
-.rp-content hr { border: none; border-top: 1px solid #e5e5e5; margin: 50px 0; }
+.rp-content hr { border: none; border-top: 1px solid var(--border-hair); margin: 50px 0; }
 
 @media (max-width: 768px) {
     .rp-header h1 { font-size: 30px; }

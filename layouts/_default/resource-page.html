@@ -193,14 +193,14 @@
 }
 
 .rp-breadcrumb {
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     padding: 15px 0;
-    border-bottom: 1px solid #e5e5e5;
+    border-bottom: 1px solid var(--border-hair);
     font-size: 14px;
 }
 
 .rp-breadcrumb a {
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     text-decoration: none;
 }
 
@@ -209,7 +209,7 @@
 }
 
 .rp-breadcrumb span {
-    color: #666;
+    color: var(--text-muted);
 }
 
 .rp-content {
@@ -223,10 +223,10 @@
 .rp-content h2 {
     font-size: 28px;
     font-weight: 400;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin: 40px 0 20px 0;
     padding-bottom: 10px;
-    border-bottom: 2px solid #f0f0f0;
+    border-bottom: 2px solid var(--border-soft);
 }
 
 .rp-content h2:first-child {
@@ -236,14 +236,14 @@
 .rp-content h3 {
     font-size: 20px;
     font-weight: 600;
-    color: #333;
+    color: var(--text-strong);
     margin: 25px 0 10px 0;
 }
 
 .rp-content p {
     font-size: 16px;
     line-height: 1.7;
-    color: #444;
+    color: var(--text-body);
     margin-bottom: 15px;
 }
 
@@ -255,12 +255,12 @@
 .rp-content li {
     font-size: 16px;
     line-height: 1.7;
-    color: #444;
+    color: var(--text-body);
     margin-bottom: 8px;
 }
 
 .rp-content a {
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     text-decoration: none;
 }
 
@@ -276,7 +276,7 @@
 }
 
 .rp-content .info-box {
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     border-left: 4px solid #CC5500;
     padding: 20px 25px;
     margin: 25px 0;
@@ -295,8 +295,8 @@
 }
 
 .rp-content .card {
-    background: #fff;
-    border: 1px solid #e5e5e5;
+    background: var(--surface-raised);
+    border: 1px solid var(--border-hair);
     border-radius: 8px;
     padding: 25px;
     text-align: center;
@@ -319,12 +319,12 @@
 .rp-content .card h3 {
     margin: 0 0 10px 0;
     font-size: 18px;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 
 .rp-content .card p {
     font-size: 14px;
-    color: #666;
+    color: var(--text-muted);
     margin: 0;
 }
 
@@ -350,12 +350,12 @@
 .rp-content .team-member h3 {
     font-size: 16px;
     margin: 5px 0;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 
 .rp-content .team-member .role {
     font-size: 14px;
-    color: #666;
+    color: var(--text-muted);
 }
 
 .rp-content .testimonial-grid {
@@ -366,8 +366,8 @@
 }
 
 .rp-content .testimonial-card {
-    background: #fff;
-    border: 1px solid #e5e5e5;
+    background: var(--surface-raised);
+    border: 1px solid var(--border-hair);
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
@@ -406,7 +406,7 @@
 .rp-content .testimonial-body p {
     font-size: 15px;
     line-height: 1.6;
-    color: #444;
+    color: var(--text-body);
     font-style: italic;
     margin-bottom: 15px;
     flex: 1;
@@ -414,13 +414,13 @@
 
 .rp-content .testimonial-author {
     font-size: 16px;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin-bottom: 2px;
 }
 
 .rp-content .testimonial-affiliation {
     font-size: 14px;
-    color: #666;
+    color: var(--text-muted);
 }
 
 .rp-content .cta-button {
@@ -441,7 +441,7 @@
 }
 
 .rp-content .contact-info {
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     padding: 25px;
     border-radius: 8px;
     margin: 30px 0;
@@ -495,7 +495,7 @@
    clip-path way), an orange heading styled like the page's h2s, and a
    row of the site's buttons. */
 .rp-content .cta-band {
-    background: #ECF2F8;
+    background: var(--surface-tint);
     box-shadow: 0 0 0 100vmax #ECF2F8;
     clip-path: inset(0 -100vmax);
     padding: 48px 0;
@@ -505,11 +505,11 @@
     margin-top: 0;
     margin-bottom: 20px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #f0f0f0;
+    border-bottom: 2px solid var(--border-soft);
     font-size: 28px;
     font-weight: 400;
     line-height: 1.6;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 .rp-content .live-page .cta-band .button-row {
     margin: 20px 0 0;
@@ -850,13 +850,13 @@
 .rp-article__body .rp-lede { font-size: 21px; line-height: 1.5; margin-bottom: 20px; }
 .rp-article__body .rp-lede p { font-size: inherit; }
 .rp-article__body figure { margin: 24px 0; }
-.rp-article__body figcaption { font-size: 15px; line-height: 1.45; color: #555; margin-top: 8px; }
+.rp-article__body figcaption { font-size: 15px; line-height: 1.45; color: var(--text-muted-b); margin-top: 8px; }
 .rp-article__body .rp-extra { clear: both; margin-top: 32px; }
 .rp-article__body .rp-cta {
     clear: both;
     margin: 40px 0 8px;
     padding: 28px 32px;
-    background: #f4f4f4;
+    background: var(--panel-grey-100);
     border-left: 4px solid var(--orange-brand);
 }
 .rp-article__body .rp-cta h2,
@@ -874,7 +874,7 @@
 .rp-article__body .rp-cta__link { font-weight: 600; }
 .rp-article__body .rp-cards-block { clear: both; margin-top: 40px; }
 .rp-article__body .rp-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
-.rp-article__body .rp-card { display: block; text-decoration: none; color: inherit; background: #f4f4f4; }
+.rp-article__body .rp-card { display: block; text-decoration: none; color: inherit; background: var(--panel-grey-100); }
 .rp-article__body .rp-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin: 0; }
 .rp-article__body .rp-card__title { display: block; padding: 14px 16px; font-weight: 600; text-align: center; }
 .rp-article__body .rp-card:hover .rp-card__title { text-decoration: underline; }
@@ -884,7 +884,7 @@
 .rp-article__body .rp-files { clear: both; margin-top: 32px; }
 .rp-article__body .rp-files ul { list-style: none; padding: 0; }
 .rp-article__body .rp-files li { margin: 0 0 8px; }
-.rp-lead__caption { font-size: 14px; color: #555; margin: 8px 0 0; }
+.rp-lead__caption { font-size: 14px; color: var(--text-muted-b); margin: 8px 0 0; }
 
 /* App-store badges side by side, as live shows them (Reserve Desk Space). */
 .rp-content .app-badges {
@@ -989,7 +989,7 @@
     align-items: center;
     margin: 32px 0;
     padding: 32px 36px;
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     border-radius: 10px;
 }
 
@@ -1023,7 +1023,7 @@
     border: 0;
     font-size: 21px;
     line-height: 1.5;
-    color: #1e1e1e;
+    color: var(--text-ink);
 }
 
 .rp-content .quote-card__quote p { margin: 0 0 0.6em; }
@@ -1039,12 +1039,12 @@
 .rp-content .quote-card__name {
     font-weight: 700;
     font-size: 16px;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 
 .rp-content .quote-card__attribution {
     font-size: 14px;
-    color: #555;
+    color: var(--text-muted-b);
 }
 
 .rp-content .quote-card .quote-card__link {
@@ -1117,7 +1117,7 @@
    2026-12-09). Pairs with button--lg for rapidPeer's larger size. */
 .rp-content a.button.button--light {
     background: var(--accent-light-regular);
-    color: var(--accent-dark-vibrant);
+    color: var(--link-on-surface);
     border: 2px solid var(--accent-dark-vibrant);
 }
 @media (max-width: 520px) {
@@ -1384,8 +1384,8 @@
     padding: 10px 18px;
     border: 1px solid var(--orange-brand);
     border-radius: 5px;
-    background: #fff;
-    color: var(--font-dark-text);
+    background: var(--surface-raised);
+    color: var(--text-ink);
     font-weight: 600;
     text-decoration: none;
     transition: background 0.2s ease, color 0.2s ease;
@@ -1469,7 +1469,7 @@
     padding: 0;
     border: 0;
     background: none;
-    color: var(--accent-dark-vibrant);
+    color: var(--link-on-surface);
     font: inherit;
     text-align: inherit;
     text-decoration: underline;
@@ -1501,7 +1501,7 @@
 .rp-content .tribute__more:focus-visible,
 .rp-content .tribute__less:hover,
 .rp-content .tribute__less:focus-visible {
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 
 .rp-content .tribute__full:focus {
@@ -1540,7 +1540,7 @@
 .rp-content .tribute__name {
     margin-left: 24px;
     font-weight: 600;
-    color: var(--accent-dark-vibrant);
+    color: var(--link-on-surface);
 }
 
 
@@ -1590,7 +1590,7 @@
 
 .rp-content .live-page blockquote footer {
     font-size: 14px;
-    color: #666;
+    color: var(--text-muted);
     margin-top: 8px;
 }
 

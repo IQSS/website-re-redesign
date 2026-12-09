@@ -100,7 +100,7 @@ subtitle: "Follow us on multiple platforms for the latest news on what’s happe
   transition: transform .15s ease, background-color .15s ease;
 }
 .resource-page .cwu-logos a:hover,
-.resource-page .cwu-logos a:focus-visible { background: #f2f2f2; transform: translateY(-2px); }
+.resource-page .cwu-logos a:focus-visible { background: var(--panel-grey-200); transform: translateY(-2px); }
 .resource-page .cwu-logos img { width: auto; max-width: none; margin: 0; border-radius: 0; display: block; }
 
 /* Section 3: Juicer feed. */
@@ -137,7 +137,7 @@ subtitle: "Follow us on multiple platforms for the latest news on what’s happe
     backdrop-filter: blur(4px);
   }
   .resource-page .cwu-logos a:hover,
-  .resource-page .cwu-logos a:focus-visible { background: #fff; }
+  .resource-page .cwu-logos a:focus-visible { background: var(--surface-raised); }
 }
 </style>
 

@@ -17,9 +17,9 @@
         <div class="container">
             <ol style="list-style:none;display:flex;gap:6px;align-items:center;padding:0;margin:0;">
                 <li><a href="{{ .Site.Home.RelPermalink }}">Home</a></li>
-                <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
+                <li aria-hidden="true" style="color:var(--text-faint);">&rsaquo;</li>
                 <li><a href="{{ "events/" | relURL }}">Events</a></li>
-                <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
+                <li aria-hidden="true" style="color:var(--text-faint);">&rsaquo;</li>
                 <li><span aria-current="page">{{ .Title }}</span></li>
             </ol>
         </div>
@@ -127,7 +127,7 @@
 
 /* The breadcrumb sits above the title, directly under the primary menu. */
 .event-breadcrumb { padding: 14px 0 0; font-size: 14px; }
-.event-breadcrumb a { color: var(--font-dark-link); text-decoration: none; }
+.event-breadcrumb a { color: var(--link-on-surface); text-decoration: none; }
 .event-breadcrumb a:hover { text-decoration: underline; }
 .event-page .rp-header { padding: 10px 0 0; }
 
@@ -147,24 +147,24 @@
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: #5a6b7d;
+    color: var(--text-cool-400);
     margin-bottom: 6px;
 }
-.event-meta-group dd { margin: 0 0 2px; font-size: 15px; color: #444; line-height: 1.5; }
-.event-meta-strong { font-weight: 600; color: var(--font-dark-text) !important; }
-.event-meta-group dd a { color: var(--font-dark-link); text-decoration: none; }
+.event-meta-group dd { margin: 0 0 2px; font-size: 15px; color: var(--text-body); line-height: 1.5; }
+.event-meta-strong { font-weight: 600; color: var(--text-ink) !important; }
+.event-meta-group dd a { color: var(--link-on-surface); text-decoration: none; }
 .event-meta-group dd a:hover { text-decoration: underline; }
-.event-meta-note { font-size: 14px !important; color: #5a6b7d !important; }
+.event-meta-note { font-size: 14px !important; color: var(--text-cool-400) !important; }
 .event-meta-address { font-size: 14px !important; }
 .event-meta-link { margin-top: 8px !important; }
 .event-meta-link a { font-weight: 600; }
 
 /* See also: live's tag row, as pills. */
 .event-tags { margin: 36px 0 0; }
-.event-tags__label { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #5a6b7d; margin-bottom: 10px; }
+.event-tags__label { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-cool-400); margin-bottom: 10px; }
 .event-tags ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
-.event-tags a { display: inline-block; padding: 6px 14px; border-radius: 16px; background: var(--bg-light-base); color: var(--font-dark-text); font-size: 14px; text-decoration: none; }
-.event-tags a:hover, .event-tags a:focus-visible { background: #dfe8f1; color: var(--font-dark-link); }
+.event-tags a { display: inline-block; padding: 6px 14px; border-radius: 16px; background: var(--bg-light-base); color: var(--text-ink); font-size: 14px; text-decoration: none; }
+.event-tags a:hover, .event-tags a:focus-visible { background: var(--panel-cool-400); color: var(--link-on-surface); }
 
 /* Add to calendar: a disclosure, so it needs no script to open or close. */
 .addcal { position: relative; margin: 0 0 32px; display: inline-block; }
@@ -175,12 +175,12 @@
     cursor: pointer;
     list-style: none;
     padding: 9px 16px;
-    border: 1px solid #c9d4e0;
+    border: 1px solid var(--line-cool-500);
     border-radius: 6px;
-    background: #fff;
+    background: var(--surface-raised);
     font-size: 15px;
     font-weight: 600;
-    color: var(--font-dark-link);
+    color: var(--link-on-surface);
 }
 .addcal > summary::-webkit-details-marker { display: none; }
 .addcal > summary::after { content: "\25BE"; font-size: 11px; opacity: 0.7; }
@@ -197,8 +197,8 @@
     margin: 0;
     padding: 6px 0;
     list-style: none;
-    background: #fff;
-    border: 1px solid #d8e0e8;
+    background: var(--surface-raised);
+    border: 1px solid var(--line-cool-350);
     border-radius: 6px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
 }
@@ -206,11 +206,11 @@
     display: block;
     padding: 9px 16px;
     font-size: 15px;
-    color: var(--font-dark-text);
+    color: var(--text-ink);
     text-decoration: none;
 }
-.addcal__menu a:hover, .addcal__menu a:focus { background: var(--bg-light-base); color: var(--font-dark-link); }
-.addcal__hint { display: block; font-size: 12.5px; color: #6b7a88; margin-top: 2px; }
+.addcal__menu a:hover, .addcal__menu a:focus { background: var(--bg-light-base); color: var(--link-on-surface); }
+.addcal__hint { display: block; font-size: 12.5px; color: var(--text-cool-300); margin-top: 2px; }
 
 /* This week's content. h2 here is the event's own material and carries the
    most weight after the title; the series band below is deliberately lighter.
@@ -219,13 +219,13 @@
 .event-body h2 {
     font-size: 20px;
     font-weight: 600;
-    color: var(--font-dark-text);
+    color: var(--text-ink);
     margin: 28px 0 10px;
 }
 .event-body h2:first-child { margin-top: 0; }
 .event-body h3 { font-size: 17px; font-weight: 600; margin: 20px 0 8px; }
-.event-body p { font-size: 16px; line-height: 1.7; color: #444; margin-bottom: 14px; }
-.event-body a { color: var(--font-dark-link); }
+.event-body p { font-size: 16px; line-height: 1.7; color: var(--text-body); margin-bottom: 14px; }
+.event-body a { color: var(--link-on-surface); }
 
 @media (max-width: 600px) {
     .event-meta-panel { grid-template-columns: 1fr; gap: 18px; padding: 18px 20px; }

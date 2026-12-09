@@ -27,9 +27,9 @@
         <div class="container">
             <ol style="list-style:none;display:flex;gap:6px;align-items:center;padding:0;margin:0;">
                 <li><a href="{{ .Site.Home.RelPermalink }}">Home</a></li>
-                <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
+                <li aria-hidden="true" style="color:var(--text-faint);">&rsaquo;</li>
                 <li><a href="{{ "events/" | relURL }}">Events</a></li>
-                <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
+                <li aria-hidden="true" style="color:var(--text-faint);">&rsaquo;</li>
                 <li><span aria-current="page">{{ .Title }}</span></li>
             </ol>
         </div>
@@ -264,8 +264,8 @@
 .upev-page [hidden] { display: none !important; }
 .upev-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
 .upev-tab {
-    padding: 8px 16px; border: 1px solid #c9d4e0; border-radius: 6px; background: #fff;
-    font-size: 15px; font-weight: 600; color: var(--font-dark-link); cursor: pointer; text-decoration: none;
+    padding: 8px 16px; border: 1px solid var(--line-cool-500); border-radius: 6px; background: var(--surface-raised);
+    font-size: 15px; font-weight: 600; color: var(--link-on-surface); cursor: pointer; text-decoration: none;
 }
 .upev-tab[aria-pressed="true"] { background: var(--font-dark-link); border-color: var(--font-dark-link); color: #fff; }
 .upev-tab:hover { background: var(--bg-light-base); }
@@ -275,30 +275,30 @@
 
 .upev-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 20px; margin: 0 0 14px; }
 .upev-field { display: flex; flex-direction: column; gap: 5px; }
-.upev-field label { font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #5a6b7d; }
+.upev-field label { font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-cool-400); }
 .upev-field--search { flex: 1 1 260px; }
-.upev-field input, .upev-field select { padding: 8px 10px; border: 1px solid #c9d4e0; border-radius: 6px; font-size: 15px; background: #fff; }
+.upev-field input, .upev-field select { padding: 8px 10px; border: 1px solid var(--line-cool-500); border-radius: 6px; font-size: 15px; background: var(--surface-raised); }
 .upev-filters { flex: 1 1 100%; }
-.upev-filters > summary { display: inline-block; cursor: pointer; font-size: 15px; font-weight: 600; color: var(--font-dark-link); padding: 6px 0; }
+.upev-filters > summary { display: inline-block; cursor: pointer; font-size: 15px; font-weight: 600; color: var(--link-on-surface); padding: 6px 0; }
 .upev-filters__body { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 28px; padding: 14px 18px; margin-top: 6px; background: var(--bg-light-base); border-radius: 8px; }
 .upev-filters fieldset { border: 0; margin: 0; padding: 0; }
-.upev-filters legend { font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #5a6b7d; margin-bottom: 6px; }
+.upev-filters legend { font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-cool-400); margin-bottom: 6px; }
 .upev-check { display: flex; align-items: baseline; gap: 6px; font-size: 14.5px; padding: 3px 0; cursor: pointer; }
-.upev-check__n { color: #6b7a88; font-size: 13px; }
-.upev-clear, .upev-linkbtn { background: none; border: 0; padding: 0; font-size: 15px; font-weight: 600; color: var(--font-dark-link); text-decoration: underline; cursor: pointer; }
-.upev-count { font-size: 14px; color: #5a6b7d; margin: 6px 0 12px; }
+.upev-check__n { color: var(--text-cool-300); font-size: 13px; }
+.upev-clear, .upev-linkbtn { background: none; border: 0; padding: 0; font-size: 15px; font-weight: 600; color: var(--link-on-surface); text-decoration: underline; cursor: pointer; }
+.upev-count { font-size: 14px; color: var(--text-cool-400); margin: 6px 0 12px; }
 
 .upev-list { list-style: none; margin: 0; padding: 0; }
-.upev-card { padding: 20px 0; border-top: 1px solid #e3e8ee; }
-.upev-card:last-child { border-bottom: 1px solid #e3e8ee; }
-.upev-card__format { display: inline-block; margin: 0 0 6px; padding: 2px 10px; border-radius: 12px; background: var(--bg-light-base); font-size: 12.5px; font-weight: 600; color: #5a6b7d; }
+.upev-card { padding: 20px 0; border-top: 1px solid var(--line-cool-200); }
+.upev-card:last-child { border-bottom: 1px solid var(--line-cool-200); }
+.upev-card__format { display: inline-block; margin: 0 0 6px; padding: 2px 10px; border-radius: 12px; background: var(--bg-light-base); font-size: 12.5px; font-weight: 600; color: var(--text-cool-400); }
 .upev-card__title { font-size: 19px; font-weight: 600; margin: 0 0 6px; line-height: 1.35; }
-.upev-card__title a { color: var(--font-dark-link); text-decoration: none; }
+.upev-card__title a { color: var(--link-on-surface); text-decoration: none; }
 .upev-card__title a:hover { text-decoration: underline; }
-.upev-card__when { font-size: 14.5px; color: #444; margin: 0 0 6px; }
-.upev-card__when time { font-weight: 600; color: var(--font-dark-text); }
+.upev-card__when { font-size: 14.5px; color: var(--text-body); margin: 0 0 6px; }
+.upev-card__when time { font-weight: 600; color: var(--text-ink); }
 .upev-card__sep { color: #a3adb8; margin: 0 4px; }
-.upev-card__teaser { font-size: 14.5px; color: #555; line-height: 1.6; margin: 0; }
+.upev-card__teaser { font-size: 14.5px; color: var(--text-muted-b); line-height: 1.6; margin: 0; }
 
 @media (max-width: 600px) {
     .upev-tab--link { margin-left: 0; }

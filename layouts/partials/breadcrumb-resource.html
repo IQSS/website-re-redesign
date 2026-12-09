@@ -11,7 +11,7 @@
     <div class="container">
         <ol style="list-style:none;display:flex;gap:6px;align-items:center;padding:0;margin:0;">
             <li><a href="{{ .Site.Home.RelPermalink }}">Home</a></li>
-            <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
+            <li aria-hidden="true" style="color:var(--text-faint);">&rsaquo;</li>
             {{/* Derive the parent from where the page actually lives. This
                  used to hardcode "Research Resources", which was right for
                  the 17 pages under research-resources/ and wrong for the
@@ -29,7 +29,7 @@
                  titled "Affiliate Directory" but its profiles' crumb stays
                  "People". It falls back to Title wherever linkTitle is unset. */}}
             <li><a href="{{ $parent.RelPermalink }}">{{ $parent.LinkTitle }}</a></li>
-            <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
+            <li aria-hidden="true" style="color:var(--text-faint);">&rsaquo;</li>
             {{ end }}
             {{/* A page can shorten its own crumb with `crumb`, so a child of a
                  family does not repeat the family name: the Academic Founders

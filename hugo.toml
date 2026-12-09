@@ -207,6 +207,16 @@ summaryLength = 40
   url = "/research-resources/"
   weight = 30
 
+# Funding moved here from the black header bar (Liz, 2026-12-09), to free room
+# in that bar for the theme toggle. It is listed first because it was a
+# top-level item until now; move it by changing this weight alone. The page at
+# /funding/ did not move, and the footer still links to it directly.
+[[menu.main]]
+  parent = "resources"
+  name = "Funding"
+  url = "/funding/"
+  weight = 30
+
 [[menu.main]]
   parent = "resources"
   name = "Data Science Services"

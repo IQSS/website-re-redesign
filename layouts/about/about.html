@@ -177,7 +177,7 @@
 .about-hero {
     display: flex;
     min-height: 400px;
-    background: #f8f9fa;
+    background: var(--surface-sunken);
 }
 
 .hero-content {
@@ -185,13 +185,13 @@
     display: flex;
     align-items: center;
     padding: 40px 60px;
-    background: #f8f9fa;
+    background: var(--surface-sunken);
 }
 
 .hero-text h1 {
     font-size: 48px;
     font-weight: 300;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin-bottom: 20px;
     line-height: 1.2;
 }
@@ -199,7 +199,7 @@
 .hero-text p {
     font-size: 18px;
     line-height: 1.6;
-    color: #333;
+    color: var(--text-strong);
     max-width: 500px;
 }
 
@@ -216,7 +216,7 @@
 
 /* Director Section */
 .director-section {
-    background: #fff;
+    background: var(--surface-raised);
     padding: 60px 0 30px;
 }
 
@@ -240,7 +240,7 @@
 .director-title h2 {
     font-size: 32px;
     font-weight: 400;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin-bottom: 20px;
 }
 
@@ -248,7 +248,7 @@
     font-size: 16px;
     line-height: 1.7;
     margin-bottom: 20px;
-    color: #333;
+    color: var(--text-strong);
 }
 
 .director-description p strong {
@@ -268,7 +268,7 @@
     list-style: none;
     font-size: 16px;
     font-weight: 600;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 .director-more > summary::-webkit-details-marker { display: none; }
 .director-more > summary::after { content: "\25BE"; font-size: 11px; }
@@ -288,7 +288,7 @@
    stacks on the section's own padding, leaving a gap inside the expanded
    box that reads as part of it. */
 .director-more__body p:last-child { margin-bottom: 0; }
-.director-more__body a { color: var(--orange-brand); }
+.director-more__body a { color: var(--orange-on-surface); }
 
 .director-image {
     float: right;
@@ -312,7 +312,7 @@
 /* The heading is sr-only, so this band is just the image: its own padding is
    all that separates it from the bands above and below. */
 .mission-section {
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     padding: 30px 0;
 }
 
@@ -382,7 +382,7 @@
 /* Same background as the mission band above, so the two read as one grey
    block -- matching padding keeps that block evenly spaced inside. */
 .history-section {
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     padding: 30px 0;
 }
 
@@ -390,14 +390,14 @@
     text-align: center;
     font-size: 36px;
     font-weight: 400;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin-bottom: 40px;
 }
 
 .history-card {
     max-width: 1200px;
     margin: 0 auto;
-    background: #fff;
+    background: var(--surface-raised);
     padding: 40px;
     border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
@@ -411,7 +411,7 @@
     font-size: 16px;
     line-height: 1.7;
     margin-bottom: 20px;
-    color: #333;
+    color: var(--text-strong);
 }
 
 /* Otherwise it stacks on the card's own 40px padding. */
@@ -420,7 +420,7 @@
 }
 
 .history-text a {
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     text-decoration: none;
 }
 
@@ -443,7 +443,7 @@
 
 /* Learn More About IQSS Section */
 .learn-more-section {
-    background: #fff;
+    background: var(--surface-raised);
     padding: 60px 0;
 }
 
@@ -451,7 +451,7 @@
     text-align: center;
     font-size: 36px;
     font-weight: 400;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin-bottom: 40px;
 }
 
@@ -464,8 +464,8 @@
 }
 
 .learn-more-card {
-    background: #fff;
-    border: 1px solid #e5e5e5;
+    background: var(--surface-raised);
+    border: 1px solid var(--border-hair);
     border-radius: 8px;
     padding: 30px;
     text-align: center;
@@ -497,7 +497,7 @@
 }
 
 .card-content h3 a {
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     text-decoration: none;
     font-size: 20px;
     font-weight: 500;
@@ -508,14 +508,14 @@
 }
 
 .card-content p {
-    color: #666;
+    color: var(--text-muted);
     line-height: 1.6;
     font-size: 16px;
 }
 
 /* Become an Affiliate Section */
 .affiliate-section {
-    background: #f8f9fa;
+    background: var(--surface-sunken);
     padding: 60px 0;
 }
 
@@ -525,7 +525,7 @@
     margin: 0 auto;
     gap: 60px;
     align-items: center;
-    background: #fff;
+    background: var(--surface-raised);
     padding: 40px;
     border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
@@ -548,7 +548,7 @@
 .affiliate-text h2 {
     font-size: 32px;
     font-weight: 400;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin-bottom: 20px;
 }
 
@@ -556,7 +556,7 @@
     font-size: 16px;
     line-height: 1.7;
     margin-bottom: 30px;
-    color: #333;
+    color: var(--text-strong);
 }
 
 .affiliate-button {

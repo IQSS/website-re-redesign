@@ -10,11 +10,11 @@
                 {{ .Content }}
             </div>
             <div style="margin-top:30px;">
-                <a href="{{ "iqss-blog/" | relURL }}" style="color:var(--orange-brand);text-decoration:none;">← Back to Blog</a>
+                <a href="{{ "iqss-blog/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;">← Back to Blog</a>
             </div>
             <div class="blog-post-comments">
                 <h3>Discussion</h3>
-                <p style="font-size:14px;color:#666;">To comment on this post, reply in the <strong>#iqss-cool-ideas-blog</strong> Slack channel.</p>
+                <p style="font-size:14px;color:var(--text-muted);">To comment on this post, reply in the <strong>#iqss-cool-ideas-blog</strong> Slack channel.</p>
             </div>
         </div>
     </div>
@@ -23,12 +23,12 @@
 <style>
 .blog-post-page { margin: 0; padding: 0; }
 .blog-post-content { padding: 40px 0 60px; }
-.blog-post-meta { font-size: 14px; color: #888; margin-bottom: 10px; }
-.blog-post-page h1 { font-size: 32px; font-weight: 400; color: #333; margin-bottom: 25px; }
-.blog-post-body { font-size: 17px; line-height: 1.7; color: #444; }
+.blog-post-meta { font-size: 14px; color: var(--text-faint-b); margin-bottom: 10px; }
+.blog-post-page h1 { font-size: 32px; font-weight: 400; color: var(--text-strong); margin-bottom: 25px; }
+.blog-post-body { font-size: 17px; line-height: 1.7; color: var(--text-body); }
 .blog-post-body p { margin-bottom: 15px; }
-.blog-post-body a { color: var(--orange-brand); }
-.blog-post-comments { margin-top: 40px; padding-top: 30px; border-top: 2px solid #f0f0f0; }
-.blog-post-comments h3 { font-size: 20px; color: var(--orange-brand); margin-bottom: 20px; }
+.blog-post-body a { color: var(--orange-on-surface); }
+.blog-post-comments { margin-top: 40px; padding-top: 30px; border-top: 2px solid var(--border-soft); }
+.blog-post-comments h3 { font-size: 20px; color: var(--orange-on-surface); margin-bottom: 20px; }
 </style>
 {{ end }}

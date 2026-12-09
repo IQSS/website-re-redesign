@@ -3,6 +3,35 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {{/* Colour theme (Liz, 2026-12-09). This runs FIRST, before any stylesheet
+         or markup, and it has to: if the choice were applied later the reader
+         would see a white page flash before it went dark. It is deliberately
+         tiny, inline and synchronous for the same reason -- an external file
+         would be a network round trip during which the wrong theme is painted.
+
+         Three states, stored under "iqss-theme": "light", "dark", and the
+         default "system", which follows the operating system and keeps
+         following it if the reader changes it while the page is open. Anything
+         unrecognised, and any failure to read storage at all (private
+         browsing, storage disabled), falls back to "system", so the worst case
+         is the behaviour the reader would have had with no toggle at all.
+         The attribute is set on <html> because that is the only element that
+         exists this early. */}}
+    <script>
+    (function () {
+        var t;
+        try { t = localStorage.getItem('iqss-theme'); } catch (e) { t = null; }
+        if (t !== 'light' && t !== 'dark') { t = 'system'; }
+        document.documentElement.setAttribute('data-theme', t);
+    })();
+    </script>
+    <noscript><style>
+        /* The toggle cannot work without JavaScript, so it is hidden rather
+           than left there doing nothing. Dark mode itself still works: the
+           dark rules match :root:not([data-theme]) as well, so a reader with
+           no script still follows their operating system. */
+        .theme-toggle { display: none !important; }
+    </style></noscript>
     <title>{{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Kind "404" }}Page not found — IQSS Harvard{{ else if .Params.eyebrow }}{{ .Params.crumb | default .Title }} — {{ .Params.eyebrow }} — IQSS Harvard{{ else }}{{ .Title }} — IQSS Harvard{{ end }}</title><!-- M-10: page title first, short site suffix. Pages with an eyebrow (Startup Foundry subpages, Liz 2026-12-09) put the parent's name after the page's own. -->
     <meta name="description" content="{{ .Site.Params.description }}">
     {{ if .Site.Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}<!-- prototype: keep search engines off until this replaces iq.harvard.edu -->
@@ -90,9 +119,274 @@
                White is load-bearing — the compact mark's grey wordmark measures
                5.92:1 on white but only 1.3:1 on the orange, and the copper rings
                1.07:1, so the logo must clear the fade entirely. */
-            --header-base: var(--bg-light-core);
+            {{/* Written out rather than var(--bg-light-core), which it used
+                 to be and still equals. In dark mode --bg-light-core becomes
+                 a dark surface, and this band must NOT follow it there unless
+                 a light-on-dark logo exists to sit on it -- see the dark-logo
+                 block below, which is the only thing that darkens this. */}}
+            --header-base: #FFFFFF;
             --header-accent: var(--bg-dark-base);
+
+            /* ── Surface, text and border roles (Liz, 2026-12-09) ─────────
+               Added for dark mode. The designers' tokens above describe the
+               BRAND; these describe the PAGE -- what is a surface, what is
+               body text, what is a hairline -- which is the part that has to
+               invert. Every light value here is exactly the hardcoded colour
+               it replaced, so the light theme renders identically to before;
+               only the dark block further down differs.
+
+               Use these for page furniture. Keep using the brand tokens for
+               brand things: an orange band stays orange in both themes, and
+               white text on it stays white. */
+            --surface-page: #fff;          /* the page itself */
+            --surface-raised: #fff;        /* cards, dropdowns, search panel */
+            --surface-sunken: #f8f9fa;     /* inset panels, table stripes */
+            --surface-tint: #ECF2F8;       /* the pale blue wash */
+            --surface-footer: var(--harvard-black);
+
+            --text-strong: #333;           /* headings, body default */
+            --text-ink: #1E1E1E;          /* the near-black the designers call font-dark-text */
+            --text-body: #444;             /* paragraph text in cards */
+            --text-muted: #666;            /* captions, metadata */
+            --text-faint: #999;            /* fine print */
+            --text-on-dark: #ccc;          /* text on the footer and dark bars */
+
+            --border-soft: #f0f0f0;        /* faintest hairline */
+            --border-hair: #e5e5e5;        /* standard card and panel border */
+            --border-firm: #e3e3e3;        /* inputs and dropdown edges */
+
+            /* The light site grew several near-identical greys -- #555 beside
+               #666, #eee beside #f0f0f0, #f5f5f5 beside #f8f9fa. They are
+               almost certainly drift rather than intent, but merging them
+               would have quietly changed the light theme, which is not what
+               this piece of work is for. So each one keeps its own token and
+               its exact value. If the greys are ever audited and merged, these
+               can go; until then, do not "tidy" them into the ones above. */
+            --surface-sunken-b: #f5f5f5;
+            --surface-sunken-c: #e9ecef;
+            --surface-tint-b: #f0f4f8;
+
+            /* The pale orange wash behind category chips, the notice bar and
+               today's cell on the events calendar. In dark mode it cannot be
+               a pale tint at all -- it has to be a dark one that still reads
+               as "orange-ish", or the chips glow white on a dark page. */
+            --surface-brand-tint: #FFF3E8;
+            --surface-brand-tint-b: #fff7f2;
+
+            /* ── The long tail ────────────────────────────────────────────
+               The pre-dark-mode CSS had grown a spread of one-off hairlines,
+               panels and greys -- a dozen near-identical blue-greys across
+               the events pages alone. They are listed here as a numbered
+               scale rather than merged, for the same reason as the greys
+               above: every light value is EXACTLY what it replaced, so the
+               light theme is untouched, and only the dark column is new.
+               Higher number = darker in the light theme.
+
+               If these are ever rationalised into --border-hair and friends,
+               that is a deliberate visual change and wants Liz's eye on it.
+               It is not a tidy-up to do in passing. */
+            --line-cool-100: #eef1f4;
+            --line-cool-150: #e8eef4;
+            --line-cool-200: #e3e8ee;
+            --line-cool-300: #dce6f0;
+            --line-cool-350: #d8e0e8;
+            --line-cool-400: #d5dbe2;
+            --line-cool-450: #ccd3db;
+            --line-cool-500: #c9d4e0;
+            --line-cool-700: #8a9bb0;
+            --line-grey-100: #f5f5f5;
+            --line-grey-200: #e8e8e8;
+            --line-grey-250: #e6e6e6;
+            --line-grey-300: #d6d6d6;
+
+            --panel-cool-100: #fafbfc;
+            --panel-cool-200: #eef4fb;
+            --panel-cool-300: #eef2f7;
+            --panel-cool-400: #dfe8f1;
+            --panel-grey-100: #f4f4f4;
+            --panel-grey-200: #f2f2f2;
+            --panel-warm-100: #f6f5f3;
+            --panel-brand-100: #fbe3cd;
+
+            --text-cool-300: #6b7a88;
+            --text-cool-400: #5a6b7d;
+            --text-grey-550: #5a5a5a;
+            --text-navy: #1a3a5c;
+            --text-muted-b: #555;
+            --text-faint-b: #888;
+            --border-hair-b: #ddd;
+            --border-soft-b: #eee;
+
+            /* Brand colours as they appear ON A PAGE SURFACE, where they have
+               to carry contrast against the background rather than against
+               white. In dark mode both are lifted; see the dark block. */
+            --orange-on-surface: var(--orange-brand);
+            --link-on-surface: var(--font-dark-link);
+
+            color-scheme: light;
         }
+
+        {{/* ── Dark theme ────────────────────────────────────────────────
+             Written once and emitted twice, because a selector and a media
+             query cannot be combined in one rule: once for readers who have
+             explicitly chosen dark, and once for readers on "system" (the
+             default) whose operating system is asking for dark. Keeping it in
+             one Hugo variable means the two can never drift apart.
+
+             Charcoal rather than navy, at Liz's choice on 2026-12-09: the
+             site already defines #1E1E1E as --bg-dark-core and uses it for
+             the Harvard bar, and navy is spoken for as an accent.
+
+             The brand tokens are deliberately NOT inverted. Orange stays
+             orange. What changes is where orange has to sit on a page
+             surface, where #BF5803 on charcoal is too dim to read. */}}
+        {{ $dark := `
+            --surface-page: #1E1E1E;
+            --surface-raised: #262626;
+            --surface-sunken: #222;
+            --surface-tint: #233040;
+            --surface-footer: #141414;
+
+            --text-strong: #E8E8E8;
+            --text-ink: #F2F2F2;
+            --text-body: #DCDCDC;
+            --text-muted: #AFAFAF;
+            --text-faint: #949494;
+            --text-on-dark: #ccc;
+
+            --border-soft: #2E2E2E;
+            --border-hair: #3A3A3A;
+            --border-firm: #444;
+
+            --surface-sunken-b: #212121;
+            --surface-sunken-c: #2A2A2A;
+            --surface-tint-b: #233040;
+            --surface-brand-tint: #3A2410;
+            --surface-brand-tint-b: #33200E;
+
+            --line-cool-100: #2C333B;
+            --line-cool-150: #2E353E;
+            --line-cool-200: #303841;
+            --line-cool-300: #333B45;
+            --line-cool-350: #353D47;
+            --line-cool-400: #373F49;
+            --line-cool-450: #39414C;
+            --line-cool-500: #3B4450;
+            --line-cool-700: #4D596A;
+            --line-grey-100: #2A2A2A;
+            --line-grey-200: #333333;
+            --line-grey-250: #353535;
+            --line-grey-300: #3C3C3C;
+
+            --panel-cool-100: #212528;
+            --panel-cool-200: #202833;
+            --panel-cool-300: #222A33;
+            --panel-cool-400: #27313C;
+            --panel-grey-100: #232323;
+            --panel-grey-200: #2B2B2B;
+            --panel-warm-100: #262524;
+            --panel-brand-100: #3E2A14;
+
+            --text-cool-300: #9CA9B7;
+            --text-cool-400: #A7B4C2;
+            --text-grey-550: #B0B0B0;
+            --text-navy: #8FB3E0;
+            --text-muted-b: #B6B6B6;
+            --text-faint-b: #9E9E9E;
+            --border-hair-b: #3F3F3F;
+            --border-soft-b: #2B2B2B;
+
+            {{/* --orange-brand, --font-dark-link, --font-dark-text and
+                 --accent-dark-vibrant are deliberately NOT overridden in this
+                 block, even though they are the colours that read worst on a
+                 dark page. Each is used both as text AND as a background
+                 somewhere in these layouts -- navy is a link colour on one
+                 page and a band behind white text on another -- so lifting
+                 the token would fix the text and wreck the band. The text
+                 uses were pointed at the three roles below instead, which
+                 exist only for text and are safe to lift. Do not add those
+                 four back here; point new text at these. */}}
+            --orange-on-surface: #E8853A;
+            --link-on-surface: #8FB3E0;
+
+            --bg-light-base: #233040;
+            --bg-light-alternative: #222;
+            --bg-light-core: #262626;
+            --accent-light-regular: #233040;
+            --accent-light-vibrant: #262626;
+            --button-light-primary: #262626;
+            --button-light-secondary: #233040;
+
+            color-scheme: dark;
+        ` }}
+        {{/* ── The logo band in dark mode ───────────────────────────────
+             Liz asked on 2026-12-09 for the masthead to darken too, and is
+             supplying a light-on-dark IQSS logo. Until that file is in place
+             the band MUST stay white: the existing logo's grey wordmark
+             measures 1.3:1 on dark and the copper rings 1.07:1, so darkening
+             the band without the new asset would hide the logo entirely.
+
+             So this is driven by the file, not by a flag. Drop the artwork in
+             as static/images/iqss-logo-dark.png (wide) and, if there is one,
+             static/images/iqss-logo-gray-compact-dark.png (the compact mark
+             used below 900px), and the band darkens by itself on the next
+             build. Remove them and it reverts. Nothing else to change.
+             Transparent PNG at roughly the same proportions as the light
+             files -- iqss-logo.png is 1500x380, the compact one 1331x508. */}}
+        {{ $darkLogoWide := "images/iqss-logo-dark.png" }}
+        {{ $darkLogoCompact := "images/iqss-logo-gray-compact-dark.png" }}
+        {{ $hasDarkWide := fileExists (printf "static/%s" $darkLogoWide) }}
+        {{ $hasDarkCompact := fileExists (printf "static/%s" $darkLogoCompact) }}
+        {{ if $hasDarkWide }}
+        {{ $dark = printf "%s\n            --header-base: #1E1E1E;" $dark }}
+        {{ end }}
+
+        :root[data-theme="dark"] { {{ $dark | safeCSS }} }
+        @media (prefers-color-scheme: dark) {
+            {{/* :not([data-theme]) covers the reader with no JavaScript, for
+                 whom the inline script never ran and the attribute is absent.
+                 They get the system theme, which is the default anyway. */}}
+            :root[data-theme="system"],
+            :root:not([data-theme]) { {{ $dark | safeCSS }} }
+        }
+
+        {{ if $hasDarkWide }}
+        {{/* Both artworks are in the markup and CSS shows one, so flipping the
+             toggle swaps them instantly with no network request mid-click.
+             The rules are emitted once per dark root selector. */}}
+        {{/* The narrow-screen half depends on whether a compact dark mark
+             exists, so it is built once here and used by both blocks below. */}}
+        {{/* %[1]s is the dark root selector. The narrow-screen half differs
+             depending on whether a compact dark mark exists, so the whole
+             template is assembled once and rendered for each selector. */}}
+        {{ $tpl := `
+        %[1]s .iqss-logo .logo-wide { display: none; }
+        %[1]s .iqss-logo .logo-wide--dark { display: block; }
+        @media (max-width: 900px) {
+            %[1]s .iqss-logo .logo-wide--dark { display: none; }
+            %[2]s
+        }` }}
+        {{ $narrow := "" }}
+        {{ if $hasDarkCompact }}
+            {{ $narrow = "%[1]s .iqss-logo .logo-compact { display: none; }\n            %[1]s .iqss-logo .logo-compact--dark { display: block; }" }}
+        {{ else }}
+            {{/* No compact dark artwork yet. Below 900px the band therefore
+                 stays white and the existing grey compact mark is used:
+                 darkening it here would leave a 1.3:1 wordmark. Drop
+                 static/images/iqss-logo-gray-compact-dark.png in and this
+                 swaps itself for the branch above, with no other change. */}}
+            {{ $narrow = "%[1]s { --header-base: #FFFFFF; }" }}
+        {{ end }}
+        {{ $tpl = printf $tpl "%[1]s" $narrow }}
+
+        .iqss-logo .logo-wide--dark, .iqss-logo .logo-compact--dark { display: none; }
+
+        {{ printf $tpl ":root[data-theme=\"dark\"]" | safeCSS }}
+
+        @media (prefers-color-scheme: dark) {
+            {{ printf $tpl ":root[data-theme=\"system\"]" | safeCSS }}
+        }
+        {{ end }}
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -146,8 +440,11 @@
         body {
             font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             line-height: 1.6;
-            color: #333;
-            background: #fff;
+            color: var(--text-strong);
+            {{/* --surface-page, not --surface-raised. Both are white in the
+                 light theme, but in dark the page sits a shade below the
+                 cards on it, and that step is what gives a card its edge. */}}
+            background: var(--surface-page);
         }
 
 
@@ -253,6 +550,87 @@
         }
         .header-search-toggle:hover,
         .header-search-toggle[aria-expanded="true"] { text-decoration: underline; text-underline-offset: 3px; }
+
+        /* ── Theme toggle (Liz, 2026-12-09) ──────────────────────────────
+           Last item in the black bar, so it sits at the top right of every
+           page. A small icon button that opens a three-option menu rather
+           than a control that cycles on click: with three states, a cycling
+           button cannot say what the next press will do, and "system" is
+           impossible to signal at all. The menu is a radio group because the
+           three options are exactly that -- one of three, always one chosen.
+
+           The bar is --harvard-black in both themes, so this control needs no
+           dark variant of its own; the MENU does, and takes the same surface
+           tokens as the nav dropdowns. */
+        .theme-toggle { position: relative; margin-left: 20px; display: inline-flex; }
+        .theme-toggle__btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            padding: 0;
+            font: inherit;
+            color: #fff;
+            background: none;
+            border: 1px solid rgba(255,255,255,0.35);
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .theme-toggle__btn:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.6); }
+        .theme-toggle__btn:focus-visible { outline: 2px solid var(--orange-vivid); outline-offset: 2px; }
+        .theme-toggle__btn svg { display: block; width: 17px; height: 17px; }
+        /* Only the icon for the active state is drawn. */
+        .theme-toggle__btn svg { display: none; }
+        :root[data-theme="light"] .theme-toggle__icon--light,
+        :root[data-theme="dark"] .theme-toggle__icon--dark,
+        :root[data-theme="system"] .theme-toggle__icon--system,
+        :root:not([data-theme]) .theme-toggle__icon--system { display: block; }
+
+        .theme-menu {
+            position: absolute;
+            top: calc(100% + 8px);
+            right: 0;
+            z-index: 1100;
+            min-width: 150px;
+            padding: 6px;
+            background: var(--surface-raised);
+            border: 1px solid var(--border-firm);
+            border-top: 3px solid var(--orange-brand);
+            border-radius: 0 0 4px 4px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+        }
+        .theme-menu[hidden] { display: none; }
+        .theme-menu__item {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            width: 100%;
+            padding: 8px 10px;
+            font: inherit;
+            font-size: 14px;
+            text-align: left;
+            color: var(--text-strong);
+            background: none;
+            border: 0;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .theme-menu__item:hover { background: var(--surface-tint); }
+        .theme-menu__item:focus-visible { outline: 2px solid var(--orange-brand); outline-offset: -2px; }
+        .theme-menu__item svg { width: 16px; height: 16px; flex: 0 0 auto; }
+        /* The tick marks the chosen option. It keeps its space when absent, so
+           the three labels stay in one column. */
+        .theme-menu__item::after {
+            content: "";
+            margin-left: auto;
+            width: 14px;
+            text-align: right;
+            color: var(--orange-on-surface);
+            font-weight: 700;
+        }
+        .theme-menu__item[aria-checked="true"]::after { content: "\2713"; }
+        .theme-menu__item[aria-checked="true"] { font-weight: 600; }
         .header-search {
             position: absolute;
             top: calc(100% + 8px);
@@ -261,8 +639,8 @@
             display: flex;
             gap: 8px;
             padding: 14px;
-            background: #fff;
-            border: 1px solid #e3e3e3;
+            background: var(--surface-raised);
+            border: 1px solid var(--border-firm);
             border-top: 3px solid var(--orange-brand);
             box-shadow: 0 6px 18px rgba(0,0,0,0.12);
         }
@@ -274,8 +652,8 @@
             font-size: 15px;
             border: 1px solid var(--accent-dark-vibrant);
             border-radius: 4px;
-            background: #fff;
-            color: var(--font-dark-text);
+            background: var(--surface-raised);
+            color: var(--text-ink);
         }
         .header-search button {
             padding: 8px 16px;
@@ -297,8 +675,8 @@
 
         /* Navigation */
         .main-nav {
-            background: #fff;
-            border-bottom: 1px solid #e5e5e5;
+            background: var(--surface-raised);
+            border-bottom: 1px solid var(--border-hair);
             position: sticky;
             top: 0;
             z-index: 100;
@@ -324,7 +702,7 @@
             /* Tighter horizontal padding buys back row width so the full
                menu survives to a narrower viewport before collapsing. */
             padding: 15px 7px;
-            color: #333;
+            color: var(--text-ink);
             text-decoration: none;
             font-weight: 500;
             font-size: 16px;
@@ -342,8 +720,8 @@
         .nav-menu a:focus-visible {
             outline: 3px solid #1a3a5c;
             outline-offset: -3px;
-            background: #f0f4f8;
-            color: #1a3a5c;
+            background: var(--surface-tint-b);
+            color: var(--text-navy);
         }
 
         /* C-02: Global focus style for all other interactive elements */
@@ -423,8 +801,8 @@
         }
 
         .content-card {
-            background: #fff;
-            border: 1px solid #e5e5e5;
+            background: var(--surface-raised);
+            border: 1px solid var(--border-hair);
             border-radius: 8px;
             padding: 30px;
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
@@ -437,13 +815,13 @@
         }
 
         .content-card h3 {
-            color: var(--orange-brand);
+            color: var(--orange-on-surface);
             margin-bottom: 15px;
             font-size: 20px;
         }
 
         .content-card a {
-            color: var(--orange-brand);
+            color: var(--orange-on-surface);
             text-decoration: none;
             font-weight: 600;
         }
@@ -499,14 +877,14 @@
         }
 
         .page-content h1 {
-            color: var(--orange-brand);
+            color: var(--orange-on-surface);
             margin-bottom: 20px;
             font-size: 36px;
             font-weight: 300;
         }
 
         .page-content h2 {
-            color: #333;
+            color: var(--text-strong);
             margin: 30px 0 15px 0;
             font-size: 24px;
         }
@@ -525,8 +903,8 @@
         }
 
         .person-card {
-            background: #fff;
-            border: 1px solid #e5e5e5;
+            background: var(--surface-raised);
+            border: 1px solid var(--border-hair);
             border-radius: 8px;
             padding: 20px;
             text-align: center;
@@ -539,13 +917,13 @@
         }
 
         .person-card h3 {
-            color: var(--orange-brand);
+            color: var(--orange-on-surface);
             margin-bottom: 10px;
             font-size: 18px;
         }
 
         .person-card a {
-            color: var(--orange-brand);
+            color: var(--orange-on-surface);
             text-decoration: none;
         }
 
@@ -661,7 +1039,7 @@
         }
         .footer-legal a { color: #ccc; text-decoration: none; font-size: 14px; }
         .footer-legal a:hover { color: #fff; text-decoration: underline; }
-        .footer-note { margin-top: 10px; font-size: 13px; color: #999; }
+        .footer-note { margin-top: 10px; font-size: 13px; color: var(--text-faint); }
 
         @media (max-width: 1100px) {
             /* Six columns stop fitting well before the phone breakpoint. */
@@ -770,8 +1148,8 @@
             top: 100%;
             left: 0;
             min-width: 240px;
-            background: #fff;
-            border: 1px solid #e3e3e3;
+            background: var(--surface-raised);
+            border: 1px solid var(--border-firm);
             border-top: 3px solid var(--orange-brand);
             box-shadow: 0 6px 18px rgba(0,0,0,0.12);
             list-style: none;
@@ -787,11 +1165,11 @@
             font-size: 14px;
             line-height: 1.4;
             white-space: normal;
-            color: var(--font-dark-text);
+            color: var(--text-strong);
             text-decoration: none;
         }
         .dropdown a:hover,
-        .dropdown a:focus { background: var(--bg-light-base); color: var(--font-dark-link); }
+        .dropdown a:focus { background: var(--bg-light-base); color: var(--link-on-surface); }
 
         /* Right-most sections open leftward so they cannot run off-screen */
         .nav-item:nth-last-child(-n+2) > .dropdown { left: auto; right: 0; }
@@ -808,7 +1186,7 @@
                 width: 100%;
                 min-width: 0;
                 border: 0;
-                border-top: 1px solid #f0f0f0;
+                border-top: 1px solid var(--border-soft);
                 box-shadow: none;
                 background: var(--bg-light-alternative);
                 padding: 0;
@@ -830,14 +1208,14 @@
                 display: none;
                 flex-direction: column;
                 width: 100%;
-                border-top: 1px solid #e5e5e5;
+                border-top: 1px solid var(--border-hair);
                 padding: 6px 0;
             }
             .nav-menu.is-open { display: flex; }
             .nav-menu a {
                 padding: 13px 20px;
                 font-size: 15px;
-                border-bottom: 1px solid #f0f0f0;
+                border-bottom: 1px solid var(--border-soft);
                 white-space: normal;
             }
             .nav-menu li:last-child a { border-bottom: none; }
@@ -870,8 +1248,13 @@
 
         /* ── Small phone (≤ 480px): tighten further ── */
         @media (max-width: 480px) {
-            /* The text links drop out on small phones; Search stays. */
+            /* The text links drop out on small phones; Search stays, and so
+               does the theme toggle, which is not an <a>. Those two are
+               held on one row: at 375px the toggle's 20px gutter was enough
+               to wrap it under Search. */
             .header-top-links a { display: none; }
+            .header-top-links { display: flex; align-items: center; flex-wrap: nowrap; }
+            .theme-toggle { margin-left: 12px; }
             .header-main { padding: 12px 0; }
             /* No logo-height override here: the compact mark keeps the 56px set
                above, below which its tagline stops being legible. */
@@ -887,13 +1270,13 @@
            place of the card's copy, which stays in the file with the hidden
            attribute so reopening is a matter of removing that block. */
         .notice-bar {
-            background: #FFF3E8;
-            border-left: 5px solid var(--orange-brand);
+            background: var(--surface-brand-tint);
+            border-left: 5px solid var(--orange-on-surface);
             border-radius: 4px;
             padding: 16px 22px;
             margin: 0 0 32px;
         }
-        .notice-bar p { margin: 0; color: #333; font-size: 16px; line-height: 1.6; }
+        .notice-bar p { margin: 0; color: var(--text-strong); font-size: 16px; line-height: 1.6; }
         .card [hidden], .resource-card [hidden], .home-grid [hidden] { display: none !important; }
         .on-hold { margin-top: 12px; }
         .on-hold__label {
@@ -902,13 +1285,13 @@
             border: 2px solid var(--orange-brand);
             border-radius: 6px;
             background: transparent;
-            color: var(--orange-brand);
+            color: var(--orange-on-surface);
             font-size: 14px;
             font-weight: 700;
             letter-spacing: 0.08em;
             line-height: 1.3;
         }
-        .on-hold p { margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #666; font-style: italic; }
+        .on-hold p { margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: var(--text-muted); font-style: italic; }
 
         /* N-08: Print stylesheet — hide chrome, restore logo, expand external links */
         @media print {
@@ -933,7 +1316,11 @@
                 </div>
                 <div class="header-top-links">
                     <a href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer" aria-label="Donate to IQSS (Harvard giving page, opens in new tab)">Donate<span class="sr-only"> (opens in new tab)</span></a><!-- S-03 -->
-                    <a href="{{ "funding/" | relURL }}" aria-label="IQSS funding opportunities">Funding</a><!-- N-04 -->
+                    {{/* Funding used to sit here, between Donate and Events.
+                         Liz moved it into the Resources & Services dropdown on
+                         2026-12-09, to free room in this bar for the theme
+                         toggle; its entry is in hugo.toml under the "resources"
+                         parent. The footer link to /funding/ is unaffected. */}}
                     <a href="{{ "events/" | relURL }}" aria-label="IQSS events calendar">Events</a><!-- N-04 -->
                     <a href="{{ "book-a-desk/" | relURL }}" aria-label="Book desk space at IQSS">Desk Space</a><!-- N-04 -->
                     <a href="{{ "get-help/" | relURL }}" aria-label="Get help from IQSS">Get Help</a><!-- N-04 -->
@@ -947,6 +1334,40 @@
                         Search
                         <svg aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
                     </button>
+
+                    {{/* Colour theme. Last in the bar, so it lands at the top
+                         right of the page. The button's label carries the
+                         current state, because the icon alone cannot be read
+                         aloud; the script keeps that label in step.
+
+                         The icons are inline SVG rather than an image file:
+                         they inherit the surrounding text colour, stay sharp
+                         at any size, need no extra request, and there is no
+                         asset to go missing. Sun / moon / monitor are the
+                         conventional trio for exactly this control. */}}
+                    <div class="theme-toggle">
+                        <button type="button" class="theme-toggle__btn" id="theme-toggle-btn"
+                                aria-expanded="false" aria-controls="theme-menu"
+                                aria-label="Colour theme: follow system setting">
+                            <svg class="theme-toggle__icon--light" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2 12h2.4M19.6 12H22M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+                            <svg class="theme-toggle__icon--dark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+                            <svg class="theme-toggle__icon--system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M8.5 20.5h7M12 17v3.5"/></svg>
+                        </button>
+                        <div class="theme-menu" id="theme-menu" role="radiogroup" aria-labelledby="theme-toggle-btn" hidden>
+                            <button type="button" class="theme-menu__item" role="radio" aria-checked="false" data-theme-choice="light">
+                                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2 12h2.4M19.6 12H22M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+                                Light
+                            </button>
+                            <button type="button" class="theme-menu__item" role="radio" aria-checked="false" data-theme-choice="dark">
+                                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+                                Dark
+                            </button>
+                            <button type="button" class="theme-menu__item" role="radio" aria-checked="true" data-theme-choice="system">
+                                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M8.5 20.5h7M12 17v3.5"/></svg>
+                                System
+                            </button>
+                        </div>
+                    </div>
                 </div>
                 <form class="header-search" id="header-search" role="search" action="{{ "search/" | relURL }}" method="get" hidden>
                     <label for="header-search-input" class="sr-only">Search</label>
@@ -963,6 +1384,19 @@
                         <a href="{{ .Site.BaseURL }}">
                             <img class="logo-wide" src="{{ "images/iqss-logo.png" | absURL }}" alt="IQSS logo" />
                             <img class="logo-compact" src="{{ "images/iqss-logo-gray-compact.png" | absURL }}" alt="Institute for Quantitative Social Science" />
+                            {{/* The light-on-dark artwork, present only when the
+                                 file is. It carries no alt text and is hidden
+                                 from assistive technology: it is the same logo
+                                 as the one above, and only one of the pair is
+                                 ever visible, so announcing both would read the
+                                 institute's name out twice. */}}
+                            {{/* Deliberately NOT also class="logo-wide": that
+                                 class is hidden by the dark rules and by the
+                                 narrow-screen rules, and a dark image carrying
+                                 it would be caught by both. Sizing comes from
+                                 .iqss-logo img, which applies either way. */}}
+                            {{ if $hasDarkWide }}<img class="logo-wide--dark" src="{{ $darkLogoWide | absURL }}" alt="" aria-hidden="true" />{{ end }}
+                            {{ if $hasDarkCompact }}<img class="logo-compact--dark" src="{{ $darkLogoCompact | absURL }}" alt="" aria-hidden="true" />{{ end }}
                         </a>
                     </div>
                 </div>
@@ -1220,6 +1654,98 @@
         document.addEventListener('click', function (e) {
             if (!panel.hidden && !panel.contains(e.target)) set(false);
         });
+    }());
+    </script>
+
+    <script>
+    /* Colour theme menu (Liz, 2026-12-09). The theme itself is already applied
+       by the inline script in <head>; this only runs the control.
+
+       Keyboard behaviour follows the radio-group pattern: arrow keys move
+       between the three options and choose as they go, Home and End jump to
+       the ends, Escape closes and returns focus to the button. Only the
+       chosen option is in the tab order, so Tab leaves the group rather than
+       walking through it. */
+    (function () {
+        var btn = document.getElementById('theme-toggle-btn');
+        var menu = document.getElementById('theme-menu');
+        if (!btn || !menu) return;
+        var items = Array.prototype.slice.call(menu.querySelectorAll('[data-theme-choice]'));
+        var LABELS = { light: 'light', dark: 'dark', system: 'follow system setting' };
+
+        function current() {
+            var t = document.documentElement.getAttribute('data-theme');
+            return (t === 'light' || t === 'dark') ? t : 'system';
+        }
+
+        function paint() {
+            var now = current();
+            items.forEach(function (i) {
+                var on = i.getAttribute('data-theme-choice') === now;
+                i.setAttribute('aria-checked', String(on));
+                i.tabIndex = on ? 0 : -1;
+            });
+            btn.setAttribute('aria-label', 'Colour theme: ' + (LABELS[now] || now));
+        }
+
+        function choose(value) {
+            document.documentElement.setAttribute('data-theme', value);
+            try { localStorage.setItem('iqss-theme', value); } catch (e) { /* storage off: lasts for this page only */ }
+            paint();
+        }
+
+        function open(show) {
+            menu.hidden = !show;
+            btn.setAttribute('aria-expanded', String(show));
+            if (show) {
+                var checked = menu.querySelector('[aria-checked="true"]') || items[0];
+                if (checked) checked.focus();
+            }
+        }
+
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            open(menu.hidden);
+        });
+
+        items.forEach(function (item, idx) {
+            item.addEventListener('click', function (e) {
+                e.stopPropagation();
+                choose(item.getAttribute('data-theme-choice'));
+                open(false);
+                btn.focus();
+            });
+            item.addEventListener('keydown', function (e) {
+                var next = null;
+                if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (idx + 1) % items.length;
+                else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (idx - 1 + items.length) % items.length;
+                else if (e.key === 'Home') next = 0;
+                else if (e.key === 'End') next = items.length - 1;
+                if (next === null) return;
+                e.preventDefault();
+                choose(items[next].getAttribute('data-theme-choice'));
+                items[next].focus();
+            });
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && !menu.hidden) { open(false); btn.focus(); }
+        });
+        document.addEventListener('click', function (e) {
+            if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) open(false);
+        });
+
+        /* On "system", follow the operating system if the reader changes it
+           while the page is open. Only the button's label can change here --
+           the CSS is already listening to the same media query. */
+        if (window.matchMedia) {
+            var mq = window.matchMedia('(prefers-color-scheme: dark)');
+            var onChange = function () { if (current() === 'system') paint(); };
+            if (mq.addEventListener) mq.addEventListener('change', onChange);
+            else if (mq.addListener) mq.addListener(onChange);
+        }
+
+        paint();
     }());
     </script>
 </body>

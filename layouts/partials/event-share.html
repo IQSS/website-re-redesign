@@ -145,29 +145,29 @@
 </script>
 
 <style>
-.event-share { display: flex; flex-wrap: wrap; gap: 24px 56px; border-top: 1px solid #e3e8ee; margin: 40px 0 0; padding: 26px 0 0; }
-.event-share__label { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #5a6b7d; margin-bottom: 10px; }
+.event-share { display: flex; flex-wrap: wrap; gap: 24px 56px; border-top: 1px solid var(--line-cool-200); margin: 40px 0 0; padding: 26px 0 0; }
+.event-share__label { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-cool-400); margin-bottom: 10px; }
 .event-share__row { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
 .event-share__row a, .event-share__row button {
     display: inline-flex; align-items: center; justify-content: center;
     width: 40px; height: 40px; border-radius: 50%;
-    border: 1px solid #c9d4e0; background: #fff; color: var(--font-dark-text);
+    border: 1px solid var(--line-cool-500); background: var(--surface-raised); color: var(--text-ink);
     cursor: pointer; padding: 0;
 }
 .event-share__row a:hover, .event-share__row button:hover,
-.event-share__row a:focus-visible, .event-share__row button:focus-visible { background: var(--bg-light-base); color: var(--font-dark-link); }
+.event-share__row a:focus-visible, .event-share__row button:focus-visible { background: var(--bg-light-base); color: var(--link-on-surface); }
 .event-share__row a:focus-visible, .event-share__row button:focus-visible { outline: 2px solid var(--font-dark-link); outline-offset: 2px; }
 .event-share__row svg { width: 18px; height: 18px; fill: currentColor; }
 .event-share__mastodon-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 0; font-size: 14px; }
 .event-share [hidden] { display: none !important; }
-.event-share__mastodon-form input { padding: 7px 10px; border: 1px solid #c9d4e0; border-radius: 6px; font-size: 14px; min-width: 200px; }
+.event-share__mastodon-form input { padding: 7px 10px; border: 1px solid var(--line-cool-500); border-radius: 6px; font-size: 14px; min-width: 200px; }
 .event-share__row .event-share__copy { width: auto; border-radius: 20px; padding: 0 16px; font-size: 14px; }
 .event-share__mastodon-form button, .event-share__copy {
-    padding: 8px 14px; border: 1px solid #c9d4e0; border-radius: 6px; background: #fff;
-    font-size: 15px; font-weight: 600; color: var(--font-dark-link); cursor: pointer;
+    padding: 8px 14px; border: 1px solid var(--line-cool-500); border-radius: 6px; background: var(--surface-raised);
+    font-size: 15px; font-weight: 600; color: var(--link-on-surface); cursor: pointer;
 }
 .event-share__mastodon-form button:hover, .event-share__copy:hover { background: var(--bg-light-base); }
-.event-share__status { font-size: 14px; color: #5a6b7d; margin: 8px 0 0; min-height: 1em; }
+.event-share__status { font-size: 14px; color: var(--text-cool-400); margin: 8px 0 0; min-height: 1em; }
 .event-share__save { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; }
 .event-share__save .addcal { margin: 0; }
 </style>

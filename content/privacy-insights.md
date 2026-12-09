@@ -21,7 +21,7 @@ hero_image_alt: "Black padlock graphic unlocked by a gold noisy-textured key"
    orange, not on the usual dark overlay. On phones, where the banner is too
    narrow to hold both, the graphic shrinks to a strip at the top and the
    title sits beneath it. */
-.resource-page .rp-hero { background: #fff; border-bottom: 1px solid #eee; }
+.resource-page .rp-hero { background: var(--surface-raised); border-bottom: 1px solid var(--border-soft-b); }
 .resource-page .rp-hero-image img { object-position: left center; }
 .resource-page .rp-hero-overlay { background: none; }
 .resource-page .rp-hero-overlay .container { padding-left: max(20px, calc(max(31vw, 390px) - (100vw - min(100vw, 1200px)) / 2)); }

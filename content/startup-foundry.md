@@ -46,18 +46,18 @@ linkTitle: "IQSS Startup Foundry"
 /* Startup Foundry landing page (Liz, 2026-12-09). */
 /* The two cards end in a read-more link set a little apart from the text. */
 .resource-page .live-page .sf-read-more { margin-top: 18px; }
-.resource-page .live-page .sf-read-more a { color: var(--orange-brand, #c4501b); font-weight: 600; text-decoration: none; }
+.resource-page .live-page .sf-read-more a { color: var(--orange-on-surface); font-weight: 600; text-decoration: none; }
 .resource-page .live-page .sf-read-more a:hover,
 .resource-page .live-page .sf-read-more a:focus-visible { text-decoration: underline; }
 /* The four links under "Ready to Get Involved?" as small text cards. */
 .resource-page .live-page .sf-link-cards { list-style: none; margin: 28px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .resource-page .live-page .sf-link-cards li { margin: 0; padding: 0; }
 .resource-page .live-page .sf-link-cards li::before { content: none; }
-.resource-page .live-page .sf-link-cards a { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; height: 100%; box-sizing: border-box; padding: 18px 20px; background: #fff; border: 1px solid #e5e5e5; border-top: 4px solid var(--orange-brand, #c4501b); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); color: #1e1e1e; font-weight: 600; line-height: 1.35; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
-.resource-page .live-page .sf-link-cards a span { color: var(--orange-brand, #c4501b); flex: none; }
+.resource-page .live-page .sf-link-cards a { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; height: 100%; box-sizing: border-box; padding: 18px 20px; background: var(--surface-raised); border: 1px solid var(--border-hair); border-top: 4px solid var(--orange-brand, #c4501b); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); color: var(--text-ink); font-weight: 600; line-height: 1.35; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+.resource-page .live-page .sf-link-cards a span { color: var(--orange-on-surface); flex: none; }
 /* The label wrapper on the email card keeps the card's text colour; its envelope is orange like the arrow. */
 .resource-page .live-page .sf-link-cards a span.sf-link-label { color: inherit; flex: 1 1 auto; }
-.resource-page .live-page .sf-link-cards .sf-mail-icon { display: inline-block; width: 1.15em; height: 1.15em; margin-right: 8px; vertical-align: -0.22em; color: var(--orange-brand); }
+.resource-page .live-page .sf-link-cards .sf-mail-icon { display: inline-block; width: 1.15em; height: 1.15em; margin-right: 8px; vertical-align: -0.22em; color: var(--orange-on-surface); }
 .resource-page .live-page .sf-link-cards a:hover,
 .resource-page .live-page .sf-link-cards a:focus-visible { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
 @media (max-width: 900px) { .resource-page .live-page .sf-link-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

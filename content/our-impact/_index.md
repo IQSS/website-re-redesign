@@ -44,8 +44,8 @@ These are examples of how IQSS drives tangible change in the world.
     position: relative;
     text-decoration: none;
     color: inherit;
-    background: #fff;
-    border: 1px solid #e6e6e6;
+    background: var(--surface-raised);
+    border: 1px solid var(--line-grey-250);
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 2px 8px rgba(0,0,0,0.06);
@@ -86,12 +86,12 @@ These are examples of how IQSS drives tangible change in the world.
 .impact-tile .impact-body h3 {
     font-size: 18px;
     line-height: 1.35;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     margin: 0;
 }
 
 .impact-reveal { padding: 8px 18px 18px; }
-.impact-reveal p { font-size: 14.5px; line-height: 1.6; color: #555; margin: 0 0 10px; }
+.impact-reveal p { font-size: 14.5px; line-height: 1.6; color: var(--text-muted-b); margin: 0 0 10px; }
 .impact-tile .impact-more {
     display: inline-block;
     font-size: 14px;

@@ -62,8 +62,8 @@
 .page-cards article.page-card {
     display: flex;
     flex-direction: column;
-    background: #fff;
-    border: 1px solid #e5e5e5;
+    background: var(--surface-raised);
+    border: 1px solid var(--border-hair);
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     overflow: hidden;
@@ -78,8 +78,8 @@
     aspect-ratio: 16 / 9;
     min-height: 0;
     overflow: hidden;
-    background: #fff;
-    border-bottom: 1px solid #f0f0f0;
+    background: var(--surface-raised);
+    border-bottom: 1px solid var(--border-soft);
     /* No inset: the logo runs the full width of the card, flush with its top
        and side edges (Liz, 2026-12-04). The card's overflow: hidden clips it
        back to the rounded corners. */
@@ -127,11 +127,11 @@
     font-size: 18px;
     font-weight: 600;
     line-height: 1.35;
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 .page-cards .page-card__link,
 .page-cards .page-card__link .page-card__heading {
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
     text-decoration: none;
 }
 .page-cards .page-card__link:hover {
@@ -141,13 +141,13 @@
     margin-top: 10px;
     font-size: 14px;
     line-height: 1.6;
-    color: #666;
+    color: var(--text-muted);
 }
 .page-cards .page-card__description p {
     margin: 0 0 8px;
 }
 .page-cards .page-card__description a {
-    color: var(--orange-brand);
+    color: var(--orange-on-surface);
 }
 @media (prefers-reduced-motion: reduce) {
     .page-cards article.page-card { transition: none; }

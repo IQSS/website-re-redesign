@@ -87,8 +87,8 @@ eyebrow: "The IQSS Startup Foundry"
 .resource-page .live-page .pj-band { background: #3C72B4; box-shadow: 0 0 0 100vmax #3C72B4; clip-path: inset(0 -100vmax); padding: 48px 0; margin: 0; }
 /* Adjacent bands overlap by a pixel so no light seam shows between them. */
 .resource-page .live-page .pj-band + .pj-band { margin-top: -1px; }
-.resource-page .live-page .pj-band--light { background: #ECF2F8; box-shadow: 0 0 0 100vmax #ECF2F8; }
-.resource-page .live-page .pj-stage { display: grid; grid-template-columns: 45% 55%; background: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.resource-page .live-page .pj-band--light { background: var(--surface-tint); box-shadow: 0 0 0 100vmax #ECF2F8; }
+.resource-page .live-page .pj-stage { display: grid; grid-template-columns: 45% 55%; background: var(--surface-raised); transition: transform 0.3s ease, box-shadow 0.3s ease; }
 /* Stage cards lift on hover like the site's cards; the blue band stays put. */
 .resource-page .live-page .pj-stage:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.18); }
 .resource-page .live-page .pj-stage__image { padding: 0 0 32px 32px; margin-top: -32px; }
@@ -99,12 +99,12 @@ eyebrow: "The IQSS Startup Foundry"
 .resource-page .live-page .pj-stage__text > :last-child { margin-bottom: 0; }
 .resource-page .live-page .pj-band--light h2 { margin-top: 0; }
 .resource-page .live-page .pj-band--light .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 0; }
-.resource-page .live-page .pj-band--light .card { background: #fff; border-radius: 5px; padding: 0 0 24px; overflow: hidden; }
+.resource-page .live-page .pj-band--light .card { background: var(--surface-raised); border-radius: 5px; padding: 0 0 24px; overflow: hidden; }
 .resource-page .live-page .pj-band--light .card img { display: block; width: 100%; max-width: 100%; margin: 0 0 20px; }
 /* Stage 2B file: 13px transparent margin each side of a 510px graphic. */
 .resource-page .live-page .pj-band--light .card img.pj-img--inset { width: calc(100% * 536 / 510); max-width: none; margin-left: calc(-100% * 13 / 510); }
 .resource-page .live-page .pj-band--light .card > :not(img) { margin-left: 24px; margin-right: 24px; }
-.resource-page .live-page .pj-band--light .card p { font-size: 16px; color: #444; }
+.resource-page .live-page .pj-band--light .card p { font-size: 16px; color: var(--text-body); }
 /* Tighter line spacing than the site's 1.7 for this text-heavy page (Liz, 2026-12-09). */
 .resource-page .live-page p, .resource-page .live-page li { line-height: 1.5; }
 /* The closing questions band (shared .cta-band) runs straight on from the last stage band. */

@@ -4,3 +4,16 @@ public/
 
 slack-blog-bot/.env
 slack-blog-bot/node_modules/
+
+# Liz's working notes. Internal planning files, not site content, and this
+# repository is public (Liz, 2026-12-09).
+#
+# LEADERSHIP-REVIEW.csv holds open questions written for IQSS leadership. The
+# tracked file at the repository root is deliberately EMPTY: the real list
+# lives beside it as LEADERSHIP-REVIEW.local.csv, which is ignored here. Add
+# rows to the .local.csv file, never to the empty tracked one.
+#
+# NOTE: emptying the tracked file changes only its latest version. The content
+# is still readable in the five earlier commits that carry it.
+LEADERSHIP-REVIEW.local.csv
+WORKLIST.csv

@@ -224,6 +224,38 @@ new name, since the People layout references that filename.
 The five `dss-cetron.jpg`-style files from the older version of the page are
 no longer referenced by anything.
 
+## 7. IQSS wordmark (wide), white-on-dark — re-export
+
+The only item in this document that is **too small** rather than too large.
+
+Dark mode (added 2026-12-09) swaps the masthead band to charcoal and shows a
+white-wordmark version of the logo on it. Liz supplied the 2019 lockup for
+this on 2026-12-09 and it is in place and working, but at 267 × 68 it is
+below the size the header actually draws it at on a high-density screen.
+
+| | |
+|---|---|
+| **File** | `static/images/iqss-logo-dark.png` |
+| **Source** | `static/images/IQSS Logo website white 2019 [transparent].png` (the same file, copied under the name the template looks for) |
+| **Where used** | Site header, **every page**, on screens wider than 900px, in dark mode only |
+| **Currently** | 267 × 68, 11 KB |
+| **Displayed at** | 237 × 60 — so only 1.1× on a standard screen, and **under half** what a 2× screen needs |
+| **Produce at** | **474 × 120 px** |
+| **Ratio** | 3.95:1 |
+| **Format** | **SVG preferred** (it is a wordmark); PNG-24 with transparent background otherwise |
+| **Target weight** | ≤ 5 KB as SVG, ≤ 15 KB as PNG |
+
+Same artwork and same proportions as item 2, so whatever produces the new
+`iqss-logo.png` should produce this one in the same pass — one light, one
+white — and an SVG would settle both at any size.
+
+**Also still missing: `iqss-logo-gray-compact-dark.png`**, the white version
+of the compact mark in item 3, for screens 900px and narrower. No file for it
+exists at all. The template already looks for it at that exact path, so
+dropping the file into `static/images/` is the only step needed. Until then
+the masthead band deliberately stays white below 900px, which reads as a
+bright strip across the top of an otherwise dark page.
+
 ## Not needed
 
 `mission-overview.jpg` (4966 × 3973, 1.2 MB) is **not referenced anywhere** —

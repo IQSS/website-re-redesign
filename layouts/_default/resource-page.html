@@ -1103,6 +1103,22 @@
     background: #0b73da;
 }
 
+/* Light blue with a navy border and navy text (Startup Foundry Academic
+   Founders' "A closer look at the typical project journey", Liz
+   2026-12-09). Pairs with button--lg for rapidPeer's larger size. */
+.rp-content a.button.button--light {
+    background: var(--accent-light-regular);
+    color: var(--accent-dark-vibrant);
+    border: 2px solid var(--accent-dark-vibrant);
+}
+@media (max-width: 520px) {
+    /* The long label wraps to four lines at 1.5em on a phone. */
+    .rp-content a.button.button--lg.button--light {
+        font-size: 1.1em;
+        padding: 12px 20px;
+    }
+}
+
 /* The ECEE and DSS logos' blue, which is the theme's mid blue. */
 .rp-content a.button.button--ecee,
 .rp-content a.button.button--dss {

@@ -7,6 +7,12 @@ hero_image: ""
 subtitle: "Henry R. Byers Professor of Business Administration Senior Associate Dean, HBX"
 role: ["Affiliated Faculty", "Steering Committee"]
 email: "banand@hbs.edu"
+# Retired 2026-12-09 (Liz): departed the Steering Committee and Harvard, per
+# the 2026 membership sheet. Faculty are not made alumni; the profile is
+# simply not built. Copy in iqss-archive/2026-12-09-steering-departed.
+build:
+  render: never
+  list: never
 ---
 
 <img src="../../images/live/harvard-iqss/files/bharat-anand_1.jpg" alt="Bharat Anand" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

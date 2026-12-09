@@ -41,7 +41,10 @@
         <div class="service-team__text">
             <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
             {{- with .Params.job_title }}
+            {{- /* job_title may be a list, one title per line (2026-12-09). */ -}}
+            {{- range (cond (reflect.IsSlice .) . (slice .)) }}
             <p class="service-team__role">{{ . }}</p>
+            {{- end }}
             {{- end }}
             {{- with .Params.email }}
             <p class="service-team__contact"><a href="mailto:{{ . }}">{{ . }}</a></p>

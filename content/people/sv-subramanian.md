@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Professor of Population Health and Geography"
-role: ["Affiliated Faculty"]
+role: ["Affiliated Faculty", "Steering Committee"]
 program: ["Center for Geographic Analysis"]
 ---
 

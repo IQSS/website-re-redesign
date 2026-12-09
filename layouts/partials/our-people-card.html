@@ -25,7 +25,9 @@
     {{- end }}
     <div class="op-card__text">
         <h4 class="op-card__name"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h4>
-        {{- if not .alumni }}{{ with $d.email }}
+        {{- /* card_email: false keeps an email on the profile but off the card
+               (Liz, 2026-12-09: Todd Rogers, to match the other faculty). */ -}}
+        {{- if and (not .alumni) (ne $p.Params.card_email false) }}{{ with $d.email }}
         <p class="op-card__email"><a href="mailto:{{ . }}">{{ . }}</a></p>
         {{- end }}{{ end }}
         {{- range $d.titles }}

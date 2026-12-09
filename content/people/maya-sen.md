@@ -6,6 +6,12 @@ layout: "resource-page"
 hero_image: ""
 subtitle: "Professor of Public Policy, Kennedy School"
 role: ["Affiliated Faculty"]
+# Retired 2026-12-09 (Liz): departed the Steering Committee and Harvard, per
+# the 2026 membership sheet. Faculty are not made alumni; the profile is
+# simply not built. Copy in iqss-archive/2026-12-09-steering-departed.
+build:
+  render: never
+  list: never
 ---
 
 <img src="../../images/live/harvard-iqss/files/maya-sen_2015b.png" alt="Maya Sen" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

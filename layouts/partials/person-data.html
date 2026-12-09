@@ -28,7 +28,12 @@
 
 {{- $titles := slice -}}
 {{- with $p.Params.job_title -}}
-  {{- $titles = $titles | append (string .) -}}
+  {{- /* A list gives one title per line (Liz, 2026-12-09); a string, one. */ -}}
+  {{- if reflect.IsSlice . -}}
+    {{- range . }}{{ $titles = $titles | append (string .) }}{{ end -}}
+  {{- else -}}
+    {{- $titles = $titles | append (string .) -}}
+  {{- end -}}
 {{- else -}}
   {{- with $p.Params.subtitle -}}
     {{- $titles = $titles | append (string .) -}}

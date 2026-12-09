@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Kind "404" }}Page not found — IQSS Harvard{{ else }}{{ .Title }} — IQSS Harvard{{ end }}</title><!-- M-10: page title first, short site suffix -->
+    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Kind "404" }}Page not found — IQSS Harvard{{ else if .Params.eyebrow }}{{ .Params.crumb | default .Title }} — {{ .Params.eyebrow }} — IQSS Harvard{{ else }}{{ .Title }} — IQSS Harvard{{ end }}</title><!-- M-10: page title first, short site suffix. Pages with an eyebrow (Startup Foundry subpages, Liz 2026-12-09) put the parent's name after the page's own. -->
     <meta name="description" content="{{ .Site.Params.description }}">
     {{ if .Site.Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}<!-- prototype: keep search engines off until this replaces iq.harvard.edu -->
     {{ if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}<!-- follows baseURL, so it points at iq.harvard.edu once baseURL does -->
@@ -14,7 +14,7 @@
          Both come from IQSS's own logo files. No og:description yet: the meta
          description is still the prototype's placeholder, awaiting real wording. */}}
     <meta property="og:site_name" content="{{ .Site.Title }}">
-    <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+    <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else if .Params.eyebrow }}{{ .Params.crumb | default .Title }} — {{ .Params.eyebrow }}{{ else }}{{ .Title }}{{ end }}">
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ .Permalink }}">
     <meta property="og:image" content="{{ "images/social/iqss-share-card.png" | absURL }}">

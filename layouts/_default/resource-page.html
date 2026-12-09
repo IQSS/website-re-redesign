@@ -471,6 +471,34 @@
     max-width: 100%;
 }
 
+/* A graphic the text wraps around, on the right (Liz, 2026-12-09:
+   Startup Foundry Academic Founders and Innovation Community pages).
+   Phones stack it full width above the text instead. */
+.rp-content .live-page img.float-right {
+    float: right;
+    width: 45%;
+    max-width: min(100%, 480px);
+    margin: 6px 0 16px 28px;
+}
+/* A captioned photo floats as a whole, at its own size, so the caption stays under it. */
+.rp-content .live-page figure.float-right {
+    float: right;
+    max-width: min(45%, 480px);
+    margin: 6px 0 16px 28px;
+}
+@media (max-width: 640px) {
+    .rp-content .live-page figure.float-right {
+        float: none;
+        max-width: 100%;
+        margin: 0 0 16px;
+    }
+    .rp-content .live-page img.float-right {
+        float: none;
+        width: auto;
+        margin: 0 0 16px;
+    }
+}
+
 .rp-content .live-page .card-grid {
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }

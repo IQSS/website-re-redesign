@@ -47,7 +47,7 @@
                      underneath. */}}
                 <div class="program-card">
                     <div class="program-image">
-                        <img src="{{ "images/sf-academic-founders.jpg" | absURL }}" alt="Startup Foundry" />
+                        <a href="{{ "startup-foundry/" | relURL }}" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/sf-academic-founders.jpg" | absURL }}" alt="Startup Foundry" /></a>
                     </div>
                     <div class="program-content">
                         <h3><a href="{{ "startup-foundry/" | relURL }}">IQSS Startup Foundry</a></h3>
@@ -58,7 +58,7 @@
 
                 <div class="program-card">
                     <div class="program-image">
-                        <img src="{{ "images/cga-logo.png" | absURL }}" alt="Center for Geographic Analysis logo" />
+                        <a href="https://gis.harvard.edu/" target="_blank" rel="noopener noreferrer" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/cga-logo.png" | absURL }}" alt="Center for Geographic Analysis logo" /></a>
                     </div>
                     <div class="program-content">
                         <h3><a href="https://gis.harvard.edu/" target="_blank">Center for Geographic Analysis (CGA)</a></h3>
@@ -68,7 +68,7 @@
 
                 <div class="program-card">
                     <div class="program-image">
-                        <img src="{{ "images/human-flourishing.jpg" | absURL }}" alt="Human Flourishing Program logo" />
+                        <a href="https://hfh.fas.harvard.edu/" target="_blank" rel="noopener noreferrer" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/human-flourishing.jpg" | absURL }}" alt="Human Flourishing Program logo" /></a>
                     </div>
                     <div class="program-content">
                         <h3><a href="https://hfh.fas.harvard.edu/" target="_blank">Human Flourishing Program</a></h3>
@@ -78,7 +78,7 @@
 
                 <div class="program-card">
                     <div class="program-image">
-                        <img src="{{ "images/survey-research.png" | absURL }}" alt="Geometric window next to text &quot;Program on Survey Research&quot;" />
+                        <a href="https://psr.iq.harvard.edu/" target="_blank" rel="noopener noreferrer" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/survey-research.png" | absURL }}" alt="Geometric window next to text &quot;Program on Survey Research&quot;" /></a>
                     </div>
                     <div class="program-content">
                         <h3><a href="https://psr.iq.harvard.edu/" target="_blank">Program on Survey Research</a></h3>
@@ -88,7 +88,7 @@
 
                 <div class="program-card">
                     <div class="program-image">
-                        <img src="{{ "images/opendp-logo.jpg" | absURL }}" alt="OpenDP logo" />
+                        <a href="https://opendp.org/" target="_blank" rel="noopener noreferrer" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/opendp-logo.jpg" | absURL }}" alt="OpenDP logo" /></a>
                     </div>
                     <div class="program-content">
                         <h3><a href="https://opendp.org/" target="_blank">OpenDP</a></h3>
@@ -98,7 +98,7 @@
 
                 <div class="program-card">
                     <div class="program-image">
-                        <img src="{{ "images/murray-archive.png" | absURL }}" alt="Headshot of Henry Murray next to the text Henry A Murray Research Archive" />
+                        <a href="https://murray.harvard.edu/" target="_blank" rel="noopener noreferrer" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/murray-archive.png" | absURL }}" alt="Headshot of Henry Murray next to the text Henry A Murray Research Archive" /></a>
                     </div>
                     <div class="program-content">
                         <h3><a href="https://murray.harvard.edu/" target="_blank">Murray Research Archive</a></h3>
@@ -327,6 +327,8 @@
     background: #fff;
 }
 
+/* The image link fills the fixed image frame (Liz, 2026-12-09). */
+.program-image .img-link { height: 100%; }
 .program-image img {
     display: block;
     width: 100%;

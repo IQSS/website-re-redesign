@@ -183,7 +183,14 @@
                         <div class="pd-card__photo">
                         {{- with .photo }}
                             {{- $cardStyle := partial "card-photo-style.html" (dict "page" $p) }}
+                            {{- /* The photo links to the profile too (Liz, 2026-12-09), hidden from
+                                   assistive tech and the keyboard: the name is the same link. Alumni
+                                   have no profile page, so their photo stays unlinked. */ -}}
+                            {{- if $isAlum }}
                             <img src="{{ . }}" alt="" loading="lazy"{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} />
+                            {{- else }}
+                            <a class="pd-card__photo-link img-link" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . }}" alt="" loading="lazy"{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} /></a>
+                            {{- end }}
                         {{- else }}
                             <span class="pd-card__mark" aria-hidden="true"></span>
                         {{- end }}
@@ -297,6 +304,8 @@
     flex: 0 0 80px; width: 80px; height: 100px; border-radius: 6px; overflow: hidden;
     background: #e9ecef; color: #9aa5b1; display: flex; align-items: center; justify-content: center;
 }
+/* The photo link fills the photo frame (Liz, 2026-12-09). */
+.pd-card__photo-link { width: 100%; height: 100%; }
 .pd-card__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 /* No headshot: the IQSS rings stand in for a face. This is the real mark
    from icon-192.png used as a mask and filled flat with the slot's own

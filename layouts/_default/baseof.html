@@ -122,6 +122,15 @@
             outline-offset: 2px;
         }
 
+        /* Utility: a link wrapped round a card image so the image clicks
+           through like the card heading (Liz, 2026-12-09). Block only: a
+           height here would stretch the link to the whole card wherever the
+           card sets a height (Startup Foundry). Cards that need the link to
+           fill a fixed frame say so in their own styles. */
+        .img-link {
+            display: block;
+        }
+
         /* Utility: visually hidden but readable by screen readers */
         .sr-only {
             position: absolute;

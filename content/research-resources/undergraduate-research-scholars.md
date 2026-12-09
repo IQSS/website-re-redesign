@@ -20,13 +20,13 @@ aliases: ["/misc/undergraduate_research_scholars/", "/misc/filter_by_current_opp
 
 <div class="card-grid card-grid--photos">
 <div class="card">
-<img src="../../images/live/harvard-iqss/files/urs-1.jpg" alt="urs-1.jpg" />
+<a href="{{< relref "research-resources/urs-for-faculty" >}}" class="img-link" tabindex="-1" aria-hidden="true"><img src="../../images/live/harvard-iqss/files/urs-1.jpg" alt="urs-1.jpg" /></a>
 <h3><a href="{{< relref "research-resources/urs-for-faculty" >}}">For Faculty</a></h3>
 <p>Get funding to hire Undergraduate Research Scholars as research assistants for your project.</p>
 <p><a href="{{< relref "research-resources/urs-for-faculty" >}}">What URS offers to researchers</a></p>
 </div>
 <div class="card">
-<img src="../../images/live/harvard-iqss/files/urs-3.jpg" alt="student speaking at event" />
+<a href="{{< relref "research-resources/urs-for-students" >}}" class="img-link" tabindex="-1" aria-hidden="true"><img src="../../images/live/harvard-iqss/files/urs-3.jpg" alt="student speaking at event" /></a>
 <h3><a href="{{< relref "research-resources/urs-for-students" >}}">For Students</a></h3>
 <p>Gain valuable experience as a paid research assistant on new and exciting research projects led by Harvard faculty.</p>
 <p><a href="{{< relref "research-resources/urs-for-students" >}}">What URS offers to students</a></p>
@@ -39,13 +39,13 @@ aliases: ["/misc/undergraduate_research_scholars/", "/misc/filter_by_current_opp
 
 <div class="card-grid card-grid--photos">
 <div class="card">
-<img src="../../images/live/harvard-iqss/files/urs-2.jpg" alt="faculty member speaking at event" />
+<a href="{{< relref "research-resources/urs-how-to-apply" >}}#for-faculty" class="img-link" tabindex="-1" aria-hidden="true"><img src="../../images/live/harvard-iqss/files/urs-2.jpg" alt="faculty member speaking at event" /></a>
 <h3><a href="{{< relref "research-resources/urs-how-to-apply" >}}#for-faculty">For Faculty</a></h3>
 <p>Applying for URS funding is simple and will benefit both you and the undergraduates you hire.</p>
 <p><a href="{{< relref "research-resources/urs-how-to-apply" >}}#for-faculty">Apply for funding</a></p>
 </div>
 <div class="card">
-<img src="../../images/live/harvard-iqss/files/urs-5.jpg" alt="student listening at event" />
+<a href="{{< relref "research-resources/urs-how-to-apply" >}}#for-students" class="img-link" tabindex="-1" aria-hidden="true"><img src="../../images/live/harvard-iqss/files/urs-5.jpg" alt="student listening at event" /></a>
 <h3><a href="{{< relref "research-resources/urs-how-to-apply" >}}#for-students">For Students</a></h3>
 <p>Students wishing to participate in the URS program can either apply for jobs on the opportunities page, or contact a faculty member they wish to work with.</p>
 <p><a href="{{< relref "research-resources/urs-how-to-apply" >}}#for-students">Get research experience</a></p>

@@ -17,6 +17,7 @@
         <div class="news-latest__grid">
             {{- range $posts }}
             {{- $img := index (findRESubmatch `<img[^>]*\ssrc="(?:\.\./)*([^"]+)"` .RawContent 1) 0 -}}
+            {{- $link := .RelPermalink -}}
             {{- $alt := "" -}}
             {{- with $img }}{{ with index (findRESubmatch `alt="([^"]*)"` (index . 0) 1) 0 }}{{ $alt = index . 1 }}{{ end }}{{ end }}
             <article class="news-latest__card">
@@ -25,7 +26,9 @@
                     <h3 class="news-latest__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
                 </div>
                 {{- with $img }}
-                <div class="news-latest__thumb"><img src="{{ index . 1 | relURL }}" alt="{{ $alt }}" loading="lazy" /></div>
+                {{- /* The thumbnail links to the story too (Liz, 2026-12-09), hidden from
+                       assistive tech and the keyboard: the title is the same link. */}}
+                <div class="news-latest__thumb"><a href="{{ $link }}" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ index . 1 | relURL }}" alt="{{ $alt }}" loading="lazy" /></a></div>
                 {{- end }}
             </article>
             {{- end }}

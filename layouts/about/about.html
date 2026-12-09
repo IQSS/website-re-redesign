@@ -115,7 +115,7 @@
             <div class="learn-more-grid">
                 <div class="learn-more-card">
                     <div class="card-image">
-                        <img src="{{ "images/programs-products.png" | absURL }}" alt="sponsored-research" />
+                        <a href="{{ "programs-products/" | relURL }}" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/programs-products.png" | absURL }}" alt="sponsored-research" /></a>
                     </div>
                     <div class="card-content">
                         <h3><a href="{{ "programs-products/" | relURL }}">Programs & Products</a></h3>
@@ -125,7 +125,7 @@
 
                 <div class="learn-more-card">
                     <div class="card-image">
-                        <img src="{{ "images/research-resources.png" | absURL }}" alt="research-help" />
+                        <a href="{{ "research-resources/" | relURL }}" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/research-resources.png" | absURL }}" alt="research-help" /></a>
                     </div>
                     <div class="card-content">
                         <h3><a href="{{ "research-resources/" | relURL }}">Research Resources</a></h3>
@@ -136,7 +136,7 @@
 
                 <div class="learn-more-card">
                     <div class="card-image">
-                        <img src="{{ "images/our-impact.png" | absURL }}" alt="our-impact" />
+                        <a href="{{ "our-impact/" | relURL }}" class="img-link" tabindex="-1" aria-hidden="true"><img src="{{ "images/our-impact.png" | absURL }}" alt="our-impact" /></a>
                     </div>
                     <div class="card-content">
                         <h3><a href="{{ "our-impact/" | relURL }}">Our Impact</a></h3>
@@ -484,6 +484,8 @@
     justify-content: center;
 }
 
+/* The image link adds no gap under the image (Liz, 2026-12-09). */
+.card-image .img-link { line-height: 0; }
 .card-image img {
     width: 900px;
     max-width: 100%;

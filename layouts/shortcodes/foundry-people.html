@@ -27,7 +27,9 @@
     <div class="card foundry-person">
         {{- with .Params.photo }}
         {{- $cardStyle := partial "card-photo-style.html" (dict "page" $person "radius" 6) }}
-        <img class="foundry-person__photo" src="{{ . | absURL }}" alt="{{ $person.Title }}"{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} />
+        {{- /* The photo links to the profile too (Liz, 2026-12-09), hidden from
+               assistive tech and the keyboard: the name is the same link. */}}
+        <a href="{{ $person.RelPermalink }}" class="img-link" tabindex="-1" aria-hidden="true"><img class="foundry-person__photo" src="{{ . | absURL }}" alt="{{ $person.Title }}"{{ with $cardStyle }} style="{{ . | safeCSS }}"{{ end }} /></a>
         {{- end }}
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
         {{- with .Params.foundry_title }}

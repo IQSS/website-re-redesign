@@ -122,3 +122,23 @@ source_url: https://www.iq.harvard.edu/iqss-supporters
     .supporter-list { columns: 1; }
 }
 </style>
+
+<!-- The Make a Gift band, the same block as on /our-impact/ and /funding/
+     (Liz, 2026-12-09). The image path is ../../ here, not the ../ those two
+     carry: this page sits one level deeper, at /our-impact/iqss-supporters/.
+     A relative path rather than an absolute one because the site is served
+     under a different base path locally (/hugoclone-iqss/) than on GitHub
+     Pages (/website-re-redesign/). Every style it uses lives in
+     layouts/_default/resource-page.html, so there is nothing to add here. -->
+<div class="gift-band">
+<img class="gift-band__photo" src="../../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />
+<div class="gift-band__veil">
+<div class="gift-band__content">
+<div class="gift-band__text">
+<h2><a href="https://community.alumni.harvard.edu/give/51724705" target="_blank" rel="noopener noreferrer">Make a Gift<span class="sr-only"> (opens in new tab)</span></a></h2>
+<p>A contribution from you can provide IQSS with great opportunities to expand our research, programs, and community.</p>
+<p><a href="https://community.alumni.harvard.edu/give/51724705" class="cta-button" target="_blank" rel="noopener noreferrer">Learn how <span aria-hidden="true">→</span><span class="sr-only"> (opens in new tab)</span></a></p>
+</div>
+</div>
+</div>
+</div>

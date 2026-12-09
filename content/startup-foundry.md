@@ -8,6 +8,9 @@ hero_image: "images/startup-foundry-hero_alt_6x1.jpg"
 hero_image_alt: "Blue hex pattern peppered with digital icons and binary code"
 subtitle: "From Insight to Impact"
 source_url: https://www.iq.harvard.edu/iqss-startup-foundry
+# Retires the duplicate scrape at content/misc/startup_foundry.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/startup_foundry/"]
 ---
 
 <div class="live-page">

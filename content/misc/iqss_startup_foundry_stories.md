@@ -4,6 +4,13 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/iqss-startup-foundry-stories
 title: Success Stories from the IQSS Startup Foundry
+# Retired 2026-12-09 (Liz): duplicate scrape of the finished page at
+# content/startup-foundry-stories.md, which takes over this address. Nothing is deleted --
+# the file stays here and a copy is in
+# iqss-archive/2026-12-09-foundry-misc-scrapes.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Success Stories from the IQSS Startup Foundry" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

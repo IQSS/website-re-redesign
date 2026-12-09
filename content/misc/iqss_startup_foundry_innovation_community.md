@@ -4,6 +4,13 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/iqss-startup-foundry-innovation-community
 title: IQSS Startup Foundry
+# Retired 2026-12-09 (Liz): duplicate scrape of the finished page at
+# content/startup-foundry-innovation-community.md, which takes over this address. Nothing is deleted --
+# the file stays here and a copy is in
+# iqss-archive/2026-12-09-foundry-misc-scrapes.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="IQSS Startup Foundry - Innovation Community" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

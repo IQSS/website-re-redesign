@@ -7,6 +7,9 @@ layout: "resource-page"
 hero_image: "images/startup-foundry-hero_alt_6x1.jpg"
 hero_image_alt: "Blue hex pattern peppered with digital icons and binary code"
 source_url: https://www.iq.harvard.edu/iqss-startup-foundry-academic-founders-0
+# Retires the duplicate scrape at content/misc/iqss_startup_foundry_academic_founders.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/iqss_startup_foundry_academic_founders/"]
 ---
 
 <div class="live-page">

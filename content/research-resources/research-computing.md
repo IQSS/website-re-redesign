@@ -8,6 +8,9 @@ hero_image: "images/live/2026-04/RCE-banner-CANL3bzp6wU-unsplash.jpg"
 hero_image_alt: ""
 subtitle: "IQSS supports social science users on the FAS Research Computing clusters (FASRC)."
 source_url: https://www.iq.harvard.edu/research-computing
+# Retires the duplicate scrape at content/misc/research_computing.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/research_computing/"]
 ---
 
 <h2>Get Started</h2>

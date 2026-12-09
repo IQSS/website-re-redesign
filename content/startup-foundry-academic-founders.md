@@ -10,6 +10,10 @@ source_url: https://www.iq.harvard.edu/iqss-startup-foundry-academic-founders-0
 # Retires the duplicate scrape at content/misc/iqss_startup_foundry_academic_founders.md
 # (Liz, 2026-12-09); its address lands here.
 aliases: ["/misc/iqss_startup_foundry_academic_founders/"]
+# Breadcrumb: a child of the Startup Foundry landing page, with a short
+# crumb so it does not repeat the family name (Liz, 2026-12-09).
+back_to: /startup-foundry/
+crumb: "Academic Founders"
 ---
 
 <div class="live-page">

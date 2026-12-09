@@ -7,6 +7,10 @@ layout: "resource-page"
 hero_image: "images/startup-foundry-hero_alt_6x1.jpg"
 hero_image_alt: "Blue hex pattern peppered with digital icons and binary code"
 source_url: https://www.iq.harvard.edu/startup-foundry-faq
+# Breadcrumb: a child of the Startup Foundry landing page, with a short
+# crumb so it does not repeat the family name (Liz, 2026-12-09).
+back_to: /startup-foundry/
+crumb: "FAQ"
 ---
 
 <div class="live-page">

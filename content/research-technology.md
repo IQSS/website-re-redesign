@@ -7,6 +7,9 @@ type: "page"
 layout: "resource-page"
 hero_image: ""
 subtitle: "Training events across all research technology topics at IQSS"
+# Retires the duplicate scrape at content/misc/vocab_research_technology.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/vocab_research_technology/"]
 ---
 
 ## Research Technology Topics

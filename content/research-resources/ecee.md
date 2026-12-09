@@ -6,6 +6,9 @@ draft: false
 layout: "resource-page"
 hide_header: true
 source_url: https://www.iq.harvard.edu/ecee
+# Retires the duplicate scrape at content/misc/ecee.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/ecee/"]
 ---
 
 <div class="live-page">

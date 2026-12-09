@@ -11,6 +11,9 @@ source_url: https://www.iq.harvard.edu/iqss-startup-foundry
 # Retires the duplicate scrape at content/misc/startup_foundry.md
 # (Liz, 2026-12-09); its address lands here.
 aliases: ["/misc/startup_foundry/"]
+# The crumb its six child pages show as their parent (Liz, 2026-12-09);
+# the page title and the menu entry keep the leading "The".
+linkTitle: "IQSS Startup Foundry"
 ---
 
 <div class="live-page">

@@ -9,6 +9,9 @@ layout: "resource-page"
 hero_image: "images/get-help-hero-2026-12.jpg"
 hero_image_alt: "staff looking at computer"
 subtitle: "Have a question? Follow the links below to information on popular question topics."
+# Retires the duplicate scrape at content/misc/get_help.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/get_help/"]
 ---
 
 <style>

@@ -10,6 +10,10 @@ source_url: https://www.iq.harvard.edu/iqss-startup-foundry-executive-affiliates
 # Retires the duplicate scrape at content/misc/iqss_startup_foundry_executive_affiliates_and_board_advisors.md
 # (Liz, 2026-12-09); its address lands here.
 aliases: ["/misc/iqss_startup_foundry_executive_affiliates_and_board_advisors/"]
+# Breadcrumb: a child of the Startup Foundry landing page, with a short
+# crumb so it does not repeat the family name (Liz, 2026-12-09).
+back_to: /startup-foundry/
+crumb: "Executive Fellows and Board of Advisors"
 ---
 
 <div class="live-page">

@@ -8,6 +8,10 @@ hero_image: "images/live/harvard-iqss/files/urs-hero.jpg"
 hero_image_alt: "students at poster session"
 subtitle: "The IQSS Undergraduate Research Scholars (URS) program is an opportunity for Harvard College students to gain first-hand research experience working with faculty members all across the University."
 source_url: https://www.iq.harvard.edu/undergraduate-research-scholars
+# Retires two duplicate scrapes (Liz, 2026-12-09); both addresses land here:
+# content/misc/undergraduate_research_scholars.md and
+# content/misc/filter_by_current_opportunities.md.
+aliases: ["/misc/undergraduate_research_scholars/", "/misc/filter_by_current_opportunities/"]
 ---
 
 <h2>Program Benefits</h2>

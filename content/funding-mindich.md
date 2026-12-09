@@ -6,6 +6,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 source_url: https://www.iq.harvard.edu/eric-m-mindich-encounters-authors-conference-series
+# Retires the duplicate scrape at content/misc/eric_m_mindich_encounters_authors_conference_series.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/eric_m_mindich_encounters_authors_conference_series/"]
+# Breadcrumb: a child of the Funding landing page, which links to it as a
+# card (Liz, 2026-12-09). Same treatment as the Startup Foundry family.
+back_to: /funding/
 ---
 
 <img class="align-right media-medium" src="../images/live/harvard-iqss/files/datafest2019-crop_dwayne-liburd.png" alt="Conference speaker with projected presentation and audience" />

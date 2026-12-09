@@ -6,6 +6,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 source_url: https://www.iq.harvard.edu/research-grants
+# Retires the duplicate scrape at content/misc/research_grants.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/research_grants/"]
+# Breadcrumb: a child of the Funding landing page, which links to it as a
+# card (Liz, 2026-12-09). Same treatment as the Startup Foundry family.
+back_to: /funding/
 ---
 
 <img class="align-right media-small" src="../images/live/harvard-iqss/files/research-grants-1.jpg" alt="students at event with media" />

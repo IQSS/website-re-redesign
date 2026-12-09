@@ -7,6 +7,9 @@ layout: "resource-page"
 hero_image: "images/live/harvard-iqss/files/iq-computer-lab-hero.png"
 hero_image_alt: "Close-up of hands working at open laptops on a table"
 source_url: https://www.iq.harvard.edu/book-a-desk
+# Retires the duplicate scrape at content/misc/book_a_desk.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/book_a_desk/"]
 ---
 
 <p>IQSS affiliates can book time slots at our office to work and meet.</p>

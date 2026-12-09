@@ -4,6 +4,13 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/peer-pre-review
 title: rapidPeer
+# Retired 2026-12-09 (Liz): duplicate scrape of the finished rapidPeer page
+# at content/research-resources/rapidpeer.md, which takes over this address.
+# Nothing is deleted -- the file stays here and a copy is in
+# iqss-archive/2026-12-09-misc-group2.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="rapidPeer" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

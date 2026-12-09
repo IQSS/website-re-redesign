@@ -7,6 +7,9 @@ layout: "resource-page"
 hero_image: "images/Become%20an%20affiliate%20hero%20-%20IQSS2026-3533.jpg"
 hero_image_alt: "An IQSS mug holding IQSS pens on a table"
 source_url: https://www.iq.harvard.edu/become-an-affiliate
+# Retires the duplicate scrape at content/misc/become_an_affiliate.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/become_an_affiliate/"]
 ---
 
 <p>IQSS welcomes requests from scholars who participate in the life of the Institute to become affiliates. Opportunities to participate in the life of the Institute include attending seminars, giving talks to the IQSS community, working with IQSS graduate student affiliates, co-authoring or otherwise collaborating with IQSS affiliates, serving on committees, reviewing scholarly grant applications, attending events, and sharing in a pot of coffee in the IQSS "Quantina" common space. Below is a list of affiliations and requirements. Affiliation also allows graduate students and Harvard Faculty to apply for funding or access IQSS-based services, such as Sponsored Research Services. If you have further questions, please contact <a href="mailto:affiliation@iq.harvard.edu">affiliation@iq.harvard.edu</a>.</p>

@@ -31,7 +31,15 @@
             <li><a href="{{ $parent.RelPermalink }}">{{ $parent.LinkTitle }}</a></li>
             <li aria-hidden="true" style="color:#999;">&rsaquo;</li>
             {{ end }}
-            <li><span aria-current="page">{{ .Title }}</span></li>
+            {{/* A page can shorten its own crumb with `crumb`, so a child of a
+                 family does not repeat the family name: the Academic Founders
+                 page is titled "The IQSS Startup Foundry - Academic Founders"
+                 but its crumb reads "Academic Founders" (Liz, 2026-12-09).
+                 Unset, the crumb is the title, as before. Deliberately not
+                 LinkTitle: /people/ sets linkTitle "People" so that profiles
+                 get a short parent crumb, and its own crumb should stay
+                 "Affiliate Directory". */}}
+            <li><span aria-current="page">{{ .Params.crumb | default .Title }}</span></li>
         </ol>
     </div>
 </nav>

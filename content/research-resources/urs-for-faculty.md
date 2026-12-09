@@ -6,6 +6,9 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 source_url: https://www.iq.harvard.edu/undergraduate-research-scholars/for-faculty
+# Retires the duplicate scrape at content/misc/undergraduate_research_scholars_for_faculty.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/undergraduate_research_scholars_for_faculty/"]
 ---
 
 <p>Take advantage of Undergraduate Research Scholars funding to bring in more research support for your project. The URS Program provides grant funding and payroll infrastructure to compensate undergraduates to work as research assistants on approved projects, up to a maximum grant of $1,250 per year.</p>

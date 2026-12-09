@@ -6,6 +6,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 source_url: https://www.iq.harvard.edu/dissertation-awards
+# Retires the duplicate scrape at content/misc/dissertation_awards.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/dissertation_awards/"]
+# Breadcrumb: a child of the Funding landing page, which links to it as a
+# card (Liz, 2026-12-09). Same treatment as the Startup Foundry family.
+back_to: /funding/
 ---
 
 <img class="align-right media-small" src="../images/live/harvard-iqss/files/student-5.jpg" alt="student studying" />

@@ -7,6 +7,9 @@ layout: "resource-page"
 hero_image: "images/Funding%20hero.jpg"
 hero_image_alt: "person working at a computer in the IQSS main office"
 source_url: https://www.iq.harvard.edu/funding
+# Retires the duplicate scrape at content/misc/funding_0.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/funding_0/"]
 ---
 
 IQSS supports the research efforts of its affiliated faculty, graduate students and undergraduates via a variety of funding opportunities designed to move the frontiers of social science knowledge. Funding opportunities are available in the categories listed below.

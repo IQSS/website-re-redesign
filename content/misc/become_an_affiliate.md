@@ -4,6 +4,13 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/become-an-affiliate
 title: Become an Affiliate
+# Retired 2026-12-09 (Liz): duplicate scrape of the finished page at
+# content/become-an-affiliate.md, which carries the same source_url and
+# takes over this address. Nothing is deleted -- the file stays here and a
+# copy is in iqss-archive/2026-12-09-misc-exact-duplicates.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Become an Affiliate" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

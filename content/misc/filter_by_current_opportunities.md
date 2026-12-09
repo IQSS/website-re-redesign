@@ -4,6 +4,18 @@ draft: false
 section: misc
 source_url: https://urs.iq.harvard.edu/filter_by/current-opportunities
 title: Undergraduate Research Scholars
+# Retired 2026-12-09 (Liz): duplicate scrape of the finished page at
+# content/research-resources/undergraduate-research-scholars.md, which takes
+# over this address. NOTE this scrape also carries a Current Opportunities
+# section listing two openings (Mapping historical military and conflict
+# databases; Business Influence in Trade, Climate, and Social Policy) that the
+# rebuilt opportunities page, content/research-resources/urs-research-
+# opportunities.md, does not -- it reads "No current openings for now". Liz was
+# shown this on 2026-12-09 and chose to retire anyway. Nothing is deleted: the
+# file stays here and a copy is in iqss-archive/2026-12-09-misc-group2-final.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Undergraduate Research Scholars" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

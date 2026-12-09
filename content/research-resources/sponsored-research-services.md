@@ -5,6 +5,9 @@ lastmod: 2026-12-04
 draft: false
 layout: "resource-page"
 hero_image: "images/sponsored-research.jpg"
+# Retires the duplicate scrape at content/misc/sponsored_research_services.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/sponsored_research_services/"]
 ---
 
 <p><a href="https://osp.finance.harvard.edu/">The Office for Sponsored Programs (OSP)</a> provides pre- and post-award support in service of Harvard investigators, including IQSS researchers.</p>

@@ -4,6 +4,17 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/computer-lab-services/lab-software
 title: Installed Software
+# Retired 2026-12-09: this is the scrape of the lab Installed Software page.
+# Its rebuilt counterpart, content/research-resources/labs-software.md, was
+# itself retired on 2026-12-04 because Liz no longer wants the lab page, so
+# there is no page for this address to land on and it carries no alias --
+# leaving the scrape rendering would have kept the unwanted page published
+# here. Flagged to Liz 2026-12-09; reverse this if the lab page comes back.
+# Nothing is deleted: the file stays here and a copy is in
+# iqss-archive/2026-12-09-misc-exact-duplicates.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="Installed Software" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

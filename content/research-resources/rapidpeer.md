@@ -6,6 +6,11 @@ draft: false
 layout: "resource-page"
 hide_header: true
 source_url: https://www.iq.harvard.edu/rapidpeer
+# Retires three duplicate scrapes (Liz, 2026-12-09); all three addresses land
+# here: content/misc/rapidPeer.md and content/misc/peer_pre_review.md, both
+# scrapes of this page, and content/misc/index_php_iqss_index.md, a stub of the
+# external rapidPeer submission portal.
+aliases: ["/misc/rapidpeer/", "/misc/peer_pre_review/", "/misc/index_php_iqss_index/"]
 ---
 
 <div class="live-page">

@@ -6,6 +6,9 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 source_url: https://www.iq.harvard.edu/undergraduate-research-scholars/for-students
+# Retires the duplicate scrape at content/misc/undergraduate_research_scholars_for_students.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/undergraduate_research_scholars_for_students/"]
 ---
 
 <p>Harvard undergraduates can participate in the research mission of the University by working as paid research assistants to IQSS Faculty Affiliates. Faculty funded by the URS program come from a wide array of schools and disciplines at Harvard. There are two ways you can join our program:</p>

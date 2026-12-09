@@ -6,6 +6,12 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 source_url: https://www.iq.harvard.edu/travel-grants
+# Retires the duplicate scrape at content/misc/travel_grants.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/travel_grants/"]
+# Breadcrumb: a child of the Funding landing page, which links to it as a
+# card (Liz, 2026-12-09). Same treatment as the Startup Foundry family.
+back_to: /funding/
 ---
 
 <img class="align-right media-small" src="../images/live/harvard-iqss/files/travel-grants.jpg" alt="people talking poster session event" />

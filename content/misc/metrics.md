@@ -4,6 +4,13 @@ draft: false
 section: misc
 source_url: https://www.iq.harvard.edu/metrics
 title: IQSS Metrics
+# Retired 2026-12-09 (Liz): duplicate scrape of the finished page at
+# content/metrics.md, which carries the same source_url and
+# takes over this address. Nothing is deleted -- the file stays here and a
+# copy is in iqss-archive/2026-12-09-misc-exact-duplicates.
+build:
+  render: never
+  list: never
 ---
 
 <main aria-label="IQSS Metrics" aria-labelledby="page-title" id="main-content" lang="en" role="main" tabindex="-1">

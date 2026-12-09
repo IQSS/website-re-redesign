@@ -1,7 +1,7 @@
 ---
 title: "Our Impact"
 date: 2026-05-28
-lastmod: 2026-12-08
+lastmod: 2026-12-09
 draft: false
 layout: "resource-page"
 # Liz's photo through the CGIS skylight (2026-12-04), under the name she
@@ -9,6 +9,9 @@ layout: "resource-page"
 hero_image: "images/Our Impact hero IQSS2026-3267.jpg"
 hero_image_alt: "view through a window of a blue sky and clouds reflected on the windows of the CGIS Knafel Building"
 subtitle: "IQSS encourages and allows researchers to think more expansively and take on projects that would otherwise have been impossible."
+# Retires the duplicate scrape at content/misc/our_impact.md
+# (Liz, 2026-12-09); its address lands here.
+aliases: ["/misc/our_impact/"]
 ---
 
 These are examples of how IQSS drives tangible change in the world.
@@ -226,6 +229,18 @@ These are examples of how IQSS drives tangible change in the world.
 IQSS is a University-wide research institute with a footprint in every Harvard school and numerous constituent projects, programs, centers, services, products, and collaborations, along with activities in more than 100 countries. The Institute is supported by dozens of funding sources, including visionary philanthropists, foundations, funding agencies, corporations, multiple Harvard units, and others.
 
 Critical to our mission is our core team of staff who keep the Institute running, and our extended team of staff in our programs, initiatives, and other units. Beyond that are our academic appointments — faculty, fellows, and researchers whose primary research home is IQSS — and our hundreds of affiliates who contribute to our intellectual life.
+
+<div class="band band--navy">
+<div style="text-align: center;">
+
+## IQSS Financial Supporters
+
+The work of IQSS would not be possible without the generous support of many individuals and organizations.
+
+#### [See recent IQSS financial supporters](iqss-supporters/)
+
+</div>
+</div>
 
 <div class="gift-band">
 <img class="gift-band__photo" src="../images/live/harvard-iqss/files/donate-band-bg.jpg" alt="Two people sitting on a couch in conversation" />

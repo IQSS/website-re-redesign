@@ -230,7 +230,17 @@ IQSS is a University-wide research institute with a footprint in every Harvard s
 
 Critical to our mission is our core team of staff who keep the Institute running, and our extended team of staff in our programs, initiatives, and other units. Beyond that are our academic appointments — faculty, fellows, and researchers whose primary research home is IQSS — and our hundreds of affiliates who contribute to our intellectual life.
 
-<div class="band band--navy">
+<style>
+/* Financial Supporters sits directly on top of Make a Gift, as on live. Bands
+   normally carry 48px margins to separate them from body copy; between two
+   full-width colour blocks that collapsed margin showed as a white seam, so
+   it is closed here (Liz, 2026-12-09). Each band keeps its own inner padding,
+   so the text does not crowd the join. Scoped to this page: it is the only
+   place the two bands are adjacent. */
+.rp-content .band--navy.band--flush + .gift-band { margin-top: 0; }
+</style>
+
+<div class="band band--navy band--flush" style="margin-bottom: 0;">
 <div style="text-align: center;">
 
 ## IQSS Financial Supporters

@@ -137,6 +137,19 @@
                     </div>
                 </div>
 
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Startup Foundry</h3>
+                        <button class="expand-btn" onclick="toggleProgram(this)">
+                            <span>+</span>
+                        </button>
+                    </div>
+                    <div class="program-content">
+                        <p>With a mission to transform research into commercial and societal impact, the IQSS Startup Foundry helps Harvard social science researchers turn ideas into ventures, partnerships, tools, and products that reach the people who need them.</p>
+                        <a href="{{ "news/a-new-industry-academic-initiative-at-iqss/" | relURL }}" class="read-more">Read more about Startup Foundry →</a>
+                    </div>
+                </div>
+
             </div>
         </div>
     </div>
@@ -292,12 +305,33 @@
     margin-bottom: 50px;
 }
 
+/* align-items: start keeps a closed card at its own height when the card
+   beside it opens; the default stretch made the neighbour look like an
+   empty open drawer (Liz, 2026-12-09). */
 .programs-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
     gap: 25px;
+    align-items: start;
     max-width: 1200px;
     margin: 0 auto;
+}
+
+/* Two independent columns (Liz, 2026-12-09): the script below deals the
+   cards into one stack per grid column, so opening a drawer pushes down only
+   the cards beneath it in its own column. Without the script, or when the
+   grid is one column wide, the plain grid above applies. */
+.programs-grid.is-split {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+.programs-col {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 }
 
 .program-card {
@@ -492,27 +526,68 @@
 </style>
 
 <script>
-function toggleProgram(button) {
-    const card = button.closest('.program-card');
-    const content = card.querySelector('.program-content');
-    const isExpanded = content.classList.contains('expanded');
-
-    if (isExpanded) {
-        content.classList.remove('expanded');
-        button.classList.remove('expanded');
-        button.querySelector('span').textContent = '+';
-    } else {
-        content.classList.add('expanded');
-        button.classList.add('expanded');
-        button.querySelector('span').textContent = '×';
-    }
+// One drawer open at a time (Liz, 2026-12-09): opening a drawer closes any
+// other. aria-expanded tells screen readers whether each drawer is open.
+function setProgram(button, open) {
+    const content = button.closest('.program-card').querySelector('.program-content');
+    content.classList.toggle('expanded', open);
+    button.classList.toggle('expanded', open);
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    button.querySelector('span').textContent = open ? '×' : '+';
 }
+function toggleProgram(button) {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    document.querySelectorAll('.program-card .expand-btn').forEach(function (b) {
+        if (b !== button) setProgram(b, false);
+    });
+    setProgram(button, open);
+}
+document.querySelectorAll('.program-card .expand-btn').forEach(function (b) {
+    const name = b.closest('.program-header').querySelector('h3').textContent;
+    b.setAttribute('aria-expanded', 'false');
+    b.setAttribute('aria-label', name);
+    b.querySelector('span').setAttribute('aria-hidden', 'true');
+});
+
+// Deal the cards into independent columns (see .programs-grid.is-split).
+// The grid itself says how many columns fit; cards go left, right, left...
+// so the rows read as before. Re-run on resize; open drawers stay open.
+(function () {
+    const grid = document.querySelector('.programs-grid');
+    if (!grid) return;
+    const cards = Array.from(grid.querySelectorAll('.program-card'));
+    function layout() {
+        grid.classList.remove('is-split');
+        cards.forEach(function (c) { grid.appendChild(c); });
+        grid.querySelectorAll('.programs-col').forEach(function (col) { col.remove(); });
+        const n = getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length;
+        if (n < 2) return;
+        const cols = [];
+        for (let i = 0; i < n; i++) {
+            const col = document.createElement('div');
+            col.className = 'programs-col';
+            grid.appendChild(col);
+            cols.push(col);
+        }
+        cards.forEach(function (c, i) { cols[i % n].appendChild(c); });
+        grid.classList.add('is-split');
+    }
+    layout();
+    let t;
+    window.addEventListener('resize', function () {
+        clearTimeout(t);
+        t = setTimeout(layout, 150);
+    });
+})();
 
 // Add click handler to program headers
 document.addEventListener('DOMContentLoaded', function() {
     const headers = document.querySelectorAll('.program-header');
     headers.forEach(header => {
-        header.addEventListener('click', function() {
+        header.addEventListener('click', function(e) {
+            // The button has its own onclick; without this check a click on
+            // it bubbled up here and toggled the drawer straight back.
+            if (e.target.closest('.expand-btn')) return;
             const button = this.querySelector('.expand-btn');
             toggleProgram(button);
         });

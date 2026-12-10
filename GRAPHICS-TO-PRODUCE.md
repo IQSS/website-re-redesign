@@ -249,12 +249,36 @@ Same artwork and same proportions as item 2, so whatever produces the new
 `iqss-logo.png` should produce this one in the same pass — one light, one
 white — and an SVG would settle both at any size.
 
-**Also still missing: `iqss-logo-gray-compact-dark.png`**, the white version
-of the compact mark in item 3, for screens 900px and narrower. No file for it
-exists at all. The template already looks for it at that exact path, so
-dropping the file into `static/images/` is the only step needed. Until then
-the masthead band deliberately stays white below 900px, which reads as a
-bright strip across the top of an otherwise dark page.
+---
+
+## 8. IQSS compact mark, white-on-dark — re-export
+
+The partner to item 7, for screens 900px and narrower. It was missing
+entirely until 2026-12-09, when the masthead band had to stay white on phones
+even in dark mode — a bright strip across the top of an otherwise dark page.
+
+**This one is already sharp.** It was not cut down from the 267 × 68 file:
+`iqss-logo-gray-compact.png` turned out to use ring colour `#C65C28`, which is
+the same copper, pixel for pixel, as the white lockup Liz supplied. The two
+are the same artwork, differing only in the colour of the type — so the dark
+compact mark was derived from the full-size grey file by recolouring the type
+white and leaving the rings untouched, at the grey file's own 1331 × 508.
+
+| | |
+|---|---|
+| **File** | `static/images/iqss-logo-gray-compact-dark.png` |
+| **Derived from** | `static/images/iqss-logo-gray-compact.png` (type recoloured, rings untouched) |
+| **Where used** | Site header, **every page**, on screens 900px and narrower, in dark mode only |
+| **Currently** | 1331 × 508, 102 KB |
+| **Displayed at** | 147 × 56 — the same 9× oversize as item 3, inherited from it |
+| **Produce at** | **294 × 112 px** |
+| **Ratio** | 2.62:1 |
+| **Format** | **SVG preferred**; PNG-24 with transparent background otherwise |
+| **Target weight** | ≤ 5 KB as SVG, ≤ 12 KB as PNG |
+
+Nothing here is wrong with the artwork — it is oversized in exactly the way
+item 3 is, because it came from item 3. Re-export the pair together, one grey
+and one white, and an SVG would settle both.
 
 ## Not needed
 

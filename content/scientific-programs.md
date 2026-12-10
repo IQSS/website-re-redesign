@@ -9,17 +9,17 @@ subtitle: "IQSS scientific programs focus on areas of inquiry that are of partic
 
 <div class="card-grid card-grid--logos">
 <div class="card">
-<a class="card-logo" href="https://hfh.fas.harvard.edu/" target="_blank"><img src="../images/sp-human-flourishing.jpg" alt="Human Flourishing Program" /></a>
+<a class="card-logo card-logo--pad" href="https://hfh.fas.harvard.edu/" target="_blank"><img style="--pad-r:3%" src="../images/sp-human-flourishing.jpg" alt="Human Flourishing Program" /></a>
 <h3><a href="https://hfh.fas.harvard.edu/" target="_blank">The Human Flourishing Program</a></h3>
 <p>The Human Flourishing Program aims to integrate knowledge from the empirical social sciences and the humanities on topics such as religion, virtue, work, purpose, forgiveness, marriage and family.</p>
 </div>
 <div class="card">
-<a class="card-logo" href="https://gis.harvard.edu/" target="_blank"><img src="../images/sp-cga.png" alt="Center for Geographic Analysis" /></a>
+<a class="card-logo card-logo--crop" style="--w:100.1%;--h:133.5%;--l:1.61%;--t:-17.0%" href="https://gis.harvard.edu/" target="_blank"><img src="../images/sp-cga.png" alt="Center for Geographic Analysis" /></a>
 <h3><a href="https://gis.harvard.edu/" target="_blank">The Center for Geographic Analysis</a></h3>
 <p>The Center for Geographic Analysis administers Harvard-wide GIS infrastructure, collects and disseminates spatial datasets, and provides training and consultation in the use of geospatial technologies.</p>
 </div>
 <div class="card">
-<a class="card-logo" href="https://socialscience.one/" target="_blank"><img src="../images/sp-social-science-one.png" alt="Social Science One" /></a>
+<a class="card-logo card-logo--pad" href="https://socialscience.one/" target="_blank"><img style="--pad-l:1.1%;--pad-r:1.1%" src="../images/sp-social-science-one.png" alt="Social Science One" /></a>
 <h3><a href="https://socialscience.one/" target="_blank">Social Science One</a></h3>
 <p>Social Science One implements a new type of partnership between academic researchers and the private sector to enable the use of information amassed by companies to address societal issues, while ensuring the highest standards of privacy and data security.</p>
 </div>
@@ -27,7 +27,7 @@ subtitle: "IQSS scientific programs focus on areas of inquiry that are of partic
 
 <div class="card-grid card-grid--logos">
 <div class="card">
-<a class="card-logo" href="{{< relref "program-higher-education-research" >}}"><img src="../images/sp-higher-ed.png" alt="Council on Academic Freedom at Harvard logo" /></a>
+<a class="card-logo card-logo--pad" href="{{< relref "program-higher-education-research" >}}"><img style="--pad-l:3%;--pad-r:3%" src="../images/sp-higher-ed.png" alt="Council on Academic Freedom at Harvard logo" /></a>
 <h3><a href="{{< relref "program-higher-education-research" >}}">Program on Higher Education Research</a></h3>
 <p>The PHER supports rigorous research on academic freedom and topics pertaining to higher education. It is home to the Council on Academic Freedom at Harvard, a group of more than 200 Harvard faculty members dedicated to the promotion of civil discourse and viewpoint diversity at Harvard.</p>
 </div>
@@ -63,12 +63,12 @@ subtitle: "IQSS scientific programs focus on areas of inquiry that are of partic
 
 <div class="card-grid card-grid--logos">
 <div class="card">
-<a class="card-logo" href="https://projects.iq.harvard.edu/peblss" target="_blank"><img src="../images/sp-peblss.jpg" alt="Program on Experience Based Learning" /></a>
+<a class="card-logo card-logo--crop" style="--w:100%;--h:102.22%;--l:0%;--t:-1.11%" href="https://projects.iq.harvard.edu/peblss" target="_blank"><img src="../images/sp-peblss.jpg" alt="Program on Experience Based Learning" /></a>
 <h3><a href="https://projects.iq.harvard.edu/peblss" target="_blank">The Program on Experience Based Learning in the Social Sciences</a></h3>
 <p>The Program on Experience Based Learning in the Social Sciences provides a modern support infrastructure to Harvard programs and faculty that create active learning opportunities for Harvard students.</p>
 </div>
 <div class="card">
-<a class="card-logo" href="https://dataprivacylab.org/" target="_blank"><img src="../images/sp-data-privacy-lab.png" alt="Data Privacy Lab" /></a>
+<a class="card-logo card-logo--pad" href="https://dataprivacylab.org/" target="_blank"><img style="--pad-l:2.5%;--pad-r:3%" src="../images/sp-data-privacy-lab.png" alt="Data Privacy Lab" /></a>
 <h3><a href="https://dataprivacylab.org/" target="_blank">The Data Privacy Lab</a></h3>
 <p>The Data Privacy Lab creates technologies and related policies that balance privacy protection and society's need to collect and share sensitive information for many worthy purposes.</p>
 </div>

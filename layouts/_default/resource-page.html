@@ -696,13 +696,81 @@
     margin: -25px -25px 15px;
 }
 
+/* 2:1, not 16:9 (Liz, 2026-12-10). Liz asked for the white band above these
+   images to go -- clearest on the Murray Archive card, whose photograph has a
+   black background, so the letterbox showed as a bright strip. Five of the
+   twelve files are exactly 360x180, Murray and The Future of Media among
+   them, so a 2:1 frame fits them edge to edge and the band disappears with
+   nothing cropped. object-fit:cover would also have removed it, but at the
+   cost of cutting 11% off the sides, which would have clipped the words in
+   "The Future of Media Project".
+
+   The files that are not 2:1 still letterbox, but every one of those has a
+   white or transparent background, so against the card it cannot be seen. */
 .rp-content .card-grid--logos .card img {
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 2 / 1;
     object-fit: contain;
     border-radius: 0;
+}
+
+/* Some logo files have no margin of their own: the mark runs to the edge of
+   the file, so on the card it touches the card's edge. These insets add that
+   margin back. Liz pointed at DLABSS as the standard to match -- its file
+   carries 8px left and 10px right of its 360px width, about 2.5% -- and the
+   values are tuned per file to leave the MARK, not the file, roughly 3% of
+   the card's width clear on each side. Measure before changing one: the mark
+   box is not the file box ([[logo-files-have-padding]]). */
+.rp-content .card-grid--logos .card-logo--pad img {
+    box-sizing: border-box;
+    padding-left: var(--pad-l, 0);
+    padding-right: var(--pad-r, 0);
+}
+
+/* For a file whose mark is a narrow band floating in a tall canvas, an inset
+   is not enough -- the frame has to be cut to the band, or the mark stays
+   small while the file's own empty space takes the room. The four values
+   place the band exactly as layouts/_default/news-page.html describes. */
+.rp-content .card-grid--logos .card > .card-logo--crop {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 2 / 1;
+}
+
+.rp-content .card-grid--logos .card-logo--crop img {
+    position: absolute;
+    width: var(--w);
+    height: var(--h);
+    left: var(--l);
+    top: var(--t);
+    aspect-ratio: auto;
+    object-fit: fill;
+}
+
+/* Every banner in this grid sits on a white plate.
+
+   Two of the twelve files have a transparent background where the other ten
+   are opaque: Social Science One and the CAFH mark. Measured, not guessed --
+   Social Science One is 86.1% fully transparent pixels and CAFH 65.5%; the
+   other ten are 0.0%. In light mode that made no difference, since the card
+   behind them is white either way, but in dark mode the card is #262626, so
+   those two showed their artwork straight onto charcoal while every
+   neighbour sat on a white plate of its own, and the CAFH wordmark in
+   particular was hard to read.
+
+   The plate is applied to the whole grid rather than tagged per image, so
+   that every banner area is exactly the same size and colour whether or not
+   the plate happens to be visible through the file on top of it
+   (Liz, 2026-12-10). On an opaque file it shows only where object-fit
+   letterboxes the image, which is where the old per-image version left a
+   gap. card-grid--logos is used by content/scientific-programs.md and by no
+   other page, so this cannot reach a card elsewhere on the site. */
+.rp-content .card-grid--logos .card > .card-logo,
+.rp-content .card-grid--logos .card > img {
+    background: #fff;
 }
 
 /* Body images floated right beside the opening text, as live's

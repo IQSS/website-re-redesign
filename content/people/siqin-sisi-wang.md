@@ -4,7 +4,7 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/siqin-sisi-wang
 title: Siqin (Sisi) Wang
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Center for Geographic Analysis"]
 layout: "resource-page"
 job_title: "Associate Chair, Spatial Data Lab, Harvard CGA"

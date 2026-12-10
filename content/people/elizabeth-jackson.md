@@ -8,7 +8,7 @@ subtitle: "Executive Director of IQSS"
 job_title: "Executive Director of IQSS"
 email: "ejackson@iq.harvard.edu"
 photo: "images/people-elizabeth-jackson.jpg"
-role: ["Leadership", "Steering Committee"]
+role: ["Leadership", "Staff", "Steering Committee"]
 role_weight: 20
 steering_weight: 20
 foundry_title: ["Executive Director of IQSS"]

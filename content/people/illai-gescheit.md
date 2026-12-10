@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Executive Affiliate, Startup Foundry"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 photo: "images/people-illai-gescheit.jpeg"
 foundry_title: ["Serial Entrepreneur, Investor, Advisor"]

@@ -9,7 +9,7 @@ job_title: "Associate, Human Flourishing Program"
 subtitle: "Associate, Human Flourishing Program"
 photo: "images/live/2026-06/Jonathan%20%20Rutledge%202026.jpeg"
 email: "Jonathan_Rutledge@fas.harvard.edu"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Human Flourishing Program"]
 ---
 

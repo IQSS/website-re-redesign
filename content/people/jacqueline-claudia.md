@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Executive Associate, IQSS Startup Foundry"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 photo: "images/people-jacqueline-claudia.jpg"
 foundry_title: ["CEO, Serial Entrepreneur, Advisor"]

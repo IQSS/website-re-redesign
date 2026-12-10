@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Executive Affiliate, Startup Foundry; SeeDigital.ai"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 photo: "images/people-craig-marris.jpg"
 foundry_title: ["Chief Sustainability Officer, EROAD"]

@@ -4,7 +4,7 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/sooahn-shin
 title: Sooahn Shin
-role: ["Affiliated Graduate Students"]
+role: ["Associates"]
 layout: "resource-page"
 job_title: "PhD Student in Government, GSAS"
 subtitle: "PhD Student in Government, GSAS"

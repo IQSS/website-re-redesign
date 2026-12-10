@@ -4,7 +4,7 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/matthew-t-lee
 title: Matthew T Lee
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Human Flourishing Program"]
 layout: "resource-page"
 job_title: "Research Associate, Human Flourishing Program"

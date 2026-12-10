@@ -9,7 +9,7 @@ job_title: "Pre-Doctoral Research Fellow"
 subtitle: "Pre-Doctoral Research Fellow"
 photo: "images/live/2026-07/Katalina%20Toth%202026.png"
 email: "ktoth@iq.harvard.edu"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Staff"]
 ---
 
 <img src="../../images/live/2026-07/Katalina%20Toth%202026.png" alt="Katalina Toth" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

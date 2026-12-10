@@ -7,7 +7,7 @@ hero_image: ""
 subtitle: "HBS Executive Fellow; Founder and Board Chairman at Vitu"
 job_title: "HBS Executive Fellow; Founder and Board Chairman at Vitu"
 photo: "images/people-kelly-kimball.jpeg"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 foundry_title: ["HBS Executive Fellow", "Founder and Board Chairman at Vitu"]
 foundry_board: 30

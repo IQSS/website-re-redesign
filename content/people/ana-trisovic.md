@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Research Scientist"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 ---
 
 <img src="../../images/live/harvard-iqss/files/ana-trisovic_2019_0.jpg" alt="Ana Trisovic" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

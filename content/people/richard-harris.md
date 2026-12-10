@@ -7,7 +7,7 @@ hero_image: ""
 subtitle: "VP of Licensing at Intellectual Ventures"
 job_title: "VP of Licensing at Intellectual Ventures"
 photo: "images/people-richard-harris.jpg"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 foundry_title: ["VP of Licensing at Intellectual Ventures"]
 foundry_board: 40

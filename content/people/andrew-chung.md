@@ -9,7 +9,7 @@ job_title: "Executive Fellow, Venture Translation & Innovation, Startup Foundry"
 subtitle: "Executive Fellow, Venture Translation & Innovation, Startup Foundry"
 photo: "images/live/2026-07/Andrew%20Chung%202024.jpg"
 email: "andrew@1955capital.com"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 ---
 

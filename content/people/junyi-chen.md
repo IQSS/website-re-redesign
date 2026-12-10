@@ -8,6 +8,12 @@ subtitle: "GIS Analyst, Center for Geographic Analysis"
 role: ["Staff"]
 program: ["Center for Geographic Analysis"]
 email: "junyichen@fas.harvard.edu"
+# Retired 2026-12-10 (Liz): no longer on the IQSS staff list (HR, 2026-12-09). Staff are not made
+# alumni; the profile is simply not built. Copy in
+# iqss-archive/2026-12-10-staff-list-review.
+build:
+  render: never
+  list: never
 ---
 
 <img src="../../images/live/harvard-iqss/files/junyi-chen_2025.jpg" alt="Junyi Chen" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

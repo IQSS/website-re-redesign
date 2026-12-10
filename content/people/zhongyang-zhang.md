@@ -7,20 +7,17 @@ section: people
 source_url: https://www.iq.harvard.edu/people/zhongyang-zhang
 job_title: "Fellow, China Biographical Database Project (CBDB)"
 subtitle: "Fellow, China Biographical Database Project (CBDB)"
-photo: "images/live/2026-07/Zhongyang%20Zhang%202026.JPG"
-email: "zhongyangzhang@fas.harvard.edu"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Alumni"]
 program: ["China Biographical Database (CBDB)"]
+# Alumni card 2026-12-10 (Liz): CBDB visit ended (CBDB visitors list, 2026).
+# Full profile in iqss-archive/2026-12-10-staff-list-review.
+build:
+  render: never
+  list: always
 ---
-
-<img src="../../images/live/2026-07/Zhongyang%20Zhang%202026.JPG" alt="Zhongyang Zhang" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Zhongyang Zhang
 
 **Fellow, China Biographical Database Project (CBDB)**
 
-**PhD Candidate, Zhejiang University**
-
-{{< profile-links >}}
-
-<p>Areas of research: Literature in the Tang and Song Dynasties, Ancient Clans in China</p>
+Nov 2025 - Nov 2026

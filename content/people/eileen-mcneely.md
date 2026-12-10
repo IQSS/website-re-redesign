@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Executive Director, SHINE, Human Flourishing Program"
-role: ["Staff"]
+role: ["Associates"]
 program: ["Human Flourishing Program"]
 ---
 

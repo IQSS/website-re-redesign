@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Visiting Scholar, CGA; Assoc Professor, University of Kentucky"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Center for Geographic Analysis"]
 ---
 

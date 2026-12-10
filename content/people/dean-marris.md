@@ -7,7 +7,7 @@ hero_image: ""
 subtitle: "Chief Data Science Officer, EROAD"
 job_title: "Chief Data Science Officer, EROAD"
 photo: "images/people-dean-marris.jpg"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 foundry_title: ["Chief Data Science Officer, EROAD"]
 foundry_fellow: 50

@@ -7,6 +7,11 @@ hero_image: ""
 subtitle: "Postdoctoral Fellow, Laboratory for Innovation Science"
 role: ["Staff", "Visiting Scholars, Fellows, & General Affiliates"]
 program: ["Laboratory for Innovation Science (LISH)"]
+# Retired 2026-12-10 (Liz): LISH is no longer housed at IQSS; no alumni card (Liz).
+# Copy in iqss-archive/2026-12-10-staff-list-review.
+build:
+  render: never
+  list: never
 ---
 
 <img src="../../images/live/harvard-iqss/files/jacqueline-ng-lane.jpg" alt="Jacqueline Ng Lane" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

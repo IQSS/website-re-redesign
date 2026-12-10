@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "IQSS Startup Foundry Executive Fellow"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 photo: "images/people-candace-fleming.jpg"
 foundry_title: ["CEO/COO, Serial Entrepreneur, Operator"]

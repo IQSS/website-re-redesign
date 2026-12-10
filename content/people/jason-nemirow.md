@@ -9,6 +9,7 @@ job_title: "Director, Program on Higher Education Research"
 email: "nemirow@fas.harvard.edu"
 photo: "images/people-jason-nemirow.jpg"
 role: ["Leadership", "Staff"]
+program: ["Program on Higher Education Research"]
 role_weight: 80
 ---
 

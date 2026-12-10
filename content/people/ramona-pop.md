@@ -7,6 +7,12 @@ hero_image: ""
 subtitle: "LISH Director, D^3 HBS"
 role: ["Staff"]
 program: ["Laboratory for Innovation Science (LISH)"]
+# Retired 2026-12-10 (Liz): LISH is no longer housed at IQSS. Staff are not made
+# alumni; the profile is simply not built. Copy in
+# iqss-archive/2026-12-10-staff-list-review.
+build:
+  render: never
+  list: never
 ---
 
 <img src="../../images/live/harvard-iqss/files/ramona-pop_2024.png" alt="Ramona Pop" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

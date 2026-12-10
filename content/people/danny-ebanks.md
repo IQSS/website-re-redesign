@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Research Associate"
-role: ["Staff", "Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Staff"]
 email: "debanks@g.harvard.edu"
 ---
 

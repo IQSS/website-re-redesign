@@ -7,6 +7,11 @@ hero_image: ""
 subtitle: "Geospatial Data Scientist, Center for Geographic Analysis"
 role: ["Affiliated Undergraduate Students", "Staff"]
 program: ["Center for Geographic Analysis"]
+# Retired 2026-12-10 (Liz): staff and undergraduate tags; Liz chose retirement over an alumni card.
+# Copy in iqss-archive/2026-12-10-staff-list-review.
+build:
+  render: never
+  list: never
 ---
 
 <img src="../../images/live/harvard-iqss/files/jack-hayes_2023.png" alt="jack-hayes_2023.png" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />

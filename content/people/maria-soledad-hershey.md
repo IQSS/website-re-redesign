@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Research Associate, Human Flourishing Program"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Staff"]
 program: ["Human Flourishing Program"]
 ---
 

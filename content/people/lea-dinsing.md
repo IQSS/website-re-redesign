@@ -4,7 +4,7 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/lea-dinsing
 title: Lea Dinsing
-role: ["Affiliated Graduate Students"]
+role: ["Associates"]
 layout: "resource-page"
 job_title: "Research Fellow, IQSS"
 subtitle: "Research Fellow, IQSS"

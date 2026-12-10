@@ -4,10 +4,10 @@ date: 2026-05-26
 draft: false
 layout: "resource-page"
 hero_image: ""
-subtitle: "Associate of IQSS"
-job_title: "Associate of IQSS"
+subtitle: "Affiliate of IQSS"
+job_title: "Affiliate of IQSS"
 photo: "images/live/2025-12/merce_crosas_0_01.jpg"
-role: ["Associates"]
+role: ["Visiting Scholars, Fellows, & General Affiliates"]
 section: people
 source_url: https://iq.harvard.edu/people/merc%C3%A8-crosas
 links:
@@ -23,7 +23,7 @@ social:
 
 ## Mercè Crosas
 
-**Associate of IQSS**
+**Affiliate of IQSS**
 
 **Director of Computational Social Sciences and Humanities, Barcelona Supercomputing Center**
 

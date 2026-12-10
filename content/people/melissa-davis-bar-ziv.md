@@ -7,7 +7,7 @@ hero_image: ""
 subtitle: "CEO/CRO, Advisor, Operator"
 job_title: "CEO/CRO, Advisor, Operator"
 photo: "images/people-melissa-davis-bar-ziv.jpg"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 foundry_title: ["CEO/CRO, Advisor, Operator"]
 foundry_fellow: 80

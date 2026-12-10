@@ -4,7 +4,7 @@ draft: false
 section: people
 source_url: https://iq.harvard.edu/people/jonathan-d-teubner
 title: Jonathan D Teubner
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Staff"]
 program: ["Human Flourishing Program"]
 layout: "resource-page"
 job_title: "Visiting Scholar, Human Flourishing Program"

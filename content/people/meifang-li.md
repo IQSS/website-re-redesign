@@ -7,18 +7,17 @@ section: people
 source_url: https://www.iq.harvard.edu/people/meifang-li
 job_title: "Visiting Scholar, China Biographical Database"
 subtitle: "Visiting Scholar, China Biographical Database"
-photo: "images/live/2026-07/Meifang%20Li%202026.jpg"
-email: "meifangli@fas.harvard.edu"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Alumni"]
 program: ["China Biographical Database (CBDB)"]
+# Alumni card 2026-12-10 (Liz): CBDB visit ended (CBDB visitors list, 2026).
+# Full profile in iqss-archive/2026-12-10-staff-list-review.
+build:
+  render: never
+  list: always
 ---
-
-<img src="../../images/live/2026-07/Meifang%20Li%202026.jpg" alt="Meifang Li" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Meifang Li
 
 **Visiting Scholar, China Biographical Database**
 
-{{< profile-links >}}
-
-Areas of research: Ming and Qing Literature; Regional Poetry Collections.
+Nov 2025 - Nov 2026

@@ -7,7 +7,7 @@ hero_image: ""
 subtitle: "Founding Partner of F5 Collective"
 job_title: "Founding Partner of F5 Collective"
 photo: "images/people-divya-reddy.jpg"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Associates"]
 program: ["Startup Foundry"]
 foundry_title: ["Founding Partner of F5 Collective"]
 foundry_board: 50

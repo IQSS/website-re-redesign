@@ -5,7 +5,7 @@ draft: false
 layout: "resource-page"
 hero_image: ""
 subtitle: "Entrepreneur-In-Residence, IQSS Startup Foundry"
-role: ["Visiting Scholars, Fellows, & General Affiliates"]
+role: ["Staff"]
 program: ["Startup Foundry"]
 photo: "images/people-brad-rosen.jpg"
 foundry_title: ["Entrepreneur in Residence"]

@@ -28,7 +28,11 @@
     width: 168px; height: 168px;
     border-radius: 50%;
     overflow: hidden;
-    background: var(--bg-light-base);
+    /* Pinned to the light-mode value of --bg-light-base rather than the token
+       itself: in dark mode that token resolves to #233040, and these five
+       glyphs are drawn for a pale disc. Liz asked on 2026-12-10 for the
+       circle to keep its light-mode shade in both themes. */
+    background: #ECF2F8;
     margin: 0 auto 14px;
 }
 
@@ -246,6 +250,83 @@
     gap: 8px;
 }
 
+/* The "see more" link at the end of the News, Events and Our Impact bands.
+   These were bare orange text links; they are now light buttons with a dark
+   border, arrow kept (Liz, 2026-12-10).
+
+   Deliberately NOT themed. Every value here is a literal rather than a
+   surface token, so the button keeps the same light face in dark mode that
+   it has in light mode -- which is what "light button" asked for, and the
+   same call as .res-icon's circle on the same day. If these ever should
+   follow the theme instead, swapping the three literals for
+   var(--surface-raised) / var(--text-strong) / var(--orange-on-surface) is
+   the whole change.
+
+   #BF5803 is the light-mode value of --orange-brand, so the link keeps the
+   colour it already had; on white it measures 5.07:1, which passes AA. The
+   hover fills with the border colour, which is what .button-outline in
+   layouts/_default/resource-page.html already does with its orange. */
+.home-seeall {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background: #fff;
+    color: #BF5803;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.home-seeall:hover,
+.home-seeall:focus-visible { background: #333; color: #fff; border-color: #333; text-decoration: none; }
+
+/* The hero's "Learn how we do it" is the same button one size up: it is the
+   page's primary call to action and sits alone over the banner photograph,
+   so it keeps the padding it already had rather than shrinking to the size
+   of a "see more" link (Liz, 2026-12-10). */
+.home-seeall--hero { padding: 12px 25px; }
+
+/* The hero inverts to orange in BOTH themes, not just dark (Liz, 2026-12-10,
+   after seeing the two side by side). It is the only one of these buttons
+   that sits on a photograph, and the banner image is dark in light mode too,
+   so the ordinary dark-fill hover sank into the crosswalk and stopped
+   reading as a button. Orange lifts off the photo, and it matches the
+   "Read the Story" button in the Nature band just below it.
+
+   The other four keep the dark fill in light mode: they sit on flat pale
+   backgrounds where dark-on-light has contrast to spare. */
+.home-seeall--hero:hover,
+.home-seeall--hero:focus-visible {
+    background: #BF5803; color: #fff; border-color: #fff;
+}
+
+/* In dark mode the hover inverts instead: the orange that was the text
+   becomes the fill, and the border goes light (Liz, 2026-12-10). The fill is
+   #BF5803 rather than dark mode's lighter #E8853A because white text on
+   #E8853A measures 2.76:1 and fails AA, where on #BF5803 it measures 5.07:1
+   and passes.
+
+   The rest state is unthemed -- see .home-seeall above -- so only the hover
+   needs the three-way selector. It mirrors the one in
+   layouts/_default/baseof.html: an explicit "dark" choice, plus "system" and
+   no-choice-yet when the reader's OS asks for dark. */
+:root[data-theme="dark"] .home-seeall:hover,
+:root[data-theme="dark"] .home-seeall:focus-visible {
+    background: #BF5803; color: #fff; border-color: #fff;
+}
+@media (prefers-color-scheme: dark) {
+    :root[data-theme="system"] .home-seeall:hover,
+    :root[data-theme="system"] .home-seeall:focus-visible,
+    :root:not([data-theme]) .home-seeall:hover,
+    :root:not([data-theme]) .home-seeall:focus-visible {
+        background: #BF5803; color: #fff; border-color: #fff;
+    }
+}
+
+/* Our Impact sets this one in flow under a paragraph rather than in a
+   flex header row, so it needs the gap the inline style used to give it. */
+.home-seeall--stacked { margin-top: 15px; }
+
 /* Our Impact side-by-side layout */
 .home-impact-flex { display: flex; gap: 40px; align-items: center; }
 .home-impact-img  { flex: 0 0 250px; }
@@ -303,7 +384,7 @@
             <div class="home-hero-text">
             <p style="color:#fff;font-size:16px;opacity:0.8;margin-bottom:10px;">The Institute for Quantitative Social Science</p>
             <h1 style="color:#fff;font-size:42px;font-weight:300;margin-bottom:20px;max-width:700px;">Collaborating on better solutions for society's biggest challenges</h1>
-            <a href="{{ "about/" | relURL }}" style="color:var(--orange-on-surface);background:var(--surface-raised);padding:12px 25px;border-radius:5px;text-decoration:none;font-weight:500;">Learn how we do it <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <a class="home-seeall home-seeall--hero" href="{{ "about/" | relURL }}">Learn how we do it <span aria-hidden="true">→</span></a><!-- M-03 -->
             </div>
         </div>
     </div>
@@ -357,7 +438,7 @@
     <div class="container">
         <div class="home-section-hdr">
             <h2 class="home-h2" style="font-weight:400;color:var(--orange-on-surface);margin:0;">Latest News</h2>
-            <a href="{{ "news/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;">All News <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <a class="home-seeall" href="{{ "news/" | relURL }}">All News <span aria-hidden="true">→</span></a><!-- M-03 -->
         </div>
         <div class="home-grid">
             <a href="{{ "news/dataverse-project-launches-redesigned-website/" | relURL }}" aria-label="Dataverse Project launches redesigned website — November 9, 2026" style="text-decoration:none;color:inherit;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform 0.3s;">
@@ -393,7 +474,7 @@
     <div class="container">
         <div class="home-section-hdr">
             <h2 class="home-h2" style="font-weight:400;color:var(--orange-on-surface);margin:0;">Funding Opportunities</h2>
-            <a href="{{ "funding/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;">View all funding opportunities <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <a class="home-seeall" href="{{ "funding/" | relURL }}">View all funding opportunities <span aria-hidden="true">→</span></a><!-- M-03 -->
         </div>
         <div class="home-grid">
             <a href="{{ "research-resources/undergraduate-research-scholars/" | relURL }}" style="text-decoration:none;color:inherit;background:var(--surface-raised);border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);">
@@ -439,7 +520,7 @@
             <div class="home-impact-body">
                 <h3 style="font-size:22px;color:var(--text-strong);margin-bottom:15px;">Investigating Flight Attendants' Safety</h3>
                 <p style="font-size:16px;line-height:1.6;color:var(--text-body);">The longest-running longitudinal study of its kind, led by Dr. Eileen McNeely at IQSS. Laboratory tests found harmful substances on airline uniforms, connecting them to reports of debilitating medical issues. Findings provided evidence in a class action lawsuit holding the manufacturer accountable.</p>
-                <a href="{{ "our-impact/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;margin-top:15px;display:inline-block;">See more impact stories <span aria-hidden="true">→</span></a><!-- M-03 -->
+                <a class="home-seeall home-seeall--stacked" href="{{ "our-impact/" | relURL }}">See more impact stories <span aria-hidden="true">→</span></a><!-- M-03 -->
             </div>
         </div>
     </div>
@@ -488,7 +569,7 @@
     <div class="container">
         <div class="home-section-hdr">
             <h2 class="home-h2" style="font-weight:400;color:var(--orange-on-surface);margin:0;">Upcoming Events</h2>
-            <a href="{{ "events/" | relURL }}" style="color:var(--orange-on-surface);text-decoration:none;font-weight:500;">View All Events <span aria-hidden="true">→</span></a><!-- M-03 -->
+            <a class="home-seeall" href="{{ "events/" | relURL }}">View All Events <span aria-hidden="true">→</span></a><!-- M-03 -->
         </div>
         {{/* Two-column tile grid, collapsing to single-column bands on small
              screens. Sized for up to 12 tiles; currently six, which is every

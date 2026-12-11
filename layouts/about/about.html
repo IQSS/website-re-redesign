@@ -358,8 +358,13 @@
     display: block;
     max-width: 95vw;
     max-height: 95vh;
-    width: auto;
+    /* An explicit width, not auto: the mission SVG has a viewBox but no
+       width or height, so 'auto' gave it no size at all and the lightbox
+       opened empty (Liz, 2026-12-11). The cap keeps a 16:9 graphic inside
+       95vh; object-fit guards any other shape against stretching. */
+    width: min(95vw, calc(95vh * 16 / 9));
     height: auto;
+    object-fit: contain;
     border-radius: 8px;
 }
 

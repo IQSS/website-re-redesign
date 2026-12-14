@@ -48,12 +48,18 @@
 
 .rm-lightbox::backdrop { background: rgba(0, 0, 0, 0.8); }
 
-.rm-lightbox img {
+/* "dialog." raises the specificity on purpose. The roadmap pages style their
+   own content images (e.g. ".rp-content img { max-width: 100%; margin: 20px 0;
+   border-radius: 8px }"), and at equal specificity that later rule won: the
+   "full size" view was squeezed to the window width, 360px on a phone.
+   Found in the keyboard test, 2026-12-14. */
+dialog.rm-lightbox img {
     display: block;
     /* Width is set from the file's own pixel width once it has loaded, so
        the image overflows its window and there is something to pan. */
     max-width: none;
     max-height: none;
+    margin: 0;
     border-radius: 0;
 }
 
@@ -156,7 +162,7 @@ function init() {
             if (!hint) {
                 hint = document.createElement('p');
                 hint.className = 'rm-lightbox__hint';
-                hint.textContent = 'Drag, scroll or pinch to see the whole roadmap';
+                hint.textContent = 'Use arrow keys or drag, scroll or pinch to see the whole roadmap.';
                 dialog.appendChild(hint);
             }
             hint.hidden = true;
@@ -221,6 +227,43 @@ function init() {
         var outside = event.clientX < box.left || event.clientX > box.right ||
                       event.clientY < box.top  || event.clientY > box.bottom;
         if (outside) dialog.close();
+    });
+
+    /* ── Keyboard panning ─────────────────────────────────────────────
+       Only the Close button can take focus inside the overlay, and arrow
+       keys on a button do not scroll its container, so without this a
+       keyboard user saw the top-left corner and nothing else (keyboard test,
+       2026-12-14). Keys pressed anywhere in the dialog bubble here. Space and
+       Enter are left alone so they still press Close; Escape is the
+       dialog's own. */
+    dialog.addEventListener('keydown', function (event) {
+        if (!dialog.classList.contains('is-pannable')) return;
+        if (event.altKey || event.ctrlKey || event.metaKey) return;
+        var step = 60;
+        var page = Math.round(dialog.clientHeight * 0.9);
+        var dx = 0, dy = 0;
+        switch (event.key) {
+            case 'ArrowLeft':  dx = -step; break;
+            case 'ArrowRight': dx = step;  break;
+            case 'ArrowUp':    dy = -step; break;
+            case 'ArrowDown':  dy = step;  break;
+            case 'PageUp':     dy = -page; break;
+            case 'PageDown':   dy = page;  break;
+            case 'Home':
+                event.preventDefault();
+                dialog.scrollLeft = 0;
+                dialog.scrollTop = 0;
+                return;
+            case 'End':
+                event.preventDefault();
+                dialog.scrollLeft = dialog.scrollWidth;
+                dialog.scrollTop = dialog.scrollHeight;
+                return;
+            default:
+                return;
+        }
+        event.preventDefault();
+        dialog.scrollBy(dx, dy);
     });
 
     window.addEventListener('resize', function () { if (dialog.open) fit(); });

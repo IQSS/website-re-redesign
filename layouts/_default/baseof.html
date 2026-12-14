@@ -223,6 +223,16 @@
             --orange-on-surface: var(--orange-brand);
             --link-on-surface: var(--font-dark-link);
 
+            /* Keyboard focus ring: a navy outline with a thin light halo
+               between it and the element (WCAG technique C40, two-colour
+               indicator). On white the halo disappears and the ring looks as
+               it always did; on the black bars, the footer, navy bands and
+               photos the halo is what shows. Keyboard test 2026-12-14 found
+               navy alone at 1.0-1.8:1 on those dark areas; 3:1 is required.
+               Dark mode swaps the pair; see the dark block. */
+            --focus-ring: #1a3a5c;
+            --focus-halo: #FFFFFF;
+
             color-scheme: light;
         }
 
@@ -308,6 +318,9 @@
                  four back here; point new text at these. */}}
             --orange-on-surface: #E8853A;
             --link-on-surface: #8FB3E0;
+
+            --focus-ring: #8FB3E0;
+            --focus-halo: #1E1E1E;
 
             --bg-light-base: #233040;
             --bg-light-alternative: #222;
@@ -718,7 +731,7 @@
         /* C-02: Visible focus indicator for keyboard users */
         .nav-menu a:focus,
         .nav-menu a:focus-visible {
-            outline: 3px solid #1a3a5c;
+            outline: 3px solid var(--focus-ring);
             outline-offset: -3px;
             background: var(--surface-tint-b);
             color: var(--text-navy);
@@ -728,8 +741,9 @@
         a:focus-visible,
         button:focus-visible,
         [tabindex]:focus-visible {
-            outline: 3px solid #1a3a5c;
+            outline: 3px solid var(--focus-ring);
             outline-offset: 2px;
+            box-shadow: 0 0 0 2px var(--focus-halo);
         }
 
         /* Main Content */

@@ -15,6 +15,8 @@
 }
 .res-card:hover,
 .res-card:focus-visible { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.26); }
+/* Keyboard focus: the global navy ring vanishes against the navy band these cards sit on, and a white halo merges with the white card, so the ring itself goes white here (about 11:1 on the band). Keyboard test 2026-12-14. */
+.res-card:focus-visible { outline-color: #FFFFFF; }
 /* The source icons are a glyph floating in a wide (410x230) transparent
    canvas. Cropping that to a square left the circle mostly empty: four of the
    five glyphs covered under a third of it, and Sponsored Research's covered

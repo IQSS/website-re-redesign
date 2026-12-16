@@ -1,4 +1,12 @@
-baseURL = 'https://iqss.github.io/website-re-redesign/'
+# The site's own address. Every internal link, the canonical tag, the sitemap
+# and robots.txt are built from this, so it has to be the address readers
+# actually use. It was 'https://iqss.github.io/website-re-redesign/' while
+# this was a prototype on GitHub Pages; the site went live on its own domain
+# on 2026-12-16, and until this changed, every menu and footer link still
+# pointed at /website-re-redesign/..., which does not exist at the root of
+# the live domain. See .github/workflows/hugo.yml, which no longer overrides
+# this value -- this line is the single place the address is set.
+baseURL = 'https://www.iq.harvard.edu/'
 languageCode = 'en'
 title = 'Harvard Institute for Quantitative Social Science'
 

@@ -56,10 +56,15 @@ jobs:
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
+        # No --baseURL flag. It used to pass the configure-pages output,
+        # the address GitHub Pages thinks the site lives at, which was right
+        # while that was iqss.github.io/website-re-redesign. The site now has
+        # its own domain, and a command-line flag silently overrides hugo.toml,
+        # so the address was being set in two places at once. hugo.toml is now
+        # the only one. configure-pages above still runs: the deployment needs
+        # it, we just no longer read its output. (2026-12-16)
         run: |
-          hugo \
-            --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+          hugo --minify
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

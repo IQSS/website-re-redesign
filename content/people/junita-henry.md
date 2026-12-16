@@ -7,12 +7,12 @@ section: people
 source_url: https://www.iq.harvard.edu/people/junita-henry
 job_title: "PhD Candidate, Global Health and Population, GSAS"
 subtitle: "PhD Candidate, Global Health and Population, GSAS"
-photo: "images/live/2026-11/Junita%20Henry%202026.png"
+photo: "images/people-junita-henry.webp"
 email: "junitahenry@fas.harvard.edu"
 role: ["Affiliated Graduate Students"]
 ---
 
-<img src="../../images/live/2026-11/Junita%20Henry%202026.png" alt="Junita Henry" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
+<img src="../../images/people-junita-henry.webp" alt="Junita Henry" style="width:225px;height:225px;border-radius:50%;object-fit:cover;object-position:top;float:right;margin:0 0 20px 20px;" />
 
 ## Junita Henry
 

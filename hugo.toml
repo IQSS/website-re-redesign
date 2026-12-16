@@ -216,8 +216,12 @@ summaryLength = 40
 
 [[menu.main]]
   parent = "programs"
-  name = "GIS"
-  url = "/research-technology/#gis"
+  name = "Center for Geographic Analysis"
+  # Matches the Dataverse entry above (Liz, 2026-12-16): the menu item is
+  # named for the centre rather than the technology and goes straight to its
+  # own site, which the menu marks with a new-tab arrow. Was "GIS" pointing at
+  # "/research-technology/#gis"; that anchor still exists on the page.
+  url = "https://gis.harvard.edu/"
   weight = 27
 
 # ── Resources & Services ──

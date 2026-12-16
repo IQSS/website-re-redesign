@@ -20,7 +20,16 @@ enableRobotsTXT = true
 
 [params]
   subtitle = 'Harvard Institute for Quantitative Social Science Archive'
-  description = 'A comprehensive archive and clone of the IQSS website content'
+  # The fallback meta description, used on every page that has none of its
+  # own. It read "A comprehensive archive and clone of the IQSS website
+  # content" until 2026-12-16 -- true of the prototype, wrong on the live
+  # site, and visible in search results now that the site is indexable.
+  # Replaced with the home page's own description, already carried in
+  # content/_index.md, rather than anything newly written (Liz, 2026-12-16).
+  # The old iq.harvard.edu carried NO meta description on any page -- checked
+  # against 11 pages in the Wayback Machine -- so there was nothing to copy
+  # across. Per-page wording is being collected in META-DESCRIPTIONS.csv.
+  description = 'The Institute for Quantitative Social Science at Harvard University brings together researchers from across the social sciences with the goal of improving research through methodological innovation and better research tools.'
   author = 'IQSS Archive'
   # Set true, this adds <meta name="robots" content="noindex, nofollow"> to
   # every page via layouts/_default/baseof.html. It was true throughout the

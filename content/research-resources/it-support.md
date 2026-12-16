@@ -1,5 +1,6 @@
 ---
 title: "IT Support"
+meta_description: "Members of the CGIS community can now request IT support through the HUIT Service Desk."
 date: 2026-10-21
 draft: false
 layout: "resource-page"

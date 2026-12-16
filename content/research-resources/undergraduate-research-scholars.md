@@ -1,5 +1,6 @@
 ---
 title: "Undergraduate Research Scholars"
+meta_description: "The IQSS Undergraduate Research Scholars (URS) program is an opportunity for Harvard College students to gain first-hand research experience working with faculty members all across the University."
 date: 2026-05-28
 lastmod: 2026-11-24
 draft: false

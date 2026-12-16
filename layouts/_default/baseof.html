@@ -33,7 +33,15 @@
         .theme-toggle { display: none !important; }
     </style></noscript>
     <title>{{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Kind "404" }}Page not found — IQSS Harvard{{ else if .Params.eyebrow }}{{ .Params.crumb | default .Title }} — {{ .Params.eyebrow }} — IQSS Harvard{{ else }}{{ .Title }} — IQSS Harvard{{ end }}</title><!-- M-10: page title first, short site suffix. Pages with an eyebrow (Startup Foundry subpages, Liz 2026-12-09) put the parent's name after the page's own. -->
-    <meta name="description" content="{{ .Site.Params.description }}">
+    {{/* A page may carry its own search-result description in front matter as
+         meta_description; without one it falls back to the site-wide default
+         in hugo.toml. Liz writes these page by page in META-DESCRIPTIONS.csv.
+         The key name is deliberately meta_description, matching the fuller
+         version of this block being written in another session, which adds
+         share_description and x_description for og: and twitter:. When that
+         lands it supersedes these three lines and the front matter already
+         written keeps working untouched. (2026-12-16) */}}
+    <meta name="description" content="{{ .Params.meta_description | default .Site.Params.description }}">
     {{ if .Site.Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}<!-- off since 2026-12-16: this site IS iq.harvard.edu, so it should be indexed. Set params.noindex in hugo.toml to bring the tag back. -->
     {{ if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}<!-- follows baseURL, so it points at iq.harvard.edu once baseURL does -->
     {{ if ne .Kind "404" }}

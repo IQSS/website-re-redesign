@@ -1,5 +1,6 @@
 ---
 title: "CGIS Computer Lab"
+meta_description: "HUIT hosts a state-of-the-art computing for Harvard affiliates."
 date: 2026-05-28
 lastmod: 2026-12-03
 draft: false

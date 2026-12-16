@@ -200,7 +200,9 @@ summaryLength = 40
 [[menu.main]]
   parent = "programs"
   name = "Dataverse"
-  url = "/research-technology/#dataverse"
+  # Goes straight to the project's own site (Liz, 2026-12-16); the menu marks
+  # any http link with a new-tab arrow. Was "/research-technology/#dataverse".
+  url = "https://dataverse.org/"
   weight = 26
 
 [[menu.main]]

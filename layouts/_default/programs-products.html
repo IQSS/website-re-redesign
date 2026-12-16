@@ -424,14 +424,40 @@
 .product-image {
     height: 90px;
     margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
 }
 
+/* Logos centred in their strip (Liz, 2026-12-16). */
 .product-image img {
     height: 100%;
     width: 100%;
     max-width: 280px;
     object-fit: contain;
-    object-position: left center;
+    object-position: center;
+}
+
+/* Dark mode: these logos carry dark lettering on a transparent ground, so
+   they get a white strip running edge to edge across the top of the card --
+   the look of the program cards above, whose logo images are white-backed
+   (Liz, 2026-12-16). The negative margins follow .product-card's padding
+   (--card-pad, 30px; 20px on phones, below). */
+:root[data-theme="dark"] .product-image {
+    box-sizing: content-box;
+    margin: calc(var(--card-pad, 30px) * -1) calc(var(--card-pad, 30px) * -1) 20px;
+    padding: 20px var(--card-pad, 30px);
+    background: #fff;
+    border-radius: 7px 7px 0 0;
+}
+@media (prefers-color-scheme: dark) {
+    :root[data-theme="system"] .product-image,
+    :root:not([data-theme]) .product-image {
+        box-sizing: content-box;
+        margin: calc(var(--card-pad, 30px) * -1) calc(var(--card-pad, 30px) * -1) 20px;
+        padding: 20px var(--card-pad, 30px);
+        background: #fff;
+        border-radius: 7px 7px 0 0;
+    }
 }
 
 /* Unlinked titles (Systems Development, R Packages) in the same orange. */

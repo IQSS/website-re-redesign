@@ -34,7 +34,7 @@
     </style></noscript>
     <title>{{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Kind "404" }}Page not found — IQSS Harvard{{ else if .Params.eyebrow }}{{ .Params.crumb | default .Title }} — {{ .Params.eyebrow }} — IQSS Harvard{{ else }}{{ .Title }} — IQSS Harvard{{ end }}</title><!-- M-10: page title first, short site suffix. Pages with an eyebrow (Startup Foundry subpages, Liz 2026-12-09) put the parent's name after the page's own. -->
     <meta name="description" content="{{ .Site.Params.description }}">
-    {{ if .Site.Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}<!-- prototype: keep search engines off until this replaces iq.harvard.edu -->
+    {{ if .Site.Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}<!-- off since 2026-12-16: this site IS iq.harvard.edu, so it should be indexed. Set params.noindex in hugo.toml to bring the tag back. -->
     {{ if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}<!-- follows baseURL, so it points at iq.harvard.edu once baseURL does -->
     {{ if ne .Kind "404" }}
     {{/* Social-share previews (Open Graph, read by LinkedIn, Facebook, Slack,

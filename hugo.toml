@@ -10,21 +10,25 @@ baseURL = 'https://www.iq.harvard.edu/'
 languageCode = 'en'
 title = 'Harvard Institute for Quantitative Social Science'
 
-# Builds robots.txt from layouts/robots.txt. It allows everything on purpose:
-# blocking crawlers would stop them seeing the noindex meta tag (params.noindex
-# below), which is what actually keeps the prototype out of search. Crawlers
-# only read robots.txt at a domain's root, so it does nothing under the
-# github.io subpath and takes effect once the site is on its own domain.
+# Builds robots.txt from layouts/robots.txt. It allows everything, which is
+# now simply true: the site is the official one and wants to be crawled. It
+# mattered more when params.noindex was true -- blocking crawlers in
+# robots.txt would have stopped them reading the noindex tag that was doing
+# the actual work. Crawlers only read robots.txt at a domain's root, so it
+# did nothing under the github.io subpath and takes effect here.
 enableRobotsTXT = true
 
 [params]
   subtitle = 'Harvard Institute for Quantitative Social Science Archive'
   description = 'A comprehensive archive and clone of the IQSS website content'
   author = 'IQSS Archive'
-  # Prototype only: adds a robots noindex tag to every page so this copy
-  # doesn't compete with iq.harvard.edu in search results. Set to false
-  # (or delete) when this site becomes the official one.
-  noindex = true
+  # Set true, this adds <meta name="robots" content="noindex, nofollow"> to
+  # every page via layouts/_default/baseof.html. It was true throughout the
+  # rebuild so the prototype could not compete with iq.harvard.edu in search
+  # results. This site became iq.harvard.edu on 2026-12-16, so there is
+  # nothing left to compete with and the live site needs to be indexable
+  # (Liz, 2026-12-16).
+  noindex = false
 
 summaryLength = 40
 

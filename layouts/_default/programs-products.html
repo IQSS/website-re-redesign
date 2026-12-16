@@ -1,15 +1,17 @@
 {{ define "main" }}
 <div class="programs-products-page">
     <!-- Hero Section -->
+    {{/* Full-width banner like the resource pages' (Liz, 2026-12-16). The
+         object-position keeps the woman at the centre of the photo, the one
+         looking at her laptop, in frame from phone width to wide screens.
+         The earlier split hero used images/programs-hero.jpg, still in the repo. */}}
     <div class="programs-hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h2>Programs & Products</h2>
+        <img class="programs-hero__img" src="{{ "images/programs-products-hero-2026-12.jpg" | absURL }}" alt="" />
+        <div class="programs-hero__overlay">
+            <div class="container">
+                <h1>Programs & Products</h1>
                 <p>IQSS houses and develops many faculty-led scientific programs, as well as software and systems tools designed to facilitate research and the use of large datasets.</p>
             </div>
-        </div>
-        <div class="hero-image">
-            <img src="{{ "images/programs-hero.jpg" | absURL }}" alt="Speaker at an event" />
         </div>
     </div>
 
@@ -157,45 +159,47 @@
     padding: 0;
 }
 
-/* Hero Section */
+/* Hero Section: full-width photo under a dark wash, as on the resource
+   pages (.rp-hero). 51% 38% keeps the centre woman's whole head in frame
+   from 320px phones to 2560px screens (checked 2026-12-16). */
 .programs-hero {
-    display: flex;
-    min-height: 400px;
-    background: var(--surface-sunken);
-}
-
-.hero-content {
-    flex: 1;
-    display: flex;
-    align-items: center;
-    padding: 40px 60px;
-    background: var(--surface-sunken);
-}
-
-.hero-text h2 {
-    font-size: 48px;
-    font-weight: 300;
-    color: var(--orange-on-surface);
-    margin-bottom: 20px;
-    line-height: 1.2;
-}
-
-.hero-text p {
-    font-size: 18px;
-    line-height: 1.6;
-    color: var(--text-strong);
-    max-width: 500px;
-}
-
-.hero-image {
-    flex: 1;
+    position: relative;
+    min-height: 350px;
     overflow: hidden;
 }
 
-.hero-image img {
+.programs-hero__img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: 51% 38%;
+}
+
+.programs-hero__overlay {
+    position: relative;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.5);
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.programs-hero__overlay h1 {
+    font-size: 42px;
+    font-weight: 300;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.programs-hero__overlay p {
+    font-size: 18px;
+    color: #fff;
+    max-width: 700px;
+    line-height: 1.6;
+    opacity: 0.9;
 }
 
 /* Incubation Section */
@@ -448,16 +452,17 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
-    .programs-hero {
-        flex-direction: column;
+    .programs-hero,
+    .programs-hero__overlay {
+        min-height: 250px;
     }
 
-    .hero-content {
-        padding: 30px 20px;
+    .programs-hero__overlay {
+        padding: 40px 0;
     }
 
-    .hero-text h2 {
-        font-size: 36px;
+    .programs-hero__overlay h1 {
+        font-size: 32px;
     }
 
     .incubation-card {

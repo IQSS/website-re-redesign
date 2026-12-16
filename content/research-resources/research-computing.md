@@ -14,9 +14,14 @@ aliases: ["/misc/research_computing/"]
 ---
 
 <h2>Get Started</h2>
-<p>Faculty of Arts &amp; Sciences researchers can access IQSS Cannon, the FASRC cluster for users with Data Security Level 2 data.</p>
-<p class="button-row"><a class="button" href="https://docs.rc.fas.harvard.edu/kb/iqss-getting-started-on-cannon/">Get an IQSS Cannon Account</a></p>
+<!-- Copy updated 2026-12-16 from a team member's text, sent by Liz. Earlier
+     wording: "Faculty of Arts & Sciences researchers can access IQSS Cannon,
+     the FASRC cluster for users with Data Security Level 2 data." -->
+<p>Faculty of Arts &amp; Sciences researchers can access the FASRC clusters Cannon and FASSE. The Cannon cluster, named after Harvard astronomer Annie Jump Cannon, is for users with Data Security Level 2 data.</p>
+<p class="button-row button-row--center"><a class="button" href="https://docs.rc.fas.harvard.edu/kb/iqss-getting-started-on-cannon/">Get an IQSS Cannon Account</a></p>
+<p>FASSE, the FAS Secure Environment cluster, is for users with Data Security Level 3 data.</p>
+<p class="button-row button-row--center"><a class="button" href="https://docs.rc.fas.harvard.edu/kb/iqss-getting-started-on-FASSE/">Get an IQSS FASSE account</a></p>
 
 <h2>Office Hours</h2>
 <p>Having technical issues using FASRC? General questions? Drop in for FASRC virtual office hours, open to all users and labs.</p>
-<p><a href="https://www.rc.fas.harvard.edu/training/office-hours/">Learn more</a></p>
+<p class="button-row"><a class="button-outline" href="https://www.rc.fas.harvard.edu/training/office-hours/">Learn more <span aria-hidden="true">→</span></a></p>
